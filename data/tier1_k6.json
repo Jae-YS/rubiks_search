@@ -1,0 +1,3502 @@
+[
+ {
+  "id": "tier1_k6_000",
+  "scramble_depth": 6,
+  "scramble": "F B B B L U",
+  "facelets": "BBBLULLULBBRURUURUURUUFFLFFFRRFDDFRRLFFLLLDDDDDDBBDBBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_001",
+  "scramble_depth": 6,
+  "scramble": "R' U' R U' F B'",
+  "facelets": "LLUBUULLRBLLURUURUFFDFFBFFBRRLDDDUFFDRDDLDRLDFBBRBBRUB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_002",
+  "scramble_depth": 6,
+  "scramble": "D B' D' F' U B'",
+  "facelets": "LDFRULBULBBRDRUDBBRRUFFFFFFLLLDDRRURDFUDLUFLUURBLBBDBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_003",
+  "scramble_depth": 6,
+  "scramble": "R D U' U' D' U",
+  "facelets": "FFFUUUUUUFFDRRRRRRLLLFFDFFDDDBDDBDDBUBBLLLLLLRRRUBBUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_004",
+  "scramble_depth": 6,
+  "scramble": "D U D R' U R'",
+  "facelets": "UUDUUDLBFLLLLRRDBBBRUFFUBBFDDLDDUDDURRULLLRRRBFFFBBRFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_005",
+  "scramble_depth": 6,
+  "scramble": "B' U' B D' D' U'",
+  "facelets": "UUUUUUFLLDLLRRRLLLUBBFFFBBUDDBDDDDDDBBRULLRRRFFRBBRFFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_006",
+  "scramble_depth": 6,
+  "scramble": "B' R F D' D' B'",
+  "facelets": "FDDUUFLLLURLURLDLFFFFFFFLBBBRRBDDBRRRLDRLDUUUBBDBBDUUR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_007",
+  "scramble_depth": 6,
+  "scramble": "F' L R' F L' U'",
+  "facelets": "BBLUULRFRDUURRRBDDFLFFFFFUULRRDDFDDFDBULLULLUBRRDBBLBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_008",
+  "scramble_depth": 6,
+  "scramble": "L' D' R' D R B'",
+  "facelets": "DLLFUUFUFRRFRRUUBUDFDDFDDFFBDRBDDURRRLLFLLBLLUUBBBRBBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_009",
+  "scramble_depth": 6,
+  "scramble": "F' U' D' R U' D'",
+  "facelets": "UFRUUUUUULLDBRFRLUBBBFFDBRFLBDDDDLLLRRRLLUDRDBDFRBBFFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_010",
+  "scramble_depth": 6,
+  "scramble": "L' U F' D B U'",
+  "facelets": "DURRURUUBRFFDRDRDDFFURFFLLUBBFDDLDLBBBLFLUFBUDBLRBLRUL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_011",
+  "scramble_depth": 6,
+  "scramble": "U L' F' D L D'",
+  "facelets": "RUUUUUURRDBBDRRBRLRFFFFFDDDLLLBDDRRFBFFBLLBLFLLDBBDUUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_012",
+  "scramble_depth": 6,
+  "scramble": "R' D F R F F",
+  "facelets": "UUFUUFRRFDUUDRRDRRFULDFLRFLULBDDDFFDLLULLFDBBLBBBBBBRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_013",
+  "scramble_depth": 6,
+  "scramble": "R U F B L' D",
+  "facelets": "FRRFUUDLDFBBFRDFDRRFRDFRUUULLLLDRLBUDDBFLLBBBUULBBUFRD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_014",
+  "scramble_depth": 6,
+  "scramble": "D' D' L F' F' U'",
+  "facelets": "UUFUUDFBDBBULRRLLLRLLFFUFFUUUBFDDBDDBBDRLRRLRLRRBBDFFD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_015",
+  "scramble_depth": 6,
+  "scramble": "B' U' R' D F D",
+  "facelets": "LUBLUBBLBLUUURRLUUDFDLFLDBDFRFFDFLDFBBRDLDFRRRRUDBBRFU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_016",
+  "scramble_depth": 6,
+  "scramble": "B L D F' L' F'",
+  "facelets": "FRRFUUFFFDRDLRDDFFLLLFFUULLBBBDDDLDDUUUULRULRBBRBBBRRB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_017",
+  "scramble_depth": 6,
+  "scramble": "F R' R' L' R' U",
+  "facelets": "FFFLUUFFFLBLRRRRRRUUUDFDDFDBRBBDBBDBRFRLLLLLLDDDUBUUBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_018",
+  "scramble_depth": 6,
+  "scramble": "D' F' F' L' D B",
+  "facelets": "RRFFUUFDDFRULRDDFDURRDFFLLFBBLDDUBLLURRULFRLULBBBBBBUD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_019",
+  "scramble_depth": 6,
+  "scramble": "D' L' F U B' D",
+  "facelets": "LLDFUUFUUBBFURFRFFRRRRFFDLDBBBRDRUDRBDDDLDLBLLUULBLUBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_020",
+  "scramble_depth": 6,
+  "scramble": "L' L' F' D F' D",
+  "facelets": "DUUDUUDDBLRRURRFFLFFDFFLBBRDDUDDULLFLLRLLRURRBBFBBFUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_021",
+  "scramble_depth": 6,
+  "scramble": "F' L L B L' R'",
+  "facelets": "BRFBUBBRBDDRRRRDDDUFRUFUUFRFLFBDFBUFLLLLLLUULUBDDBDLFR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_022",
+  "scramble_depth": 6,
+  "scramble": "L' U' B' L U' L",
+  "facelets": "BUFBUFUBULLLRRURRUBDBLFFBFFDDDUDDFRFLLRLLUUBRDFDRBDRBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_023",
+  "scramble_depth": 6,
+  "scramble": "U' B' L R D F'",
+  "facelets": "BLLBUFRRULRFFRFFFFDDBLFLLULDBDRDDRRRDDFLLUBBBUBRUBDUUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_024",
+  "scramble_depth": 6,
+  "scramble": "F' D U F B' D",
+  "facelets": "BLFRUUBUFRBRURUUFRLFDLFRLBLFDFRDDBLBDFDDLDLBDUBRLBRUFU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_025",
+  "scramble_depth": 6,
+  "scramble": "F' L L U U F'",
+  "facelets": "RRDUUDUDDLLLLRRURRFFFBFFBBBRLLUDDRDDDRLULUULUBFFBBFBBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_026",
+  "scramble_depth": 6,
+  "scramble": "U U R' U R' D'",
+  "facelets": "UUDUUDFBRFRRFRRBBBLRUFFUDLLRUUDDDDDDBBULLLFFBFRRFBBLLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_027",
+  "scramble_depth": 6,
+  "scramble": "L B R F' D' F",
+  "facelets": "RRFBUFUUFRRRRRRFDDFFDDFDDFLRDDLDLLFLULLULBUUBUBBUBBBLB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_028",
+  "scramble_depth": 6,
+  "scramble": "F' L L L F R'",
+  "facelets": "FUBFUBLLBRRRRRRFRRDDUFFUFFUDDLBDFBDFUUBLLLLLLDBRDBUDBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_029",
+  "scramble_depth": 6,
+  "scramble": "B' R' R' U' F B'",
+  "facelets": "DDFLUULLBLFDURDURRFFDFFLBBLUUFDDURRBRBDRLDULLRBBRBBUFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_030",
+  "scramble_depth": 6,
+  "scramble": "F' B' D' L' D' B'",
+  "facelets": "LLUFUUDRRDRFDRLDLLLFFLFFBBBRRRDDDLUUUUFBLFBRURUFBBDBBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_031",
+  "scramble_depth": 6,
+  "scramble": "D L B' D' L R",
+  "facelets": "LBFRUFDUUBRRBRRRURBFRBFRBFFUDDUDBFFDUDLLLLLLLUDFUBDBLD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_032",
+  "scramble_depth": 6,
+  "scramble": "L' L' B R' L R",
+  "facelets": "FRRBUUBUURRDRRDRRURFFDFFDFFBDDBDDBLLDUULLLLLLBBLBBUFFU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_033",
+  "scramble_depth": 6,
+  "scramble": "L' B D' R L' R",
+  "facelets": "DRLDULRULUUUDRRDRRDFFDFBBRBLDRBDUBBULLFLLFUUDBBFFBFFLR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_034",
+  "scramble_depth": 6,
+  "scramble": "R' D B L' F' U'",
+  "facelets": "UBFRURFFRUULDRFBFFLLBFFLDDLBBUBDDDLDRDULLUBULDRFRBURBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_035",
+  "scramble_depth": 6,
+  "scramble": "U' B R' B U B'",
+  "facelets": "FRLUURBBRDDUFRUFRDDDFFFUFFUDDLDDFBLLULRULLULLBBRBBRBBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_036",
+  "scramble_depth": 6,
+  "scramble": "F' D D U' U' D'",
+  "facelets": "RRRUUUUUULLUDRRFFFBBBFFFLLUDDLDDLDDLDRRLLUBBBFFFBBBDRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_037",
+  "scramble_depth": 6,
+  "scramble": "U' L B' D' U D'",
+  "facelets": "RBLUULUULDDDRRUDLBFFBUFFRBBFRRDDFDDLULLDLBRRUFLBRBBUFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_038",
+  "scramble_depth": 6,
+  "scramble": "L' L' R' U L' L'",
+  "facelets": "UDDUUUUBBDBFRRRRRRFRRFFULFUDDFUDFBDFLLLLLLUFBLLBDBBDBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_039",
+  "scramble_depth": 6,
+  "scramble": "L' F B R L U'",
+  "facelets": "DFFRULUBBRDRRRRBDDFUUFFDLFLDRUFDBFLBLBLLLLDDBUUFUBBRUR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_040",
+  "scramble_depth": 6,
+  "scramble": "R D' B' D' R F'",
+  "facelets": "FLDUUDUULDRRDRRBUURRBFFBFFULLRBDBBDBDLFDLURRUFBLFBLLFD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_041",
+  "scramble_depth": 6,
+  "scramble": "B' D L' D U' U'",
+  "facelets": "UUDUUFLLFLLBRRURLLBBURFFDDBBBUDDDDDDRRULLBRRLRFFBBUFFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_042",
+  "scramble_depth": 6,
+  "scramble": "F U' D D D F",
+  "facelets": "UULUULFDBUFFURRLBBUFLRFLRFDBUFRDDRDDBBRLLDFFDURRBBBLLD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_043",
+  "scramble_depth": 6,
+  "scramble": "F' U R' B F' L",
+  "facelets": "URDLUBDBBRRFLRDLDDRUURFFBFFUUURDFDLLRUBLLFRULLDFBBDBBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_044",
+  "scramble_depth": 6,
+  "scramble": "U D' L D' R' B",
+  "facelets": "DLLBUBLULBRBBRFBRRURUUFUBBUDDRDDFFFUFLFULFLRRDDRLBLFDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_045",
+  "scramble_depth": 6,
+  "scramble": "U' D' D' F B' D'",
+  "facelets": "RLBUUURLBUFUURURBFBFLBFLULUFDFRDRLDLDBDDLDBFLRBFRBFDRD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_046",
+  "scramble_depth": 6,
+  "scramble": "B' F' U D' U R'",
+  "facelets": "RRDUUBLLFUUBLRBDDBBBRFFUDRLLDBLDFLDUDRUDLUFFFRFFRBBRLU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_047",
+  "scramble_depth": 6,
+  "scramble": "U' B B R F L'",
+  "facelets": "FDLFUFULBURFURFFLLBFLDFLUDDRRRBDBBUBDDRBLLRRFUBLUBUDRD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_048",
+  "scramble_depth": 6,
+  "scramble": "F' L U B F' B'",
+  "facelets": "BBBRUUBDDLBDLRRFRRRFFRFFDURFLUFDDFDDUFULLUUURLLLBBDBBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_049",
+  "scramble_depth": 6,
+  "scramble": "R' D' B L U' B",
+  "facelets": "UDDRUUBBDRFFRRLDBRUUBUFUURRFFFFDDLFUBDLBLLBLLLLRBBRFDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_050",
+  "scramble_depth": 6,
+  "scramble": "B L' U' U' L' B",
+  "facelets": "LDDDUFLRFLLLRRLRRFBBUBFFBFFRDDUDDDRRFLUULUBLUBBDBBFUUR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_051",
+  "scramble_depth": 6,
+  "scramble": "D F' B R' F L'",
+  "facelets": "FRRFURFUURDDRRFRDDDFFDFFLUFBRDBDLBLLLLLLLBUUUBBUDBUBBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_052",
+  "scramble_depth": 6,
+  "scramble": "B F' D L' D' F",
+  "facelets": "FRRFUUUBBURDRRDRRRFLLFFFFFFDDDDDDDBBUULLLLLLLBBRBBUUUB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_053",
+  "scramble_depth": 6,
+  "scramble": "F L' R U' D L",
+  "facelets": "RFFUULUFFRFRRRRDFDFDDUFDFLLDBBDDRLBBULLBLBULLUUBUBDRRB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_054",
+  "scramble_depth": 6,
+  "scramble": "L' U F' R L' D",
+  "facelets": "RFFRUFRRDBDDRRBBDDFFLBFDDLLLUUDDLLBBUUUFLLFBFRLBUBURRU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_055",
+  "scramble_depth": 6,
+  "scramble": "F U' B U' R' L",
+  "facelets": "RLBRUBDUFDDDLRRLUURBLRFUFFULRBFDFFLFUUBLLBDDULFBDBDRBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_056",
+  "scramble_depth": 6,
+  "scramble": "R R U F U D",
+  "facelets": "LUULUUBUULLLDRRBBRDBBFFRLLUDDRDDRUUFFFRLLDFBBFFDFBBDRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_057",
+  "scramble_depth": 6,
+  "scramble": "L' F D' R R F'",
+  "facelets": "FUDFUDURRUBBDRURRFLBBDFRDFUBDFRDURBLLLBLLLFFLRBUFBUDLD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_058",
+  "scramble_depth": 6,
+  "scramble": "F' R' D R L F'",
+  "facelets": "DUUBUUFFRDRRDRRFRRLLFFFLUURLLUFDDLFDLLUBLRBUBBBFBBDBDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_059",
+  "scramble_depth": 6,
+  "scramble": "L U' F' F' U F'",
+  "facelets": "DUUDUURLDBRRBRRBRRFULFFLLFLURUFDDFDDFFULLULLFBBRBBDBBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_060",
+  "scramble_depth": 6,
+  "scramble": "U' R R F' U' R'",
+  "facelets": "DDLUUFUUURRFBRFBDDBBFLFRLFRBLDDDFDDFFRRLLULLUURRUBBLBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_061",
+  "scramble_depth": 6,
+  "scramble": "B F F F D' L'",
+  "facelets": "FRRFUUDRRDRDDRDBBBLFFLFFLRDUDLBDLBDLUUFLLFUUFBBRBBUULR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_062",
+  "scramble_depth": 6,
+  "scramble": "F L D R L R",
+  "facelets": "RUFDURDLRFFLRRURRUBFUBFBBDBUFUUDUDDLBLLBLLRLLDBDFBDFRF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_063",
+  "scramble_depth": 6,
+  "scramble": "D L' F' B B D'",
+  "facelets": "DDBFUURRFDRLDRLUBBFFLFFLRFLBDFBDUBBUFLURLUDDDURRUBBRLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_064",
+  "scramble_depth": 6,
+  "scramble": "L' F D' R L' F",
+  "facelets": "DUDFUFFFFUUFLRRRRRRRRRFDBDDUBBUDBUBBBDDLLDLLLLBLUBFULF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_065",
+  "scramble_depth": 6,
+  "scramble": "B F' R U' D' F",
+  "facelets": "FFFRURLUBRFLURRRBBDFUDFLDDURRFLDLLDLRBBULBFFBDDDUBBULU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_066",
+  "scramble_depth": 6,
+  "scramble": "D U' B' F F B'",
+  "facelets": "DDDUUUDDDBFBLRLBFBLLLFFFLLLUUUDDDUUUFBFRLRFBFRRRBBBRRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_067",
+  "scramble_depth": 6,
+  "scramble": "D' L L D' F' B'",
+  "facelets": "BLFDUURRLDRDDRUDLUFFBFFBLBBFLRDDDFRRUFUULUURDRFLBBLBBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_068",
+  "scramble_depth": 6,
+  "scramble": "F B' F R D' F'",
+  "facelets": "LLFUUFLRLBLLBRRBBBUDUFFUFFURRRUDRUDRDLFDLDFFDDBBUBBDLR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_069",
+  "scramble_depth": 6,
+  "scramble": "B F R U' D' U'",
+  "facelets": "FLLFUUFRRULDRRRRBBLBBFFDDDDBBBRDLRDLUUUULDFFLFFRUBBULD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_070",
+  "scramble_depth": 6,
+  "scramble": "L D L' R F U'",
+  "facelets": "FFDUUBUUBDDFURRLRRLLRLFFDDFFFUDDBDDBUBBLLFLLRLRRUBBURB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_071",
+  "scramble_depth": 6,
+  "scramble": "F' R R F' D' L",
+  "facelets": "RULBUDBRRURDLRDFBBUBBUFFRRDBURFDDLDDFLLFLLFRDFBUFBULLU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_072",
+  "scramble_depth": 6,
+  "scramble": "U' B D U B' D'",
+  "facelets": "BULUURUURBBURRUUBRFFDFFFFFFDDRDDDBLFLLLDLLULLBRDBBRDBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_073",
+  "scramble_depth": 6,
+  "scramble": "B D' R D' L D",
+  "facelets": "FRFBUFBUDBRRBRRUDDRFLUFLLLLBFFDDBDDBRUURLLFFUUBDUBDRLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_074",
+  "scramble_depth": 6,
+  "scramble": "U' U' B L' D B'",
+  "facelets": "BRRFUUFUULLBRRRRFRDBBDFFUUUFFFLDDFDDLLLDLLDBLUUDBBRBBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_075",
+  "scramble_depth": 6,
+  "scramble": "D' B' U' F' D U",
+  "facelets": "FLLRUUBUURRUDRUDFRDFFLFRDFFBDLRDLRDFLFRDLUBBLBBUBBLDBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_076",
+  "scramble_depth": 6,
+  "scramble": "R B' U' U' D R",
+  "facelets": "FUBFUDLLLFRDFRLDULBBDFFDBLBRDRRDBRBFRRUDLLUUULFDUBBURF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_077",
+  "scramble_depth": 6,
+  "scramble": "R L' F R' B F'",
+  "facelets": "RRFFUURRFDRDRRDRUBFFLDFDDFDBDBBDFLLLULUULLFLLRBBBBBUUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_078",
+  "scramble_depth": 6,
+  "scramble": "L' U R B R L'",
+  "facelets": "RBDDUDDUDRRRRRRBDLBRBBFBDFLLDULDBULFFLLFLLRFFFUUFBUUUB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_079",
+  "scramble_depth": 6,
+  "scramble": "R B' L L B' U'",
+  "facelets": "LFFLUULDRUFDRRLRRLULBBFDBFDLDBUDBFUUFFFRLDRLDRRDBBUBBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_080",
+  "scramble_depth": 6,
+  "scramble": "F' L' U' B' F R",
+  "facelets": "LLUUUULLUFFFRRFRUUDDLFFDFFFDDDBDRRRRBBBDLLDLLRUURBBBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_081",
+  "scramble_depth": 6,
+  "scramble": "L' R' R' D' B' D'",
+  "facelets": "DLLFUDFUDRRFRRUFFLDFBDFBFBDUDRUDRUDUBLLBLLRRRUULBBLBFB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_082",
+  "scramble_depth": 6,
+  "scramble": "B D F' D R D'",
+  "facelets": "RRLUULRRUFDDFRRRFFFFLFFLUDDLBBLDDLDDULUULUBBBFBBUBBRRD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_083",
+  "scramble_depth": 6,
+  "scramble": "R F U B' F' D'",
+  "facelets": "LLFLUUUUFRBLRRULUURFDRFDRRUBBBDDRFDRDFFDLFUFDDBBLBBBLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_084",
+  "scramble_depth": 6,
+  "scramble": "L R' U' R D' R",
+  "facelets": "BBFUUFBBUBRRBRRDFULLRUFDRRFDDLDDUFFBDBDLLLUFFURRUBDLLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_085",
+  "scramble_depth": 6,
+  "scramble": "D B R' U L R",
+  "facelets": "BUDBUULRURRBRRBFFBUDFUFFRLLDDDFDDLLUUUFBLFBLFRLLRBDRBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_086",
+  "scramble_depth": 6,
+  "scramble": "R B L U' R L'",
+  "facelets": "UFFUUDUBDRRRRRFDDDFUBFFBFFLDDBDDBBLRLLLULLULLURBUBRFBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_087",
+  "scramble_depth": 6,
+  "scramble": "U U F D' F L",
+  "facelets": "DUUBUUFDDLLLLRRRBBUFFUFFBBBUUURDDRDDFLRFLRDDLFFRBBRLLB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_088",
+  "scramble_depth": 6,
+  "scramble": "B R L' U' R' D",
+  "facelets": "FFRRUUFFRDRDFRDLFFLLFDFUUUUBBBLDDLDLUBULLLBBRBRRBBUDRD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_089",
+  "scramble_depth": 6,
+  "scramble": "D' B' L' D' D' D'",
+  "facelets": "FLLFUURUURRURRUBRRDFFDFFDDDLLLRDDRDDLLFLLFBBFBBUBBUBBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_090",
+  "scramble_depth": 6,
+  "scramble": "F D' U' B U B",
+  "facelets": "UDRUURLLBLBFURLBBBFFDFFFURRRDDRDDLUUFLDULDUFFDLLBBBRRB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_091",
+  "scramble_depth": 6,
+  "scramble": "D U' R U' R' L'",
+  "facelets": "BFUFUULUFDFFLRRLFFDBLDFUDLURDBBDDFDDRLBRLBULBRRUBBURRL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_092",
+  "scramble_depth": 6,
+  "scramble": "D L F' R L D",
+  "facelets": "DULDULDRUFDDFRRRUDRFLBFDBUUUFFDDLBBRBBBLLLURLFBLUBFFRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_093",
+  "scramble_depth": 6,
+  "scramble": "R D' B D L B'",
+  "facelets": "BBLBUFUUFRRDRRRRRBRFDUFDUFDFDBFDBRDDUUFDLLBLLFLLUBBLLU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_094",
+  "scramble_depth": 6,
+  "scramble": "R B' R F R F",
+  "facelets": "LLFUUFUDDLUULRRBRRRFFBFFBBRUUDDDFRRFDLFDLRBLLLBBDBBDUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_095",
+  "scramble_depth": 6,
+  "scramble": "R' L D' F' B' U",
+  "facelets": "RBURULDBLDDLFRUFBBFRBFFRUURLLUDDDDRRUURFLUFFBFLBBBLDDL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_096",
+  "scramble_depth": 6,
+  "scramble": "D' R F' U F' D'",
+  "facelets": "BUUBUUUDDFBBLRRULLRRRRFFLRRUBBUDDDDDDDFLLFLFFLLRUBBFFB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_097",
+  "scramble_depth": 6,
+  "scramble": "R B' F' L' R' R'",
+  "facelets": "DLLFUBFRRFRDURDURBLDUDFBRFBULLBDFBRRFUULLLDDBFBRFBUDUL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_098",
+  "scramble_depth": 6,
+  "scramble": "F B U' D L' F",
+  "facelets": "UULFULBBBUFFURDLFFLLLLFLDFDFUFBDRDDRBDDBLDBURURRBBRURR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_099",
+  "scramble_depth": 6,
+  "scramble": "B D' L' B F' U'",
+  "facelets": "BUBDURDFRFFDDRDLBBRLUFFRDDDFFFBDLLLUUBBRLUFURLRLLBBRUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_100",
+  "scramble_depth": 6,
+  "scramble": "B' U F' D' D' L",
+  "facelets": "FULBULLRRDBBDRUDLUUFFUFFBBBURRRDDBLFDDFRLFUULDLLBBDRFR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_101",
+  "scramble_depth": 6,
+  "scramble": "R' D' D' F' L' D'",
+  "facelets": "UUBFUBFRLDRRDRRFFULUBFFBFLLRDDLDDUBBBUULLRFFDDBRDBULLR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_102",
+  "scramble_depth": 6,
+  "scramble": "U D' R B B D",
+  "facelets": "LDDUUFUURBRFBRLRRDRRDFFDBFFRDDUDDUBLBFFBLLLLULLUBBUBRF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_103",
+  "scramble_depth": 6,
+  "scramble": "U' L' D L D B",
+  "facelets": "FRLUUUUUUFFBRRDFLDLLLFFFULLBDDDDBBBRUBBULLRRRDBRFBRFDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_104",
+  "scramble_depth": 6,
+  "scramble": "R' F' B' U' D U",
+  "facelets": "LLLUUBRRRFRUDRUFFFUUUFFFFLURDLRDLRFLDLBDLUDDDBBBBBBDRB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_105",
+  "scramble_depth": 6,
+  "scramble": "D B U' D' D' U",
+  "facelets": "RRFUUUUUURRDRRDUBBFFFFFFRBBBLLDDDDDDULLULLFFDRBBRBBLLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_106",
+  "scramble_depth": 6,
+  "scramble": "D' F' F' U' L U",
+  "facelets": "RBLUUUDDDFRDLRRLBBRRRUFFUFFLUUFDDFDDULBFLBRRBFLBBBDLLU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_107",
+  "scramble_depth": 6,
+  "scramble": "U B D D D F",
+  "facelets": "BRRUUUFLFUBDURDUBLRFRRFRDFRBRBDDLDDFUFDULDFFLBBLBBLULL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_108",
+  "scramble_depth": 6,
+  "scramble": "L' D L' D L' D'",
+  "facelets": "BUUDUULUURRRRRRDFDUFFDFFDLLRBBUDDFFFUBFLLRDLBBBLBBDLLR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_109",
+  "scramble_depth": 6,
+  "scramble": "R L' F U' D F'",
+  "facelets": "FFLUULDUDRDDBRRBDDBFBLFLLFLUDUDDRBBRUBLLLFUBFFRRUBUFRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_110",
+  "scramble_depth": 6,
+  "scramble": "U F U' R L' F'",
+  "facelets": "FUDFURURRBUFRRFBRRBDDFFFRDDDLLBDBBDULDRLLULLFLBULBUFBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_111",
+  "scramble_depth": 6,
+  "scramble": "D' D' B U' L' D'",
+  "facelets": "UUUFUUBUUFFFRRDFBLDLLDFFLLDDDRDDLBBDBLRBLRLBBRRRFBRFUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_112",
+  "scramble_depth": 6,
+  "scramble": "U U U R L R",
+  "facelets": "BUDBUDRUDRRRRRRFFFULBUFBUFRLDUFDUFDULLBLLBLLBFRDFBDLBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_113",
+  "scramble_depth": 6,
+  "scramble": "D' F' D D R' D",
+  "facelets": "UUFUUBRRBRRURRFLLBFFUFFUDBBFDDLDDLRRLLULLUDFRLBBDBBDDF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_114",
+  "scramble_depth": 6,
+  "scramble": "B B R' F F R'",
+  "facelets": "DDDUUDFDULRRLRRLLLUFBUFBDFDBUFDDFUUFRLRRLRRLLFBBFBBUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_115",
+  "scramble_depth": 6,
+  "scramble": "D L D' R D' L",
+  "facelets": "LUFDUFDUFRRRRRRULLRFDBFDBRRUBBUDFDDFFBBFLLLLLUBDUBDULB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_116",
+  "scramble_depth": 6,
+  "scramble": "L' D D B F R",
+  "facelets": "RRDFUFRLFUUFLRRDDBBDRBFBUFRLRFDDFLLDULDULDFRBLBBUBBLUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_117",
+  "scramble_depth": 6,
+  "scramble": "B' B' L' R F' R'",
+  "facelets": "FDDFUURRURRLRRLBDBDDFFFFDDLLLUBDFBUULLFLLURRFBBUBBURBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_118",
+  "scramble_depth": 6,
+  "scramble": "L' R B B L D",
+  "facelets": "UDBUUFUUFRRLRRLFFDBFDFFDLLLDDDUDDFBBRRRLLLUBBUBFUBBRRL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_119",
+  "scramble_depth": 6,
+  "scramble": "B' D' F' U' U' D'",
+  "facelets": "BRRUUULLLDLUDRUDLLBBBFFRDBBFRRLDDLDDRRUDLUFFRFFUBBBFFU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_120",
+  "scramble_depth": 6,
+  "scramble": "U R L D F F",
+  "facelets": "BURBUFRFFDRBFRBFFDFLLDFUDRUFULDDDLBBLLULLRUBRULDUBDRRB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_121",
+  "scramble_depth": 6,
+  "scramble": "D L R D' F' F'",
+  "facelets": "RUFBUFBBRDRRLRRLRDRRFDFUDFULUBDDDFFLBLUBLFULFUBDUBDBLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_122",
+  "scramble_depth": 6,
+  "scramble": "D F R F L L",
+  "facelets": "FUFDUFDDDBUULRRFRRRLLBFFBDRUFUUDBDDBRBBRLLFLLLBDUBFURL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_123",
+  "scramble_depth": 6,
+  "scramble": "D' U L' R U R'",
+  "facelets": "RFUUUURFFUBBLRRUBBBRRDFUDRRLDBBDDLDDDRDFLFFLFLLFBBULLU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_124",
+  "scramble_depth": 6,
+  "scramble": "L' B D' U B B",
+  "facelets": "LBBUURUURBBDRRUUUDRRDDFFRRBDDLDDLRFFUFFDLLBFFLLFBBBLLU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_125",
+  "scramble_depth": 6,
+  "scramble": "L' D' U B D B",
+  "facelets": "BBRUUUUUUBBDRRDRRDRRRDFFFFFDDDLDDFFLUFFRLLUULBLLBBBBLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_126",
+  "scramble_depth": 6,
+  "scramble": "F F U D B' B'",
+  "facelets": "UDDDUUDUUBBBLRLFFFLRRFFFLLRDDUDDUUUDFFFRLRBBBRRLBBBRLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_127",
+  "scramble_depth": 6,
+  "scramble": "F' U F' U F R'",
+  "facelets": "BRBDUBRUFURRLRRDUUDRRFFUFFFLLLDDBDDBRFFLLULLUDFUDBBLBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_128",
+  "scramble_depth": 6,
+  "scramble": "D' B' F R' F' U'",
+  "facelets": "BBULURFUULULRRBBUUDLBFFFRRRDDDDDFBRFRBLDLLDFFFUUDBLRBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_129",
+  "scramble_depth": 6,
+  "scramble": "F' U' R U' D' D'",
+  "facelets": "UFFUUUUUULLLRRFLLUBBBFFDRBBDDDBDDBLLRRRLLURRFDDFRBBFFD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_130",
+  "scramble_depth": 6,
+  "scramble": "D L' R L U' D",
+  "facelets": "FFLUUUUUUFFDFRRLLDLLLFFDBBBDDDDDDBBRUBBLLLURRFRRUBBFRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_131",
+  "scramble_depth": 6,
+  "scramble": "L D' F D' F' D'",
+  "facelets": "BUUBUUBULFRRDRRUFDUFDUFBRLLFFFDDDDRBLLLLLLRRUBBDBBDRFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_132",
+  "scramble_depth": 6,
+  "scramble": "B L F' F' U D'",
+  "facelets": "DBBDURFURBBLLRDBBDLRDFFUURDBDLUDLUFFFFULLRFFRUURBBDLLR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_133",
+  "scramble_depth": 6,
+  "scramble": "F R' L' B R' L",
+  "facelets": "LRUBUBDLRFDBRRURRURFUFFBFFBRRUDDUDLLFUBLLDLLDLDDFBBFUB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_134",
+  "scramble_depth": 6,
+  "scramble": "R R B D L' L'",
+  "facelets": "LRRLUDLUDRRURRDFFBDFBBFBFLLRDDUDDUUUBBBLLULLDFFUBBFRRF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_135",
+  "scramble_depth": 6,
+  "scramble": "R L R' U U R'",
+  "facelets": "UUBUUBUUULRRLRRLRRBBBUFBUFBFDDFDFFDFRRRLLLLLLDFFDBDDBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_136",
+  "scramble_depth": 6,
+  "scramble": "R F' L F' B U",
+  "facelets": "BBRDURDFRUUULRDDRFLRBDFFUURLLFFDBLLUDFFULRBUBFLRBBBLDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_137",
+  "scramble_depth": 6,
+  "scramble": "B' R' L R' U L'",
+  "facelets": "UBBUULUDDFBRURRURRFRRFFBFFBDDLDDUDRUBLLFLLLLLDDRFBUFBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_138",
+  "scramble_depth": 6,
+  "scramble": "L U D D B D",
+  "facelets": "DRLUUUUUUBBFRRDBBDRRRUFFBRRUDDLDDRFFBFFBLLFDLUBLFBLLLD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_139",
+  "scramble_depth": 6,
+  "scramble": "L' D' B B F' U",
+  "facelets": "RFBRUBBUBLLLDRLDBLDRDFFRDDRLLFDDDUUFFFRRLURFFULUUBBUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_140",
+  "scramble_depth": 6,
+  "scramble": "L' U D F F U'",
+  "facelets": "FUBFUBFUBLLLLRRFFFDFDFFDRRRUUUDDDDDDLLLLLRBBBUBUBBURRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_141",
+  "scramble_depth": 6,
+  "scramble": "L' B' B' D' D' L'",
+  "facelets": "DDBDUUUUURRLRRLRLLFFFDFFDBBFUUBDBBDBLLLLLRRRRUBFUBFDFD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_142",
+  "scramble_depth": 6,
+  "scramble": "L' U' R' L R U'",
+  "facelets": "UUFUUFUURULLRRRRRRLLBUFFFFFLDDDDDDDDRRBLLBLLUDFFBBBBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_143",
+  "scramble_depth": 6,
+  "scramble": "U' L' F' B L' U",
+  "facelets": "DLLRURRURBBFDRDBRRDFDBFFBDDULLRDDRBBLFFLLLUULUUFBBFUUF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_144",
+  "scramble_depth": 6,
+  "scramble": "U' U' F' R' F R'",
+  "facelets": "UULUUDUUDRRDRRDLRFBBBFFBRUUDLBDDFDDURRRLLLLLFFFFFBBLBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_145",
+  "scramble_depth": 6,
+  "scramble": "R' D L R D' B",
+  "facelets": "RRDBUUBULFRLFRFBRFUFDUFDURRRDDDDFDBUULLULLRLFBBBLBBLDF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_146",
+  "scramble_depth": 6,
+  "scramble": "U B L' D R' F",
+  "facelets": "RRRFUBBLLFDFURFBRFUDDUFRUURBBDLDFLDUFLLFLLBBRDBUDBULRD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_147",
+  "scramble_depth": 6,
+  "scramble": "L R' D' B R R",
+  "facelets": "RRFBUDBUUFBDFRRFRRUFLUFLRRLFFDDDBLLBBLLULLBFURDDUBBUDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_148",
+  "scramble_depth": 6,
+  "scramble": "B B U B R' B'",
+  "facelets": "UUDUUBUUBUUBBRLBRBRRLFFDFFDDDLDDFRRUFFFRLLFLLRLLBBBRDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_149",
+  "scramble_depth": 6,
+  "scramble": "L' D B' L F B",
+  "facelets": "FUURUULLDRRRURRUFLFFBLFFLFFDRRDDDDBULDDLLBRLBBBUBBUBDF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_150",
+  "scramble_depth": 6,
+  "scramble": "D' L U' D' R F",
+  "facelets": "UULUUFRLDLRUBRFBRFBUFBFLRDDDLLDDBFFRBBDFLDURFBRRUBDULL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_151",
+  "scramble_depth": 6,
+  "scramble": "D' B U D' B' U'",
+  "facelets": "FRBUUURUURRDRRULBRDFFFFFBBDDDFDDLBDBLBFDLLLRRLBULBFULU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_152",
+  "scramble_depth": 6,
+  "scramble": "F R' L' U B' D'",
+  "facelets": "LLRLUUBBBDBFRRFDDRRRRDFUUUFFFLRDRBBUBFUDLLDFLDUUDBBFLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_153",
+  "scramble_depth": 6,
+  "scramble": "U' B' L' D' F D'",
+  "facelets": "LLBFUUFLLFFUURUDDDRDDRFLUBLFRBRDBRDBBLDBLDUFLRBURBURFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_154",
+  "scramble_depth": 6,
+  "scramble": "R' L' D' R' F' B",
+  "facelets": "UBDFUDRRRURRFRBFRBBBBFFRDDRLLUDDULLDLLDULUFFFFDBLBBLUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_155",
+  "scramble_depth": 6,
+  "scramble": "F' F' B' D' U F'",
+  "facelets": "DULDULBLBRBBDRUUBBUFURFRLFLFRFUDRUDRFFLDLUFFDDLRBBBDLR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_156",
+  "scramble_depth": 6,
+  "scramble": "U L U' D B' U",
+  "facelets": "BUBBULLULBDRRRUUFUURUUFFLLFFFRDDDFRRLLFDLFDBDDLDBBRBBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_157",
+  "scramble_depth": 6,
+  "scramble": "B' R' B L' R B",
+  "facelets": "UUFFUUFUURRDRRDRRRDFFDFFDFDBDBBDBLLBLLLRLLFLLRBBBBDUUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_158",
+  "scramble_depth": 6,
+  "scramble": "L' B' U' F' L B",
+  "facelets": "FUUBUUFRRDFRDRRBRBLFFLFFDDDLLLLDDDLLUDUULUBFFBBRBBRUBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_159",
+  "scramble_depth": 6,
+  "scramble": "R R F' R' L B",
+  "facelets": "RRDBUFBRFRRFRRDUDFUBDUFDRFRBLBFDFLLUFLLULLBUDLUUBBBLDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_160",
+  "scramble_depth": 6,
+  "scramble": "B B R B' B' L'",
+  "facelets": "FUUFUFFUFRRRRRRLLRDFDDFDFFUUDBUDBDDDLLLLLLLRRBBUBBUBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_161",
+  "scramble_depth": 6,
+  "scramble": "R F' F' U' B R",
+  "facelets": "FRRUUFUUFLLDRRFDDBLLUDFBDFLFUBDDBULUDBBFLRFLRBULDBRRBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_162",
+  "scramble_depth": 6,
+  "scramble": "L R L B' U' B'",
+  "facelets": "BDFLUULDDBFLRRFRRFULLBFDBFDUDBUDBFUDRFFRLLRLLDBURBURBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_163",
+  "scramble_depth": 6,
+  "scramble": "D U U B' R' B'",
+  "facelets": "DDDUUFUUFUUBLRLLRFBBRFFULLUDDBDDFFFUFRRRLLLBBRRRBBBLDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_164",
+  "scramble_depth": 6,
+  "scramble": "D F' U' D F' D'",
+  "facelets": "UUFUURFDFLFLDRRDFFULULFBDFLRLBUDDBDDBBRLLULFBDRRBBBRRU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_165",
+  "scramble_depth": 6,
+  "scramble": "R F' D F L' U",
+  "facelets": "ULLUUUFFFUBBRRRRFFRRRDFDBFDRDBBDLBBLFFDLLBLLUDDLUBUDRU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_166",
+  "scramble_depth": 6,
+  "scramble": "L U' D' L' D U",
+  "facelets": "RULBUUBUURRBRRRFRRUFFDFFBLURDLFDDFDDDLLBLFLLUDLFBBUBBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_167",
+  "scramble_depth": 6,
+  "scramble": "L' B L' F' D' R'",
+  "facelets": "DRUDUBRRBDDRRRUDDUFFRFFUURRFDFLDFLBBLLULLUBBLBBFLBFLUD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_168",
+  "scramble_depth": 6,
+  "scramble": "U' D' L' B B U",
+  "facelets": "RFDUUDUURULLRRBBBBFFBDFFDRRLDDBDDUULDLLRLFFLFBLFUBBURR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_169",
+  "scramble_depth": 6,
+  "scramble": "R D F' F' B D'",
+  "facelets": "RRDUUFDDDBRBLRBRBBLLLDFFLFBUDUUDLFDLFLFULRDFFRUURBBUBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_170",
+  "scramble_depth": 6,
+  "scramble": "L' F R' L' U' D",
+  "facelets": "BBBUULDFFRDURRRBFLBDDBFULLLUUUDDRFFDDBLLLLRBFRRRDBFFUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_171",
+  "scramble_depth": 6,
+  "scramble": "B F' D' F' R' U",
+  "facelets": "DURDURBBULBBRRBLDLDDBFFUFFBUUDLDRLDDFFRULRFFRULRLBBFLU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_172",
+  "scramble_depth": 6,
+  "scramble": "B U R' F U F",
+  "facelets": "LUULUUDDRFLLBRRBRRRFURFDRRDUULDDFLLFFFBULBULBFFDDBBDBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_173",
+  "scramble_depth": 6,
+  "scramble": "F L B U D R",
+  "facelets": "BBDLUFLUDLUBFRBFDBURFUFRBDRLFULDBDDUUFFULLRDDRLLRBBRRF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_174",
+  "scramble_depth": 6,
+  "scramble": "F U' B' D' B' U'",
+  "facelets": "DLLDUUFUULLDURLUBBRBBFFFURLRDFRDRBUUBBDDLDRFFFFLBBLRRD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_175",
+  "scramble_depth": 6,
+  "scramble": "F' L' R D' F' R",
+  "facelets": "FURFURDRRBBBBRDURDLDDFFDLDBULLLDUBBRUUFLLRDFFUBRFBUFLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_176",
+  "scramble_depth": 6,
+  "scramble": "L' L' R' U R D'",
+  "facelets": "DDRUUUBBURRDRRBDBFRRFBFFRRFDDLDDDUUUBFULLLBFFBLLUBFLLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_177",
+  "scramble_depth": 6,
+  "scramble": "L R L U D' R",
+  "facelets": "DDRUUDFFRURUBRBFRFRRBBFDRRUBBLDDUUULBFDLLLBFDFLLUBFDLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_178",
+  "scramble_depth": 6,
+  "scramble": "F' D R D' F D'",
+  "facelets": "UUFUUFLUURDDRRRBBBFFFRFFURRFDDFDDUDDLLDLLBRLLRBBUBBLLB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_179",
+  "scramble_depth": 6,
+  "scramble": "L L U F B' D'",
+  "facelets": "LLBUUULLFUBDURDLBBBBRFFRURDBDFRDRRURUFUDLDFFRLFFLBBDLD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_180",
+  "scramble_depth": 6,
+  "scramble": "R F U F D' U'",
+  "facelets": "UUFUUDLLBDFUFRRUBBFFRDFRFRRUBBUDDFDDLLDLLRDFRLBBUBBLLR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_181",
+  "scramble_depth": 6,
+  "scramble": "L' F' R' B' D U'",
+  "facelets": "LBBLURLFRFFURRUDDRBLUFFUDLFBBLRDLRFFUUUDLUDDLRRFBBBDDB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_182",
+  "scramble_depth": 6,
+  "scramble": "F' B B B B U",
+  "facelets": "RUURUURUUBBBDRRDRRDRRFFFFFFLLLDDDDDDFFFLLULLULLUBBBBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_183",
+  "scramble_depth": 6,
+  "scramble": "D' U' D F' U L'",
+  "facelets": "DUULUULUURRRDRRDRRBFFDFFDFFBLLBDDUDDFUUFLLLLLBBRBBRBBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_184",
+  "scramble_depth": 6,
+  "scramble": "F R' U' D' B' B'",
+  "facelets": "DDRUULUULFFFRRLRBDLLDFFUUUUFFFRDDBBBBBBRLDUFLDLLBBDRRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_185",
+  "scramble_depth": 6,
+  "scramble": "L F U' L' U' D",
+  "facelets": "LLLUUBLFFRLFURRFFFDDDFFFBLLRDDDDRDDRBRBBLLBBUUUUBBUURR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_186",
+  "scramble_depth": 6,
+  "scramble": "L' L' R L' R' F",
+  "facelets": "BUUBUULLLBRRURRURRUUUFFFFFFRRRFDDFDDLLFLLDLLDBBDBBDBBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_187",
+  "scramble_depth": 6,
+  "scramble": "F' R F L F L",
+  "facelets": "RUFDUFDLLBDDURRURRBUUBFFLFFURRDDBLDBBLLLLLDRFRBDUBFUBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_188",
+  "scramble_depth": 6,
+  "scramble": "U' L R' U' R R",
+  "facelets": "BBLUUFBBFRRFRRFULULLDUFDUFFLDRFDUFDRDRDLLBLLBURRUBDBBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_189",
+  "scramble_depth": 6,
+  "scramble": "R' U' D F' U F",
+  "facelets": "FUBRUBUULFRRURRBFULLDFFFLLUDDRDDDFFFLUBLLLDBBDBUDBBRRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_190",
+  "scramble_depth": 6,
+  "scramble": "D L B' D L' R'",
+  "facelets": "UBFUUBDUDRULRRLRRUFFBRFURLUUFFRDFDDLLLRLLBLDBDDBDBBFFB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_191",
+  "scramble_depth": 6,
+  "scramble": "D' D' D' B' F' F'",
+  "facelets": "BLLUUUDDDBRULRULFULLLFFFFFFUUUDDDFRRDLFDLRDBRBBRBBRBBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_192",
+  "scramble_depth": 6,
+  "scramble": "F' B' R D B' L'",
+  "facelets": "FDDFUFDRFDDLRRLFFFRFLRFDRLUUDLUDLURDUUBLLBBBBBBRBBURUL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_193",
+  "scramble_depth": 6,
+  "scramble": "R' L B U' B' B'",
+  "facelets": "LLLRUURBBUFBRRURRDBLLUFUUFUFDFFDFBBRFDDDLLULLDDDBBBFRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_194",
+  "scramble_depth": 6,
+  "scramble": "U' B R' D U F",
+  "facelets": "UUFUURRLRBBRBRRBFUUFDLFDLUDFFLLDDFFLLLBULDDBDUBBDBRFRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_195",
+  "scramble_depth": 6,
+  "scramble": "L' D' L B' B' F",
+  "facelets": "BBRUUULLLURFURFUBDFFFRFFRFFBRRDDDUULULDRLDRLDDLLDBBBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_196",
+  "scramble_depth": 6,
+  "scramble": "D' L' U' L' R F'",
+  "facelets": "LUFDUFBBBLRDDRFURFDDDLFRLBBFLLUDBRDRUFRBLFBLDRRFUBUULU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_197",
+  "scramble_depth": 6,
+  "scramble": "L L L R D D",
+  "facelets": "FUFFUFFUFRRRRRRLLLDFDDFDUBUBDBBDBBDBLLLLLLRRRUBUUBUDFD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_198",
+  "scramble_depth": 6,
+  "scramble": "B' U D' R R D'",
+  "facelets": "UURUURUURBBBURRULLRRDFFBBBBLLLDDDDDDFFFDLLRRDULLFBBFFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_199",
+  "scramble_depth": 6,
+  "scramble": "L R D B R B'",
+  "facelets": "BUFBUDBULURRFRRBBDUFFUFDLLUFFRDDRBRRLLLLLLRBDUBDUBDFFD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_200",
+  "scramble_depth": 6,
+  "scramble": "B' L' R' F' R' F",
+  "facelets": "FLDFUDFUBURRRRRRDBDFLDFURBBFUUBDFBRRLLLLLLDDUFBUFBUDBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_201",
+  "scramble_depth": 6,
+  "scramble": "R B' U' F' D' R'",
+  "facelets": "LFBLUBFRRDUUFRUBDULDFLFUDRRLBDLDFBDFBBUDLUDFFRRURBBRLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_202",
+  "scramble_depth": 6,
+  "scramble": "U U B' U L' F",
+  "facelets": "LULFULDLLFBBURURRURDDFFLFFURRFBDDRRLBLBBLDBDDDRUFBUFBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_203",
+  "scramble_depth": 6,
+  "scramble": "F B F D' F U'",
+  "facelets": "RURRURRUFLFFDRDDBBULURFFDFFBLLUDLUDLBBBULDFFLDRDBBBULR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_204",
+  "scramble_depth": 6,
+  "scramble": "L' R' B' R F F",
+  "facelets": "LLUFUUDDBLRRLRRLUFRFDFFDFFDUUFBDBRRUBLBDLRFLRBUUBBBLDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_205",
+  "scramble_depth": 6,
+  "scramble": "U B D' D' L' U'",
+  "facelets": "RUURUURFBLRRRRDULLFLDDFFDBLFLFLDDLDDBBUFLRUURBBDBBUFFB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_206",
+  "scramble_depth": 6,
+  "scramble": "R' U' F' L' D U'",
+  "facelets": "BURBURLLLBUUDRRDFFUUUDFFDLLRBBDDLFFLRRFBLLDBBFFUDBUDRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_207",
+  "scramble_depth": 6,
+  "scramble": "D' D' U F' R U",
+  "facelets": "BUURUUBBBLLLLRBLRBDDDRFDRFDFLFDDBDDLRFRLLURRUFFUUBBUFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_208",
+  "scramble_depth": 6,
+  "scramble": "R F L' F' B L'",
+  "facelets": "FRRFUFRUFRRBRRDBRBBFDBFDDDDLLLBDBULLLLDDLLFUFUUUBBFUUR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_209",
+  "scramble_depth": 6,
+  "scramble": "U L' L' F U D'",
+  "facelets": "FDDLUULUULLFURRBBRDBBFFRURRBDDRDDRUULBBLLDFFRLLUBBFFFD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_210",
+  "scramble_depth": 6,
+  "scramble": "F D U D F' L",
+  "facelets": "FUUBUUDULDBBDRRDLDLFBLFBBFBRDRRDDURRULFRLFLUULLRBBDFFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_211",
+  "scramble_depth": 6,
+  "scramble": "U' R F' U U R",
+  "facelets": "RRRFUFLUFDDBRRBFFFURLLFBLFRBLUDDUDDDBRFLLULLUUDDUBBRBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_212",
+  "scramble_depth": 6,
+  "scramble": "D U' R' D' L' L'",
+  "facelets": "LURDUBDURFRFFRFDRRBLUBFURRFUFLUDDUDDULLLLLBBBDRFDBFBBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_213",
+  "scramble_depth": 6,
+  "scramble": "U' D L U' R B'",
+  "facelets": "BBRUUFRBLFRUFRUFRBBLDUFDULDLDRFDBLLULRDDLBFLBFDDFBRRUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_214",
+  "scramble_depth": 6,
+  "scramble": "U' D U' R B' R",
+  "facelets": "BLDUUDUUDFFFRRRBUUBBRFFBLLLDDUDDFLLFDRRDLLFBBLBRFBRRUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_215",
+  "scramble_depth": 6,
+  "scramble": "R' F' D F B F",
+  "facelets": "RRFUUBLDDBRLURFBFFULLFFFUUURRRDDLLLDBLFULDUBFDDDRBBRBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_216",
+  "scramble_depth": 6,
+  "scramble": "U B D F' R D",
+  "facelets": "BRLUULBRUFDDFRBRFDRFLRFDBBULLFDDLBBRUFUULURRDFBLUBLFDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_217",
+  "scramble_depth": 6,
+  "scramble": "F B F' R' F' L",
+  "facelets": "BRBBUBBRRFDDDRRDRRRUUUFFDFFRLLFDFFLFUUULLLUUBLBLDBDDBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_218",
+  "scramble_depth": 6,
+  "scramble": "R U D R U F",
+  "facelets": "FUUFUUBLDLLLDRBRRBLFFLFRBDUDFFDDUBBLRRDLLDUBRFFDUBBURR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_219",
+  "scramble_depth": 6,
+  "scramble": "R D R F L U",
+  "facelets": "BBRLUULDDFBBURRLRRURRUFFBDDLFFLDUBBUUFFBLLRDDULLFBDFRD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_220",
+  "scramble_depth": 6,
+  "scramble": "F B' U' R' R' D",
+  "facelets": "LURLUDLURURUURUFFUDLBFFBDLDRDRRDRLLLBBBDLDDBBFRUFBBFFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_221",
+  "scramble_depth": 6,
+  "scramble": "B' D R F' R B'",
+  "facelets": "BDDUULFFDRDLURLURDDDBFFBFFBLLLRDURRRRLLDLUUBUBBUBBRFFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_222",
+  "scramble_depth": 6,
+  "scramble": "R U D U F R",
+  "facelets": "FUUFUBBLBUUFFRLDRLLFLLFDLDBFRRDDUBBFRRDLLDUBDRFDUBBURR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_223",
+  "scramble_depth": 6,
+  "scramble": "U L D' B U R'",
+  "facelets": "LBFUULUUULFRBRBLRBBBBUFRRRDDDFDDFLLRURRULFBFFULFDBLDDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_224",
+  "scramble_depth": 6,
+  "scramble": "B' L L B' R L'",
+  "facelets": "BLFBUFBUFRRRRRRLLDLFDUFDUFUBDBBDBFUFDDDLLLURRUFRUBDLBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_225",
+  "scramble_depth": 6,
+  "scramble": "F' B U' U' F D'",
+  "facelets": "RRRUUUUUDRLURRDBBBFFBFFBRRDUDLDDLDDLDRLULLFFBFFFBBBULL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_226",
+  "scramble_depth": 6,
+  "scramble": "U' F U' L' L' R",
+  "facelets": "RUDDULDULUUFRRFRRLBBFBFDFFDURBUDBUDUDLLDLLRRRLFFLBFBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_227",
+  "scramble_depth": 6,
+  "scramble": "F D U' U' U' U'",
+  "facelets": "UUUUUULLLURRURRFFFFFFFFFLLDDDRDDRDDRLLDLLDBBBBBBBBBURR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_228",
+  "scramble_depth": 6,
+  "scramble": "L' U R' F' R L",
+  "facelets": "UFUUUFLBDBDRRRRRRRFULUFFUDFFLDRDDRDDLLDLLFUULBLBBBBBBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_229",
+  "scramble_depth": 6,
+  "scramble": "U B' D U U B'",
+  "facelets": "LDBUUUFLLDFURRUFFULBBFFFDLLRDDRDDFUFBBUDLLDBBRBURBRRLR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_230",
+  "scramble_depth": 6,
+  "scramble": "F L' D U' D R",
+  "facelets": "UUDUUFFFULURLRFLRFDDBDFBBBBDDDDDBRRUBBLLLLURRFRRLBULFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_231",
+  "scramble_depth": 6,
+  "scramble": "L' F' R L' F' R'",
+  "facelets": "FUUFUUBRRDRRDRRBLULDFFFFLBRFLDUDDUDBUUDLLRLLDBBRBBFLBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_232",
+  "scramble_depth": 6,
+  "scramble": "L' R' U' B' F B'",
+  "facelets": "FDBUUULLUFFLFRLFRDDDLFFLUULRRDBDFBBBRBBRLDULFUBDUBDRRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_233",
+  "scramble_depth": 6,
+  "scramble": "R' L' F' U R' R'",
+  "facelets": "RFLRUFRBFRRBRRDUBDFRDFFDDDLLLFBDUBDBUUULLULLFDLBFBURBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_234",
+  "scramble_depth": 6,
+  "scramble": "D R' L' U' B R",
+  "facelets": "UFBUUUFFURRDRRFBDLLLFDFFDLLRDUBDRDLDBBUBLBRLBLDRUBRFUF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_235",
+  "scramble_depth": 6,
+  "scramble": "D' R L' U' L' D",
+  "facelets": "LFRDUUDFRDFDBRRBRDLLFBFDULLRUUDDDBBLUFFBLLULFBRFUBUBRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_236",
+  "scramble_depth": 6,
+  "scramble": "F F L F U' F",
+  "facelets": "UULUULUUDBUUBRRRRRFFLFFLFFFDDDFDDFDDBBLLLLRRLBRRBBDBBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_237",
+  "scramble_depth": 6,
+  "scramble": "D D R' L' R' L",
+  "facelets": "UUDUUDUUDLLLRRRRRRFFFFFBBBBDDUDDUDDULLLLLLRRRBBBFBBFFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_238",
+  "scramble_depth": 6,
+  "scramble": "R B' D D L' F",
+  "facelets": "FLLFUFRRFURUURUFLLBBRUFFUDDBRRBDDBDDLLDLLRDDRBBUBBUFFL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_239",
+  "scramble_depth": 6,
+  "scramble": "U' U' D L' U F'",
+  "facelets": "LFBUUUFRFDFUDRRRFFLFLLFLLDDBBBBDDFDDDBURLURLURLBBBURRU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_240",
+  "scramble_depth": 6,
+  "scramble": "U' L' D L B' D",
+  "facelets": "UBBUUUUUUFFRRRUFLLLLLFFFDLLFDDRDBFDBBBBDLLRBRDDRRBRDFU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_241",
+  "scramble_depth": 6,
+  "scramble": "F D' B L B' B'",
+  "facelets": "FLUBUUBLLURFURFBBURFFUFFLRRFDDFDDBRBRUUDLLDDDRBDRBLLBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_242",
+  "scramble_depth": 6,
+  "scramble": "D' L' B' B' U F",
+  "facelets": "RFDUUDFFFULLURLBBLDDRRFRRFLBRUBDDUUFDFLRLDRLDBLFUBBUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_243",
+  "scramble_depth": 6,
+  "scramble": "B D' L U D' R'",
+  "facelets": "BBFUUBUUFDDDBRLBRURRLUFRBBRLLDDDFFFBRFFFLLURDRUUDBDLLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_244",
+  "scramble_depth": 6,
+  "scramble": "L' R' U' B U B'",
+  "facelets": "BBLFURFURDDFRRURRUDFFDFUDFUBDFBDFBDRDLLLLLLLLURRBBUBBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_245",
+  "scramble_depth": 6,
+  "scramble": "F' L' L' L' L' D'",
+  "facelets": "UUUUUURRRDRRDRRBBBFFFFFFDRRLDDLDDLDDLLULLUFFFBBBBBBLLU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_246",
+  "scramble_depth": 6,
+  "scramble": "F' D' F U D' U'",
+  "facelets": "UUUUUUFUURRRRRRLLUDFFRFFRBBDDDDDDBLLLLLLLDRFFBBBBBBFFD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_247",
+  "scramble_depth": 6,
+  "scramble": "R' D' F F L' L'",
+  "facelets": "BUBDUBDFFURRLRRLBBLRRBFFBFFUUUUDDFDDRFFRLLDLLDBUDBULLR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_248",
+  "scramble_depth": 6,
+  "scramble": "B' B' L' R' U R'",
+  "facelets": "FFDUUDBBLURRBRRURRLLFDFDUFBBDLBDUBUUDFDLLLRRRFLLFBUFBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_249",
+  "scramble_depth": 6,
+  "scramble": "L' L' R' F U R'",
+  "facelets": "LDDLUDLBLFRRBRRDUBDRDFFUUUBRRRUDFUDUBBBLLDLLFFLUFBFRBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_250",
+  "scramble_depth": 6,
+  "scramble": "R' U' R U' R D",
+  "facelets": "LUBBUFBUFRRLRRLFFRDBDFFDLLLDDDDDDRUBURRLLLUBBURFUBBUFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_251",
+  "scramble_depth": 6,
+  "scramble": "F' D L' B L U",
+  "facelets": "BBRRURRUFDBUDRDFFBDRLFFFLLUDDLDDLDLLRFFLLUBBBFUURBBUUR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_252",
+  "scramble_depth": 6,
+  "scramble": "D L F' R B' F'",
+  "facelets": "BBBBULFFFRDRLRULRLLDDFFUFFUUUBFDBRRDLLUDLRBLRDDDBBRFUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_253",
+  "scramble_depth": 6,
+  "scramble": "D R' B' L' D B'",
+  "facelets": "DLLFUBLUBRRFRRLFLLDFUDFUDDLRRDFDDUUUFLBFLBFDBUURBBRBBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_254",
+  "scramble_depth": 6,
+  "scramble": "R' B' D' F D F'",
+  "facelets": "LLLUUBUUBDRUDRUDUUFFRFFFRRFFFLDDRRRRDLLDLLFLUBBBBBBBDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_255",
+  "scramble_depth": 6,
+  "scramble": "D R F' D U B'",
+  "facelets": "ULDFUUFFFUBFDRUFFURRRFFLBBUDDLDDLLRBBDDBLUBRRLBRLBRLUD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_256",
+  "scramble_depth": 6,
+  "scramble": "B R' D' R' D' D'",
+  "facelets": "RRUUUDUULDRBDRBFFUFFBFFBFLLRDDUDDRFFULLULLDRDLBBLBBRRB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_257",
+  "scramble_depth": 6,
+  "scramble": "D' D' B B D F",
+  "facelets": "DDDUUUBLLURRURLUBBRFFRFFRFFBRRUDDUDDLLURLDBBDFFFBBBLLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_258",
+  "scramble_depth": 6,
+  "scramble": "U' D' F B R U",
+  "facelets": "FUFLURLLLBBRBRFDDDUUURFDRFFBRLDDLBLLRFFULDUFDUBDUBRBBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_259",
+  "scramble_depth": 6,
+  "scramble": "L' F' R' U' R F",
+  "facelets": "BBUUUUFUUFRFFRFRRUDFLDFLDFFBDDBDDBDRDBLLLLLLLRRRRBUBBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_260",
+  "scramble_depth": 6,
+  "scramble": "U B' R L' R U'",
+  "facelets": "DDBLUURFFDRLURRUBBFLLDFLRFLBDFBDUBRUFBUFLLDDDURRFBURBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_261",
+  "scramble_depth": 6,
+  "scramble": "U' L' F' R' U B'",
+  "facelets": "BBLRUURBBDRFFRFDDLFRRLFUDDRLLFBDFBRURFUDLUDLFUUULBBBDL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_262",
+  "scramble_depth": 6,
+  "scramble": "L R R B R F",
+  "facelets": "RRBBUBLLLBRRURRBDUUUUFFFLUUFRRFDBLLFDLFULDBLDDFFDBBRDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_263",
+  "scramble_depth": 6,
+  "scramble": "B' F' B' L' D' U",
+  "facelets": "FFFRUDRUDBBRDRLBBDDRLDFFDRLLDULDUBBBLFFLLLUFFUUUBBURRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_264",
+  "scramble_depth": 6,
+  "scramble": "U' L B D' F' B'",
+  "facelets": "UUUBUUFRDLFFDRRDDRLFFLFRUURBBFDDLDDDLLUFLULFRRRBBBLBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_265",
+  "scramble_depth": 6,
+  "scramble": "F R' L R' D' D'",
+  "facelets": "BURBUDBLDRRURRUDDDUFBUFBFBRLDFUDFURFLLLLLLRRUFBDFBDLFB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_266",
+  "scramble_depth": 6,
+  "scramble": "F' D U' B' U F'",
+  "facelets": "UUBUULRDFLBRDRUDFRUFUFFLFFLUUBDDLFRFLLBDLRLBRDBBRBRDBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_267",
+  "scramble_depth": 6,
+  "scramble": "D' U D L' R' D'",
+  "facelets": "RUBFUBFULBRRBRRDBUDRUDFUBRRRFFDDDBBLFLLFLLDFUDLUDBUFLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_268",
+  "scramble_depth": 6,
+  "scramble": "F' B L U' B' L'",
+  "facelets": "ULBUURRBBRFRDRUDRRFUUFFFDFFBLLBDDLDFLLUBLUFLLDDBRBRDBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_269",
+  "scramble_depth": 6,
+  "scramble": "L' D F U' U' D'",
+  "facelets": "LLUUUFUUFLLBURRRRRBBULFFUFFRDDRDDDDDFRRLLBLFFLDDBBUBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_270",
+  "scramble_depth": 6,
+  "scramble": "F' R U D U' F'",
+  "facelets": "UUFUUFDRFLDDDRRDFDLDUFFLFFLUUBDDLBBBLLFLLRUBRRBBUBBRRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_271",
+  "scramble_depth": 6,
+  "scramble": "B L' F' D L' U",
+  "facelets": "UFFRURRURBBRDRDDDLDRDLFFLUFDBLUDLUDUBFFLLBLLBUURBBFBRF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_272",
+  "scramble_depth": 6,
+  "scramble": "U' U' F' U' D F'",
+  "facelets": "UURUURBDBRFFDRRDFFUFURFLRBLFUBDDLDDLFFLLLUBBUDLLBBBDRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_273",
+  "scramble_depth": 6,
+  "scramble": "B' D' L' B F' R",
+  "facelets": "UUUFURRRDLDRBRRBDRFFFFFRDDDFFLBDLLLDLLULLUFDRBBBUBBBUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_274",
+  "scramble_depth": 6,
+  "scramble": "L' B D L' D B'",
+  "facelets": "RLLDUUFUURRDRRRLLRLFFLFFUUUBBBDDBLDDDLUDLUBRRFFFBBFBBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_275",
+  "scramble_depth": 6,
+  "scramble": "B U' L' D U' B'",
+  "facelets": "BBRUUUUFFDLURRULFUBLLDFFBUUDBBLDDFDLLRRDLLDBRFRDFBRFBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_276",
+  "scramble_depth": 6,
+  "scramble": "F R' B' L' U R",
+  "facelets": "FFULUUBBLURBURBBULRRFDFFUFRRRDBDBBRDRFULLLDDFLDDLBUFDL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_277",
+  "scramble_depth": 6,
+  "scramble": "F L B F' U' F'",
+  "facelets": "RUURUUFRFDFFLRDLRFLFLLFUUFUBLBFDDLLDBBUULBBDRRRDBBBRDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_278",
+  "scramble_depth": 6,
+  "scramble": "F L' D' L' B F'",
+  "facelets": "RRUDUUUUBDRBDRBLBLFFRFFRRRBFFDUDDDDDULLULLRLULBBLBBFFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_279",
+  "scramble_depth": 6,
+  "scramble": "F B R' D U B'",
+  "facelets": "RUFLURBBBLBLRRUFFRDDDFFUULDLDRLDRLRBFFRFLDFBBDBULBUUDU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_280",
+  "scramble_depth": 6,
+  "scramble": "F B L F R' L'",
+  "facelets": "LRBFUBFLBDDDRRRBLLUURFFUFFURURDDFLLFFRRULDULDLBDDBBUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_281",
+  "scramble_depth": 6,
+  "scramble": "R' L' B U' F U",
+  "facelets": "LRRLUBDUBRRFFRDFRBRFUFFLUULRRDBDFLLLDDBULDFLFDDBBBBUUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_282",
+  "scramble_depth": 6,
+  "scramble": "B L' B' D R F'",
+  "facelets": "ULFFUFLFFRRRBRRDRFBDDFFUDDLLLBDDBDDUBLULLUBBFUURUBBLRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_283",
+  "scramble_depth": 6,
+  "scramble": "L' U' L F' R' B",
+  "facelets": "RRLUUBDRRFRFFRDDDDLFULFUUURBBFDDFLLLBLFULFULRUDDBBRBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_284",
+  "scramble_depth": 6,
+  "scramble": "U L' L' D F' D",
+  "facelets": "DUUDUUBRLUBBURRBBFRFFRFFBBDDDLDDLDDRLLULLURRRLLFBBFUFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_285",
+  "scramble_depth": 6,
+  "scramble": "R' B R D' U' L",
+  "facelets": "LUUBUURUUFFFRRRRBBULLRFFRDFBBDFDLDDLFUBFLDLLDRRDBBDULB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_286",
+  "scramble_depth": 6,
+  "scramble": "F' D U' D' B' U",
+  "facelets": "UULUULRRBRBBDRUDRRFFUFFFFFFLLLDDDRRFLLUDLUDLUDBBRBBDBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_287",
+  "scramble_depth": 6,
+  "scramble": "R' B R' U B F'",
+  "facelets": "DRRUURLRRUDUDRLDRLDBBDFFFFFRLLDDUFUURFBULBULDFFBBBLBBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_288",
+  "scramble_depth": 6,
+  "scramble": "B R L F D L",
+  "facelets": "DRFDUFLLUBRRURRLDDBURBFFLLBUFDFDRLBRRLUBLUDDFUBBUBLFDF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_289",
+  "scramble_depth": 6,
+  "scramble": "R' D L D' R L",
+  "facelets": "LUUDUUFUURRRRRRDRRRFFBFFBFLUDBUDDFFDUBDLLLLLLBBFBBDBLD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_290",
+  "scramble_depth": 6,
+  "scramble": "B' D F' R' L B",
+  "facelets": "FFRBUBBRBUUDRRDDDFLFLUFURFFFLLFDLBBURDDLLLUUUBDDRBBLRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_291",
+  "scramble_depth": 6,
+  "scramble": "B L L F D R",
+  "facelets": "DRBDUFUUDFULFRRFDDBBRFFRLLRUUULDBLDBLLRLLDBBFUBFUBFRRD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_292",
+  "scramble_depth": 6,
+  "scramble": "B F' U F' U' R",
+  "facelets": "RRRUUFRRFLLDRRFDDFFFURFDDFLFUBDDBLLLULUULUULRBBBDBBDBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_293",
+  "scramble_depth": 6,
+  "scramble": "R B' R' U' B' B'",
+  "facelets": "DRRLUULUUFFBRRDRRRDLLFFFFFFDDDDDDBBURBBRLLLLLUUBBBBFUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_294",
+  "scramble_depth": 6,
+  "scramble": "D B' R' D' R B'",
+  "facelets": "LDDUUUUUFDRBBRLRFLFFLFFRRRFFFDDDDUUUDLLDLLRLURRBBBBBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_295",
+  "scramble_depth": 6,
+  "scramble": "U B D' L R U'",
+  "facelets": "RFDRUULLLBRLBRBLDDFUUUFLURFRDUFDBRDBUBDFLFFLFBRBUBDRLD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_296",
+  "scramble_depth": 6,
+  "scramble": "D' R' B R' L R'",
+  "facelets": "BBFBUFDUFDRRDRRRRRBFLUFLURDFDBFDBRLBUULFLLFLLUDLUBDUBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_297",
+  "scramble_depth": 6,
+  "scramble": "R' F' L F' D' R",
+  "facelets": "BUFBUFFDRDLLBRRLRRUFFUFDURFBFULDDLFDLLRLLRUURDBDBBDBUB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_298",
+  "scramble_depth": 6,
+  "scramble": "F U L R' D' F",
+  "facelets": "BUBBUBUFFDRRURRLBRBLLUFRUUURBBRDDUFFLLRLLFLFFDLDDBDDDF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_299",
+  "scramble_depth": 6,
+  "scramble": "U F D' L R U",
+  "facelets": "LBDLUURRRFLRBRBBRBBUUUFDLRDFDLFDBUDLUFDFLFRDDFLFUBRULB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_300",
+  "scramble_depth": 6,
+  "scramble": "B' D' R' U B' F'",
+  "facelets": "FDFUULRRRFBUDRUDRLBUUUFRUFRLLFDDFBBBDFDDLBUFBLBLLBLDRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_301",
+  "scramble_depth": 6,
+  "scramble": "L L U L F' D'",
+  "facelets": "FDDFUUBRRDBFDRRBBURFFRFFRRRFDDFDDBBBLLULLUDUULLUBBULLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_302",
+  "scramble_depth": 6,
+  "scramble": "D U' R' B U' F",
+  "facelets": "FBRFUUBLDFLUURDURDLFRLFBUUBFFLDDFBLBDDDULDUBLFRLRBRRBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_303",
+  "scramble_depth": 6,
+  "scramble": "D R' U B' D B'",
+  "facelets": "LDDUUUBBRDBBRRLLLFRRFFFULBBFDDFDDUUUBFUFLLFDDRRUBBRLLR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_304",
+  "scramble_depth": 6,
+  "scramble": "D F' D L' D' R",
+  "facelets": "FULFULBRLDDDFRRURRDFBDFDFFBLLLDDBFBBUURLLRDBUFBRUBUULR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_305",
+  "scramble_depth": 6,
+  "scramble": "F' U L D D U",
+  "facelets": "UBBUUUUUULLDDRRUUFBBBRFFBBLDDFDDFLLDRRRLLFDRRLLFBBDRFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_306",
+  "scramble_depth": 6,
+  "scramble": "R' L' L' U B U'",
+  "facelets": "RUBRUBFUBRRRRRDRRUDFUBFUBFUUDFUDFBLLDDLDLLDLLDBFBBLFFL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_307",
+  "scramble_depth": 6,
+  "scramble": "D R' B' R' D L'",
+  "facelets": "FLDFUBLUBUURRRRLLBFFLFFBUBBRDDRDDRUULLDLLDDDFFBUFBURRB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_308",
+  "scramble_depth": 6,
+  "scramble": "D' L D' R' F' D",
+  "facelets": "LUFBUBRRRFRDDRLUUBUUUFFBURBFDLFDLBFRFLBFLUDLLRBDDBDDRL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_309",
+  "scramble_depth": 6,
+  "scramble": "R' L D' R' U D'",
+  "facelets": "BBBUUUDDLFBDRRBFLLRRDUFBRRDUURFDFFDFUFBLLLRRBLLLDBDUFU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_310",
+  "scramble_depth": 6,
+  "scramble": "B' L L D U' L'",
+  "facelets": "LUUBUULDRBFFRRUBFFULDRFFRLDUULFDDUDDFDFBLBBLBRRDBBLRRL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_311",
+  "scramble_depth": 6,
+  "scramble": "L' B L D' R' B",
+  "facelets": "BUUBUBBUBDDBRRDRRDRFRFFURRUDDFDDFFLFLUURLLUFFLLDLBBLBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_312",
+  "scramble_depth": 6,
+  "scramble": "L' B' R D' F L",
+  "facelets": "LLFBUFULLFRRURRFBBLDDFFFRDDURRUDRFBRDDBFLLUBBUUBUBDDLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_313",
+  "scramble_depth": 6,
+  "scramble": "R F' U' U' L' B",
+  "facelets": "FRRFUUFUULLBDRDDRDLBBDFFDFFBLLBDBRRBRUURLLULLUUDBBDRFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_314",
+  "scramble_depth": 6,
+  "scramble": "D' U F D L F'",
+  "facelets": "BUUBUUUURBBBDRRRFRRRDFFFUUFFFDRDRFDBLLFLLLLDLLLDBBDUBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_315",
+  "scramble_depth": 6,
+  "scramble": "F' L' U' D D F'",
+  "facelets": "UURUURLDLBFFDRRDLLUFUUFBUDBRLRDDBLLBBBFLLFDRFDRRBBUDFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_316",
+  "scramble_depth": 6,
+  "scramble": "B' F' B' L L R'",
+  "facelets": "LDBDUBURBLLLRRRDDDBFDBFUBFRDLFUDFRUFULRULRULRUBFDBFLBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_317",
+  "scramble_depth": 6,
+  "scramble": "U L F' B B L",
+  "facelets": "LDFBUUBRRDBLDRLRRLDFFBFFBUURFFRDDUUBBRRLLLLUUDBUDBFDLF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_318",
+  "scramble_depth": 6,
+  "scramble": "L B' D R' U L",
+  "facelets": "UBLBULLBRDDDRRFRRUBUFUFUDLUBFFUDFDDLBDUBLFBLLFLRDBRFRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_319",
+  "scramble_depth": 6,
+  "scramble": "R' B' D' F' D F",
+  "facelets": "LLLUUBLUBRRURRUDFRFFUFFUURBFFRDDLRRUDLDDLDFLLBBBBBBFDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_320",
+  "scramble_depth": 6,
+  "scramble": "U D L' D' F D",
+  "facelets": "RUUFUULBBLBBURRFFRFDDFFRDLDRDRBDRLDBFLDFLDFLBLLUBBUURU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_321",
+  "scramble_depth": 6,
+  "scramble": "D R' L' D' D' F",
+  "facelets": "FURFUBFBBLRFURFBLBDDDRFFUUULRRFDBFDRLLLLLDRRBDBUDBUDLU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_322",
+  "scramble_depth": 6,
+  "scramble": "R' F L R' L' B",
+  "facelets": "RRBUUDLLDRRURRDUUDFFBFFBUULRRFDDFLLLDLDULDULFRFFBBBBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_323",
+  "scramble_depth": 6,
+  "scramble": "U' B F' L' F' R'",
+  "facelets": "LRBLUBDDBDDDFRRLLRFFRFFUBDDULFRDFRLBUURBLRUULLBFDBUUBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_324",
+  "scramble_depth": 6,
+  "scramble": "F' F' U' F' U R'",
+  "facelets": "FUBLUBLDBRRRRRRLUUUFULFULFDBRFDDFDDFRFFLLULLUDBDDBBRBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_325",
+  "scramble_depth": 6,
+  "scramble": "D L' U L' B' R'",
+  "facelets": "DFLDULDUURFFBRFBRFRRFBFUBLUUDRUDFFRLBBBDLLDLLUULDBRDBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_326",
+  "scramble_depth": 6,
+  "scramble": "R' R' B' B' R' L",
+  "facelets": "FDBFUBFUBLLLRRRRRRUFDUFDUFDFDBFDBFUBRRRLLLLLLUBDUBDUBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_327",
+  "scramble_depth": 6,
+  "scramble": "F' R L D' B F'",
+  "facelets": "DRLBUFDRUBDFBRFBBFLDRFFRUURLLDLDDLLRFLFULRBFBUURUBBUDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_328",
+  "scramble_depth": 6,
+  "scramble": "U' D' R' U' F' L'",
+  "facelets": "BBRBUUBFFLLUDRBDRBRUUDFRDFRLLFBDFBDRUUURLFDLFFRLDBUDLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_329",
+  "scramble_depth": 6,
+  "scramble": "B' R R U B' B'",
+  "facelets": "URRUULRDDFBDURDURFURRFFBFFBDDLDDULUURFBRLLBLLBBFBBFLLD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_330",
+  "scramble_depth": 6,
+  "scramble": "U' B' R' R' U' R'",
+  "facelets": "DDLLUFLUURRFLRFLUUDBFFFUFFUDDBDDRRRRFBBDLLDLLURRUBBBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_331",
+  "scramble_depth": 6,
+  "scramble": "L U' B D U R",
+  "facelets": "BUDBUFBULURBFRBFDRUFFUFDULDBFRLDBLDULLLULLDDRRBDRBRFRF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_332",
+  "scramble_depth": 6,
+  "scramble": "L' D' U' R' U U",
+  "facelets": "RFFBUULUUBBUFRBDRBBRRDFURRFDDLDDFBBRFRULLLDFFLLUDBUDLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_333",
+  "scramble_depth": 6,
+  "scramble": "F' D' R L D' D'",
+  "facelets": "UUFBUFBRRBDDBRRFUUUFDUFDULLBDDBDFLDFFLLFLLBRRRBLUBLRRD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_334",
+  "scramble_depth": 6,
+  "scramble": "L D' B B F L'",
+  "facelets": "RFFRUURLLBRUURLUBLBUUDFFUFFBRRBDDLUBDDDLLFDRRLLFDBBDBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_335",
+  "scramble_depth": 6,
+  "scramble": "L F U' D' B' U'",
+  "facelets": "BLLLUBFUBLLFURUBBLRBDFFFURRRDDRDDDRURDDFLDFFFUUURBLBBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_336",
+  "scramble_depth": 6,
+  "scramble": "B' D' D' L U L",
+  "facelets": "RBFDULDULBBDRRUDLLBRUUFFUBBRRRUDDUDDURLLLFLLFRDBBBFFFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_337",
+  "scramble_depth": 6,
+  "scramble": "R' B F B R L'",
+  "facelets": "FDFFUFULUBUURRRLLLRFRDFFBUUDRBDDBDUBDDFLLLRRRLBLBBUDBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_338",
+  "scramble_depth": 6,
+  "scramble": "F' D D D B' F'",
+  "facelets": "FLLUUUDDBDRUDRULBUFFRFFRFFDUUFLDDBRRLLRDLRDFRBBUBBLBBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_339",
+  "scramble_depth": 6,
+  "scramble": "F' D D B' F B'",
+  "facelets": "LLLUUURUURRDRRLRLLBFFBFFBFFLDDDDDUUUULDRLDRRDFFFBBBBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_340",
+  "scramble_depth": 6,
+  "scramble": "L' F B F B' R",
+  "facelets": "FUDFUDDDDLLLRRRRRRFFFFFDFFDUUBBDBBDBLLRLLRLLRBBUUBUUBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_341",
+  "scramble_depth": 6,
+  "scramble": "D' F' U R' R' D'",
+  "facelets": "RUFRUDBUDBBDRRDRLLDRLFFBBBBUUULDDLDDFFRLLUFFLRLURBBFFU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_342",
+  "scramble_depth": 6,
+  "scramble": "L R U' D' L R",
+  "facelets": "LFLDUDRBRURUBRFDRDFLBUFDBRFLBLUDURFRULUFLBDLDBRFUBDFLB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_343",
+  "scramble_depth": 6,
+  "scramble": "R D B F' B L'",
+  "facelets": "DBBFUFFRFDRUDRLDFLLDLDFLFFLULBUDDRUUFUULLBDRRRRRBBUBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_344",
+  "scramble_depth": 6,
+  "scramble": "F R' D L B' D",
+  "facelets": "BBRBUBBLBRRURRULLDUFUUFUFDDLFFRDDRRRLLLFLLDDUFDDBBUFFB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_345",
+  "scramble_depth": 6,
+  "scramble": "U R' L R F U'",
+  "facelets": "UUFUUFBBFUUUURRURRLLRFFRFFRRRBFDDFDDLLDLLDLLDLBBBBDBBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_346",
+  "scramble_depth": 6,
+  "scramble": "L F R U' F U'",
+  "facelets": "FLDFUDUUDFFLBRRLRRLBRFFLDDFRRUFDBFDBUUBLLRLLBBURUBDUBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_347",
+  "scramble_depth": 6,
+  "scramble": "F U' B' F B B",
+  "facelets": "FRRUULDDBUFDURDLRDFFLFFLFFDUUFDDDBLLLBRULRULRBBUBBRBBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_348",
+  "scramble_depth": 6,
+  "scramble": "D' U' F' L' R' F",
+  "facelets": "LULLUBFFULRBRRBRDDDDBFFFBUUDFFBDRRDRUULBLLBLRDRFDBUFLU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_349",
+  "scramble_depth": 6,
+  "scramble": "D' R R F' D U",
+  "facelets": "BUURUURDDRBBDRRFFRUBBFFRFFUDDLDDLUUFLBBLLUFLLLLDFBBDRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_350",
+  "scramble_depth": 6,
+  "scramble": "B' L' B D' L' R'",
+  "facelets": "DUFDUBRUBRRURRURRLDFUDFUBRUDDFBDFBBBLLFLLFLLRLBFLBFDDU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_351",
+  "scramble_depth": 6,
+  "scramble": "B L' D L L D'",
+  "facelets": "BRRLUULUURRDRRDRRDDFFUFFLFFBDDBDDFFFRBBLLLUUUBBUBBDLLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_352",
+  "scramble_depth": 6,
+  "scramble": "D' F' U' R B' F'",
+  "facelets": "FLBUURDBBLDULRULRUFDDLFFLFFBUUDDBRFFDBRDLUDFURBLRBLRRB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_353",
+  "scramble_depth": 6,
+  "scramble": "L' U F D B D'",
+  "facelets": "URRUUULLFUBBURDRULDDRFFRFFDRRBBDLBDDFFBFLDLLDUBLRBLFBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_354",
+  "scramble_depth": 6,
+  "scramble": "B' B' L R D F'",
+  "facelets": "BDFBUFRRUFRRFRRFFUDDLFFLDULRLDUDDBBBRRFLLUDBBUBUUBDLLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_355",
+  "scramble_depth": 6,
+  "scramble": "U' R' B' R L F",
+  "facelets": "DLUBUUBBDBFFURRUUUUULFFLRFLBRFFDRFRRFDLLLDLLDRBRBBDBDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_356",
+  "scramble_depth": 6,
+  "scramble": "F D B U' R D'",
+  "facelets": "FUDRUFRUDFUFFRFLBBULRFFRDDFRRUDDLDDLUBBULDLLBLRRLBBUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_357",
+  "scramble_depth": 6,
+  "scramble": "F L' D U D D",
+  "facelets": "FFFLUULUUBBLURRBBUURRDFFURRRDDRDDBBBRFFLLLDFFDDDBBULLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_358",
+  "scramble_depth": 6,
+  "scramble": "F' D R' U' L B'",
+  "facelets": "BBBBURFURFFRRRBDDBDLUUFUULRLDFFDFFFULLLDLBUUBDDDRBRRLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_359",
+  "scramble_depth": 6,
+  "scramble": "B' R D' F' U' L'",
+  "facelets": "DFLFURFURDDUBRRBBBLLFDFUDFULLRBDRRDRBUUBLFUDFBRLUBLDLF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_360",
+  "scramble_depth": 6,
+  "scramble": "U U B B L' R'",
+  "facelets": "BDFFUBFUBLLRLRRLRRDBDDFUUFUFDBBDFBUFRLLRLLRRLUBUDBUDFD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_361",
+  "scramble_depth": 6,
+  "scramble": "B' L' U' F' F' L",
+  "facelets": "LUUUUUUDBDFFLRUURULFRLFDDLLFFFFDDLRRDLBDLBDRRRRBBBBBBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_362",
+  "scramble_depth": 6,
+  "scramble": "F D' B B R L'",
+  "facelets": "FDFFUFULRBUUBRRLLFRFDRFDURUBDBBDBLUDDDFLLFBRRLLLUBURBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_363",
+  "scramble_depth": 6,
+  "scramble": "U R' L' R' U' U'",
+  "facelets": "DUFDUFDURFLLRRRBBBFLUDFBDFLBDUBDULDURRRFLLFLLDRBFBURBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_364",
+  "scramble_depth": 6,
+  "scramble": "R F' L D' R F'",
+  "facelets": "BUDBUFUBLUDBBRRLRRBDFDFRUUDLLFLDUDFULLRLLRRFBRBDFBDFUF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_365",
+  "scramble_depth": 6,
+  "scramble": "D D F' L F U'",
+  "facelets": "UULUULFBURUURRRLLLRLFFFFBBBDDDFDDFDDBBDRLLUURBRRBBDFFL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_366",
+  "scramble_depth": 6,
+  "scramble": "U' B' F R' L' F",
+  "facelets": "FLRFURDLDFUULRRRUURDRFFFBUBUFUBDLBRLDDBBLRDDLFBLDBUFBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_367",
+  "scramble_depth": 6,
+  "scramble": "B' R D' L R' R'",
+  "facelets": "LLBBURBURBBLRRRRRRLFDUFUUUUFBFFDFUDFFDDFLLRLLUBDDBDDLB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_368",
+  "scramble_depth": 6,
+  "scramble": "F U B' U D L",
+  "facelets": "ULLBULFUFDBBURUFFFLBLUFFULDBDRFDRDDRLDUBLRBDRDFBLBRURR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_369",
+  "scramble_depth": 6,
+  "scramble": "B' D L R' B' D",
+  "facelets": "BBBBUBBUBUUURRLULULFLUFULLLFFFFDDFFFDDDDLLDDDRRRBBRRRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_370",
+  "scramble_depth": 6,
+  "scramble": "D B R' F' L' B'",
+  "facelets": "ULRFURFRRFDFDRRDRRLUUDFLLFLBLBBDFFFDBUULLBLUUDURBBBBDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_371",
+  "scramble_depth": 6,
+  "scramble": "R F D R' D' L",
+  "facelets": "BUFBUUBLURRDRRDRRRUFFUFFLUDFFBFDBUDBLLLLLLLDDRBDRBDUBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_372",
+  "scramble_depth": 6,
+  "scramble": "B' B' F' F' R B'",
+  "facelets": "RRRUUFDDFLLDRRDLLFFFUFFDFFUUUBDDBLRLULRULRBLRBBBBBBDUD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_373",
+  "scramble_depth": 6,
+  "scramble": "L L B L' R' F'",
+  "facelets": "BRFBUBDRRFDUDRRFRRRUUFFFUULLLDBDFBLFLLBLLUUUBLBDDBDDFR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_374",
+  "scramble_depth": 6,
+  "scramble": "D F' R L B' U'",
+  "facelets": "BLLBURUBBUFBFRUFRLFLLUFDRFDFLRFDBRRDDDLDLLBUUDDRBBRFUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_375",
+  "scramble_depth": 6,
+  "scramble": "B B L R B' D'",
+  "facelets": "LLRBUFBUFRRBRRDUUDDFDUFDLLFBBRDDRFFLFRRULLUFUUDDBBBBLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_376",
+  "scramble_depth": 6,
+  "scramble": "D' U' R U B R'",
+  "facelets": "RFLUULRFURDDRRRUBBBRFFFURRLDDFDDDLLDULDULLUFFFUBBBBLBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_377",
+  "scramble_depth": 6,
+  "scramble": "B' D D D R' D'",
+  "facelets": "LLDUUBUUBUUBRRBRLLFFLFFURRBFFUDDDDDDDLLDLLRRURBBRBBFFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_378",
+  "scramble_depth": 6,
+  "scramble": "F U' U' L D L",
+  "facelets": "RLLDUUDUULLDURRUFFBBBBFFFDRLFBUDRDDRBLLBLLRRUFFDBBDURF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_379",
+  "scramble_depth": 6,
+  "scramble": "R' L' F R B U",
+  "facelets": "LFFLURUFRBBLRRDRRBBUDFFFUUFRRDBDDLLLDDRULDFLFDLBBBBUUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_380",
+  "scramble_depth": 6,
+  "scramble": "F R' U' R' L F",
+  "facelets": "BBRBUDBBDRRUURURRUUUBFFLLLBFFUFDUFDLLLLLLRDDDFRDFBDFBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_381",
+  "scramble_depth": 6,
+  "scramble": "U U D L U U",
+  "facelets": "UUFUUBUURBLRRRRFFFFFDUFFULLBDDFDDLDDLLLBLRBLRUBBBBDRRD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_382",
+  "scramble_depth": 6,
+  "scramble": "U D F D' U' D",
+  "facelets": "UUFUULUUBLFRURRUFFFFDLFRLFRFRBDDDDDDLLLLLDBBDUBBBBBRRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_383",
+  "scramble_depth": 6,
+  "scramble": "F F F U L' F",
+  "facelets": "DUUFUULLUFBBURRURRDDLFFRFFRDDBBDDUDDFUBFLLFLLLLRBBRBBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_384",
+  "scramble_depth": 6,
+  "scramble": "L F' B' L F' L'",
+  "facelets": "FLLFUULDFLRBLRUFRUFFUFFUUBRLLUFDDRRRRRDDLUDLBDDDBBBBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_385",
+  "scramble_depth": 6,
+  "scramble": "L' R' L B' D F'",
+  "facelets": "LLLUUBRRFDRUDRURFUUULFFLFFFLLDRDDRFFDLBDLUDDUBBBBBBRRB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_386",
+  "scramble_depth": 6,
+  "scramble": "U' L' F R' R' U",
+  "facelets": "LFLLUUDDFLRURRUFFFRRUFFBFFRRRUBDURDLDDBBLDBLDBLBLBUDBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_387",
+  "scramble_depth": 6,
+  "scramble": "B' F D R B' U'",
+  "facelets": "DFDDULBULFFRFRLFUFRLDFFRDLRRDURDBURUBBUDLDBBBFULBBRLUL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_388",
+  "scramble_depth": 6,
+  "scramble": "F R' U' U' L B'",
+  "facelets": "DLLBUUUUULLBRRLUULBBBBFUBFLDRFFDFURDFLRDLRFDRDDRFBBFDR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_389",
+  "scramble_depth": 6,
+  "scramble": "U' R' U F' L' D",
+  "facelets": "RUURUUFFFLRRDRRDFFUUUDFFLLLBBBDDLFFLBBRLLLDBUBBDDBUDRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_390",
+  "scramble_depth": 6,
+  "scramble": "L' L' F' U' D' R'",
+  "facelets": "UULUUBDDDFRFFRBFDBLLRFFRURRLDULDFLURBBFLLUBBBURRDBFDLD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_391",
+  "scramble_depth": 6,
+  "scramble": "R D' F U L' D",
+  "facelets": "UUURUURFFUBBURRDDDURRDFFRLFBBLDDRDDRFBBFLFLLDLLLUBLFBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_392",
+  "scramble_depth": 6,
+  "scramble": "F L' D' B' L R",
+  "facelets": "LLFLUFLLRBUUBRRUUFDFDFFDFRRRDBDDBURLBBBFLDFLDLUUUBRDBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_393",
+  "scramble_depth": 6,
+  "scramble": "L' L' R D R L'",
+  "facelets": "BUDBUDLULBRRFRRDRRUFUDFDBLBRURFDUFBULLFLLBLLUFBDFBDFRD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_394",
+  "scramble_depth": 6,
+  "scramble": "F D R' U R F",
+  "facelets": "LUFLUUBDUBRRBRBLFBLFRLFRDFFFUUDDRDDLFFDLLDBBRULDUBBURR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_395",
+  "scramble_depth": 6,
+  "scramble": "R' B' R F' D' B",
+  "facelets": "RRDUUURRBDRRDRDLDLFFRFFFDUULBBLDRDDFULULLULFFFBBLBBUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_396",
+  "scramble_depth": 6,
+  "scramble": "U' B R' B R' R'",
+  "facelets": "DRLUUFUUUBRFLRFFDDLLRFFBFFDDDRDDBUUBBBBRLLFLLUDLUBBRRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_397",
+  "scramble_depth": 6,
+  "scramble": "B' L F B' R U'",
+  "facelets": "LFFLULLBLUURRRRLLBFDFFFDFFURRBFDBUURDDDRLDRLDUUBUBBDBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_398",
+  "scramble_depth": 6,
+  "scramble": "L' U F' D L' D",
+  "facelets": "RFFRUULRRDBUDRRDLUBFFDFFDLBLURDDBLLFUUUFLBBRFLLBBBURDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_399",
+  "scramble_depth": 6,
+  "scramble": "B' F' R' B' F' R",
+  "facelets": "DDRUUFURFLLFDRUBLLLUUFFFFFUUURDDBDRBRLBRLRFLRDBBBBBDDL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_400",
+  "scramble_depth": 6,
+  "scramble": "D U' B' F D' U'",
+  "facelets": "BUBLULBUBLFLURURBRDBDLFLUFUFDFRDRFDFRBRDLDLFLUFURBRDBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_401",
+  "scramble_depth": 6,
+  "scramble": "R D L U D' U'",
+  "facelets": "RUFBUFBUFRRRRRRRRDUFDUFDFFDDDBDDBFFLULLBLLULLUBBUBDBLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_402",
+  "scramble_depth": 6,
+  "scramble": "D' F' B' D' F R'",
+  "facelets": "FLDUUBRUBUULRRBRRBDFLBFUURUBDFLDFLDRDLFDLDFFRBBLRBLDFU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_403",
+  "scramble_depth": 6,
+  "scramble": "D' D' R F R B'",
+  "facelets": "RLLUUFRLDBUURRURRFBFLBFBDDBLLUDDURRUDLDDLDURFBBFBBFLFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_404",
+  "scramble_depth": 6,
+  "scramble": "U L' R B' R' B'",
+  "facelets": "LDLFULFUURUFRRFRRUDRFDFFDFFBDDBDDRRRBLLBLLDLLUBUUBUBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_405",
+  "scramble_depth": 6,
+  "scramble": "B' U L B' U B'",
+  "facelets": "RRUUULLLDRDLRRBRRLBBBUFFUFFRDDFDDLUDURUULFBLFFBBDBBFLD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_406",
+  "scramble_depth": 6,
+  "scramble": "F' F' L R U D",
+  "facelets": "BBBDUUFFFDBDRRRDFDLLLUFDRRRFFFDDUBBBUFULLLUBULLLUBDRRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_407",
+  "scramble_depth": 6,
+  "scramble": "U' R L' R U B'",
+  "facelets": "BBDUUUDDDFRFRRFFFLRRRDFBDFRBDUBDUFRURLBDLLULLLUULBBBFL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_408",
+  "scramble_depth": 6,
+  "scramble": "F' L R D L' U'",
+  "facelets": "FFFUURUUUFFLRRRRFDLLLDFDBUURFFDDLDBBRBBLLBLLUDDDUBBRRB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_409",
+  "scramble_depth": 6,
+  "scramble": "D' L' R' F B' U",
+  "facelets": "FFLFULFBLUUUURUBRLRRFRFFUUURRRBDFBBBDDDDLDRLFBLLBBLDDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_410",
+  "scramble_depth": 6,
+  "scramble": "D F' F' R' L B'",
+  "facelets": "RBBBUBBDBRRRRRUBLRULUUFUDFDLULFDFLFFFLLDLLFRFDDUBBRDDU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_411",
+  "scramble_depth": 6,
+  "scramble": "R' B D' R' L F",
+  "facelets": "LRUBUBLLBDDBURBDRBUURRFFBBRRRFFDURDDFUFFLFULULDDLBDLLF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_412",
+  "scramble_depth": 6,
+  "scramble": "U' U' L' R' L R",
+  "facelets": "UUUUUUUUULLLRRRRRRBBBFFFFFFDDDDDDDDDRRRLLLLLLFFFBBBBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_413",
+  "scramble_depth": 6,
+  "scramble": "F D' R' F' U' L'",
+  "facelets": "LBUFURFURUULDRBRUBDLBRFRRFUDDFBDFBDRBLLBLFDLFFRUDBUDLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_414",
+  "scramble_depth": 6,
+  "scramble": "L' U' L' R U B'",
+  "facelets": "BBBFUUFFLFRDRRDRRLRRDBFDBFDUDBUDBFFFRLDDLLRLLLUULBBUUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_415",
+  "scramble_depth": 6,
+  "scramble": "F B R' U L' D",
+  "facelets": "DURFURFBBLBBRRRLFLRDDDFUFUUDBBLDRFFFRDDFLLRBLULBDBLUUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_416",
+  "scramble_depth": 6,
+  "scramble": "U L F R U' F'",
+  "facelets": "URRUUFURRBUBRRBRRBRDDLFFLFFDDDFDBFDLFLFLLBLLBUULUBDUBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_417",
+  "scramble_depth": 6,
+  "scramble": "L' B D U' L' R'",
+  "facelets": "UURDUBFFRFDFFRFDRDLLULFULLFBBLBDFDDLBLUBLUBUUDRRDBRBRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_418",
+  "scramble_depth": 6,
+  "scramble": "U' B U' F D' F",
+  "facelets": "RUURUUBDDLLLLRDRBRUFFRFFDBUBUFRDLRDBBBLULDFFLFFDBBRULD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_419",
+  "scramble_depth": 6,
+  "scramble": "F' U' B' L D' L",
+  "facelets": "BLBDURRURFFUDRUDBLBLUBFFBRRLDFUDRDFFULDFLDFBDRBLRBLUUL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_420",
+  "scramble_depth": 6,
+  "scramble": "L F' L R' D L'",
+  "facelets": "BUBBUBBRBRRRRRRRURUFUDFUUUUFFFFDLFFFLLLLLBLLLDBDDBDDDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_421",
+  "scramble_depth": 6,
+  "scramble": "B' D' U B' D F",
+  "facelets": "FDFUULDLFUBUURULRURFRFFRFFURRBUDDBRRDFBDLDDBDLBLLBLBBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_422",
+  "scramble_depth": 6,
+  "scramble": "B' R' B L R F",
+  "facelets": "BRLBUULLBRRUURUURFUUUFFFDFFRRRFDBFDDLLFLLDLLBBDDBBDRBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_423",
+  "scramble_depth": 6,
+  "scramble": "F L D' R' B' U'",
+  "facelets": "LBBLULLBBUFURRUUUDFLLUFUURLRDFRDFBBRDDDFLLRFFRRBBBDFDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_424",
+  "scramble_depth": 6,
+  "scramble": "F L' L' F R F",
+  "facelets": "RUBDUFRRULLDLRRFRRFFBFFBDDURRLUDBLDBDLUDLUDLBLBFUBFUBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_425",
+  "scramble_depth": 6,
+  "scramble": "L L B' F' B' L",
+  "facelets": "BDUBUUBRRDRLDRLURLDFFDFFRBBFLLFDDBUDRRRLLLDUUFBUFBUFBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_426",
+  "scramble_depth": 6,
+  "scramble": "L' R' F' B' F L",
+  "facelets": "DLLBUBUUBRRFRRURRBLFUFFUFFUDDFDDFDRRFDBLLLLLLUURBBBDDB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_427",
+  "scramble_depth": 6,
+  "scramble": "D' R U' D' L D'",
+  "facelets": "FFRBUURUUFFDBRRFFLFLLUFDULLBDDBDDLFBRLURLBURRBRDUBDDLB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_428",
+  "scramble_depth": 6,
+  "scramble": "L B' D' B' F D",
+  "facelets": "UDFBUUFLLBRLURLUFFRUURFFRFRBDBUDRBRRFLDFLDDBDDBLDBLUBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_429",
+  "scramble_depth": 6,
+  "scramble": "R' B U' D' R L",
+  "facelets": "LBLBUUFUDBRFBRFBDURLLRFLRRLBFUFDBRDRFUDFLDULDURDUBDBLF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_430",
+  "scramble_depth": 6,
+  "scramble": "D' R F' R D' R'",
+  "facelets": "UUFUUFBBBLRLDRLDRFDDDFFRRRRUUFLDBLDRLLRLLUFFBDBBDBBUFU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_431",
+  "scramble_depth": 6,
+  "scramble": "B F D' B' F' L'",
+  "facelets": "FUUFUUFUBLRRDRRRBRDFDRFRBFUUDFLDLDDDLLLLLFRDLBBUBBUBBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_432",
+  "scramble_depth": 6,
+  "scramble": "U F' R R U R",
+  "facelets": "BUDRUBDDLBRFBRLDDLRRURFURFRFLFDDFDDFRFBLLULLULFUUBBUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_433",
+  "scramble_depth": 6,
+  "scramble": "L B' R' F L' R",
+  "facelets": "ULUFUFULLDUBRRURRURUBFFFRUFBRDBDDDRRFDFLLLFDDLDLBBBBBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_434",
+  "scramble_depth": 6,
+  "scramble": "F' D B D' U' L'",
+  "facelets": "UURFURFURFFFDRDRBBLLUDFFDFDBLBBDLLDLBUUBLLDULDRRRBRUBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_435",
+  "scramble_depth": 6,
+  "scramble": "B' F L R F L'",
+  "facelets": "LLFFUFRLDBUULRRFUUUULFFFFDRRRUDDBRRBFRBDLDDLDLBDUBBLBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_436",
+  "scramble_depth": 6,
+  "scramble": "L' U U L' B U'",
+  "facelets": "RFFRUULDDBBURRDRRFFLLBFFBFFUDDUDDRRRBBDULLBLLLLDBBFUUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_437",
+  "scramble_depth": 6,
+  "scramble": "U' F D' R' L R",
+  "facelets": "DUUBUURLBUFFURRBBBUFLUFLLRRFDDFDDUDDFLBFLBLDDRRRBBRLLF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_438",
+  "scramble_depth": 6,
+  "scramble": "B' B' R U' U' D",
+  "facelets": "FUUFUUFDDRLLRRRFFUUBBFFDRLLUDDUDDBBBRRRRLLDBBFFDUBBLLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_439",
+  "scramble_depth": 6,
+  "scramble": "U B' F F B' L'",
+  "facelets": "FDDFUURDDLBLLRLFRFUFFDFFURRLUUBDDBUURRBFLLRRBBBDBBULLD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_440",
+  "scramble_depth": 6,
+  "scramble": "F R' U' B R' F",
+  "facelets": "URBUUBDDBUDDURURRUFFLFFLLLUFFFDDUDLLBBRBLRBLDLDRFBRFBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_441",
+  "scramble_depth": 6,
+  "scramble": "F' B R' R' R' F",
+  "facelets": "RRFUUFUUURDDRRRFDDFFFFFFLDLDRDDDBLLBULLULLULBRBBUBBRBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_442",
+  "scramble_depth": 6,
+  "scramble": "F' L' R F B R",
+  "facelets": "DRLFUFLLLFRFRRDBDBDDDFFBDDLRRUBDBULUFUBULLFLBUURFBBRUR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_443",
+  "scramble_depth": 6,
+  "scramble": "D' L' R D' U D'",
+  "facelets": "RFFUUURFFUBUBRRLLFBRRDFDULUBDBBDBLDLDFDLLFBRRLLFUBUDRD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_444",
+  "scramble_depth": 6,
+  "scramble": "B R D D F D",
+  "facelets": "RRFUUFDLLURRURRBDDRFFBFFDDLBBUDDRDDRULBULLFFLUBBUBBFLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_445",
+  "scramble_depth": 6,
+  "scramble": "B F' R' F' B R'",
+  "facelets": "DRBUUBDRLFLLDRDFLLRUDFFBFFDUURDDFUUFBLBRLRRLRUDLFBBUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_446",
+  "scramble_depth": 6,
+  "scramble": "D U' R U F' R",
+  "facelets": "UUDUULUFLDDRRRRFFRFDBRFBFFRDLUDDUDDBLLLLLFBBLFBBUBBURR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_447",
+  "scramble_depth": 6,
+  "scramble": "U L D' U' L D'",
+  "facelets": "FUUDUUBBLURRRRRLLDULFUFFBBDDDFDDFLURULLFLLBRRBBRBBDFFD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_448",
+  "scramble_depth": 6,
+  "scramble": "F R' D' L' D' R",
+  "facelets": "FUUFUUULBLRRLRRURRFFDRFDRBBFDLFDDDBDDDLLLFRUUBBLBBUBLF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_449",
+  "scramble_depth": 6,
+  "scramble": "D' L D R' U R'",
+  "facelets": "BBFUUDBBFDRUBRRDRRRRLUFUFLBRFRDDUDDUUFUFLLLLDLLLFBDFBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_450",
+  "scramble_depth": 6,
+  "scramble": "D B U F L' R",
+  "facelets": "LURLURLLDFUUFRBDDBFFRDFDLFBBRRBDRLLUDDDFLBFUUFLBRBURBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_451",
+  "scramble_depth": 6,
+  "scramble": "L' U' B R' B' D",
+  "facelets": "UUUUUBFFBDDFFRRDFFLLRDFUFLLRBBRDDBFLBBULLLLDDRRRBBUDRU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_452",
+  "scramble_depth": 6,
+  "scramble": "U L' F' D' L' U'",
+  "facelets": "UURUURRRBLFFDRRBBUUUDLFFLRRFDDUDDUBLLLBLLDFFDDBBBBFFLR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_453",
+  "scramble_depth": 6,
+  "scramble": "D' D' B' R' L D",
+  "facelets": "FLBFUBFUBUUURRLUBURFLUFURLLBFFRDDBFFDDDRLLDBDRBLDBDRRL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_454",
+  "scramble_depth": 6,
+  "scramble": "R F' F' R' F' U",
+  "facelets": "RUURUULUUBBBURRFLLFRRFFFDDDRRRDDFDDFFFDLLDLLBLLUBBBUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_455",
+  "scramble_depth": 6,
+  "scramble": "L' U D' B' L' U",
+  "facelets": "RDRUULUUDLUURRFBBFBBFDFFURRLDDLDDLRUDRRFLFBBBFLFLBULBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_456",
+  "scramble_depth": 6,
+  "scramble": "F L R' U' R' D'",
+  "facelets": "BBRUUDBBRURUFRUFBRLLBUFLURULULRDDFFFDBDLLLLFBFRRFBDDDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_457",
+  "scramble_depth": 6,
+  "scramble": "L' B' U D' B' D",
+  "facelets": "DDDUULUULUUFRRFRRURRFDFFRFFBDDUDDURRBFFBLLBBDLBLLBLBBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_458",
+  "scramble_depth": 6,
+  "scramble": "U L' R' F L L",
+  "facelets": "BUBBUBLLLFRRURRLRRUDDUFRUUURBBFDFLDFRLFDLFBLFDLUDBFDBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_459",
+  "scramble_depth": 6,
+  "scramble": "U' B' B' L R' D'",
+  "facelets": "RDRBUBBUBLLBFRRDRDDLDUFUFRRLFFDDULFFFRRLLBUFUUBUDBDLLB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_460",
+  "scramble_depth": 6,
+  "scramble": "D U' U' F' D' D'",
+  "facelets": "UUUUUULRFDLLDRRBBUBFLBFLRRRDDDDDDBLRRRULLUDFFFFFBBBBFL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_461",
+  "scramble_depth": 6,
+  "scramble": "L' R F' F' D' R",
+  "facelets": "FUDFUDBDRULLBRRURRDFBDFDLRBFBLUDUFBULLRLLRDFDBBUFBUFLR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_462",
+  "scramble_depth": 6,
+  "scramble": "D B R D' U F",
+  "facelets": "UURUURBLDLBBFRRFBBDFFDFRDDRFFUDDLDDLFFRULRLLRULLUBBUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_463",
+  "scramble_depth": 6,
+  "scramble": "D D B' R L R'",
+  "facelets": "FLLFUUFUURRURRULLURFFUFFUBBFDDFDDBRRDDDRLLRLLBBLBBDBBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_464",
+  "scramble_depth": 6,
+  "scramble": "L D' R B' F' L'",
+  "facelets": "DLLFUFUBDLRBDRUDRFLDFDFRRURULFLDBLRRRUBLLFFFBDDBBBBUUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_465",
+  "scramble_depth": 6,
+  "scramble": "R' D L L U' B'",
+  "facelets": "LLDUUUDDFRFBRRBFFBBBDBFUBLLUDDUDDURUUBLFLLFLLRFFRBRRDR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_466",
+  "scramble_depth": 6,
+  "scramble": "L B D U U F",
+  "facelets": "UUBUUBDLDRLLRRDRFFBUBLFBLFBURULDDLDDRRLULFDDFUFFBBBRRF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_467",
+  "scramble_depth": 6,
+  "scramble": "R L F' L D F",
+  "facelets": "DUFDUFLLLDRRRRRRUUBBBUFDFFDRDBDDLBBLLLULLFUBDUBFUBFFRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_468",
+  "scramble_depth": 6,
+  "scramble": "B U R B' D' U",
+  "facelets": "UUUUUUFFFLBBRRURRRRRUFFDDDDBBBDDBDDBRRDLLLFFLLFFLBBULL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_469",
+  "scramble_depth": 6,
+  "scramble": "D F R B B L'",
+  "facelets": "LDDLUFLLFUUBFRLFRLFFRDFDFFDLRRUDBUUUDDDLLBRRURRBBBUBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_470",
+  "scramble_depth": 6,
+  "scramble": "R' R' U U R' U",
+  "facelets": "DDDUUUFFFUFBLRRLRRLRRFFUFFUDDBDDBDDBFBULLLLLLRRRUBBUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_471",
+  "scramble_depth": 6,
+  "scramble": "U B L R L' R",
+  "facelets": "BRDUUDUULDRRDRRDBBRRBFFBFFBDDRDDUFLUUFFULLULLFBLFBLRBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_472",
+  "scramble_depth": 6,
+  "scramble": "U' U' R' F' L' F",
+  "facelets": "UUBBUBLLUBRRLRRLRRDDRFFUFFUDDBBDFFDFFUBRLLRLLDFLDBUDBU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_473",
+  "scramble_depth": 6,
+  "scramble": "L' U' B' L L L",
+  "facelets": "LLBDUUDFFDFURRURRUBLLBFFRFFBDDBDDURFULLBLLBDDRUFRBURBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_474",
+  "scramble_depth": 6,
+  "scramble": "U' F' U' U' F R'",
+  "facelets": "RRBUUBUULURRBRRUUULLFFFUFFFDDRDDRDDRDFBLLLLLLDFFDBBBBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_475",
+  "scramble_depth": 6,
+  "scramble": "B' L F U' U' F",
+  "facelets": "DLLUUBDDULDFLRUBRUFFBFFBFFRUUDFDDFRRBRRLLRLLRUULBBDBBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_476",
+  "scramble_depth": 6,
+  "scramble": "D U B' U U B",
+  "facelets": "FUUUUUFLBDFBRRRFFFLBRFFFLLLDDDDDDBDDUBUULLUBBLLRBBRRRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_477",
+  "scramble_depth": 6,
+  "scramble": "B' B' U B R' U'",
+  "facelets": "BBBLUUBUURRLBRRBRRDFFFFDFFDDDLDDFFRFRBRULLULLUUUDBLDBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_478",
+  "scramble_depth": 6,
+  "scramble": "L B' B' F F U",
+  "facelets": "DBDDUDFUFDBBLRLLRLLRLFFUFFUUUBFDDUUBFFURLRRLRRLRDBBDBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_479",
+  "scramble_depth": 6,
+  "scramble": "F' R B L B' D",
+  "facelets": "ULUBUFRRFDDBRRRRFDDFLUFDLUUDFFDDLBBBFUFLLLUBBLDLUBBRRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_480",
+  "scramble_depth": 6,
+  "scramble": "R' B' L L D F",
+  "facelets": "DLLDUBFDFRRUURUBFULBDLFFDUUBRRRDDRFFLLULLUDDLBBFBBFRRB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_481",
+  "scramble_depth": 6,
+  "scramble": "D R U F' U' D",
+  "facelets": "UUFUUFUUURDDDRRFFLFFFRFLBBLDDDDDLBBBLLLLLFURRRBBUBBDRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_482",
+  "scramble_depth": 6,
+  "scramble": "B F R' D F' F'",
+  "facelets": "RRBUUBRDLBDDDRRDFLDLUUFFRFFBLLLDRFFFULFULRRBDLBBDBBUUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_483",
+  "scramble_depth": 6,
+  "scramble": "R' U' R U' R U",
+  "facelets": "BBLUUUFFBURFRRLUFFRRLFFDFFRDDBDDUDDRDBDLLLLLLURRUBBUBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_484",
+  "scramble_depth": 6,
+  "scramble": "B F' B L D D",
+  "facelets": "BDDBUUBRRDRLDRLUUUDFFUFFBBLUUFDDFLLFRRRLLLDRLBBUBBDRFF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_485",
+  "scramble_depth": 6,
+  "scramble": "R L' F U' L U'",
+  "facelets": "LLLFUFUURFLBURRFRRLLUUFFFDDLRRFDBDDBFRBLLBBDUDDDUBBUBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_486",
+  "scramble_depth": 6,
+  "scramble": "U D' F' B L L",
+  "facelets": "FRBDUUFRBDBDDRDDBDLFRLFRLFRBLFUDDBLFUFUULUUFULBRLBRLBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_487",
+  "scramble_depth": 6,
+  "scramble": "U B F' B' D' L",
+  "facelets": "UUUBUULRRDBBDRRBBBUFFUFFBRRRDDRDDDDDRLFFLFFUULLFBBLLLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_488",
+  "scramble_depth": 6,
+  "scramble": "B' B' B' R' B' L",
+  "facelets": "DUUBUBBUBDDRRRRRRBUFRUFUUFUFDFFDFFRDFLLLLLLLLBBRBBDLDD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_489",
+  "scramble_depth": 6,
+  "scramble": "R B U R U' U'",
+  "facelets": "DFFDUUBUUFFDRRUDDURLLFFBFFLDDBDDBLLFRRUULLULLRRBRBBRBB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_490",
+  "scramble_depth": 6,
+  "scramble": "L F U R' F R",
+  "facelets": "LBBLURDDBLULURRURRFFDFFFUUFBBRFDDFDDUURLLRLLRULFBBDBBD",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_491",
+  "scramble_depth": 6,
+  "scramble": "R' F' B' U' R B'",
+  "facelets": "FDBLUFLUFDDLRRBBUBDLLFFFFFRLLDDDBUUURBBRLUFLUUBDRBDRRR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_492",
+  "scramble_depth": 6,
+  "scramble": "L' U R' D' R' F",
+  "facelets": "FFLUUDULFURUURBDBDBDRRFRLBBURRDDUBBRDFRLLFDFFBLLDBUFLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_493",
+  "scramble_depth": 6,
+  "scramble": "R L L F U L",
+  "facelets": "FDDFUUUFFUBFURRFRRLRRLFFLDDDRRFDBDDBLLBLLBBDBLLUUBUUBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_494",
+  "scramble_depth": 6,
+  "scramble": "R' B' U' L' F' B",
+  "facelets": "UUBFUUFRRFFRDRRDRULUULFFDDRLLFBDFBBBBLUBLUDDFDBRDBRLLL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_495",
+  "scramble_depth": 6,
+  "scramble": "D B U F' U' L'",
+  "facelets": "FRFRURRURDFLDRDDFDFFFDFLLFLBLBBDDBLBLUULLBUUUDBURBURBR",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_496",
+  "scramble_depth": 6,
+  "scramble": "L' F' F' L B' L",
+  "facelets": "BLLBUUUDBLRULRULRURFDUFDUFDFUFFDDDRRDDFRLLRLLBBRBBFBBF",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_497",
+  "scramble_depth": 6,
+  "scramble": "R L' D' B' L B",
+  "facelets": "FUFLUFLUFRRRRRRUBRDFDFFDFRRDBBDDDBFDLBBLLLLLLUBUUBUBDU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_498",
+  "scramble_depth": 6,
+  "scramble": "U' B' L' R F L'",
+  "facelets": "RLLFUFFLLFRFURFFUUUDDBFLBDDLRRUDRURRBDRLLDBBDUBDUBFBBL",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1_k6_499",
+  "scramble_depth": 6,
+  "scramble": "L D' B' L' B D'",
+  "facelets": "BUUUUURUURRRRRRUBBDFFDFFBBLDDFDDLLLLLLFLLFDRRBBDBBDUFF",
+  "optimal_length": null
+ }
+]
