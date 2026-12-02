@@ -16,6 +16,9 @@ results/*
 !results/.gitkeep
 checkpoints/
 
+# Backups written by analysis/label_tier1.py (unlabeled originals)
+data/*.json.bak
+
 # OS / editor
 .DS_Store
 .vscode/

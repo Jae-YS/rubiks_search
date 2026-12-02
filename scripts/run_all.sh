@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Parallel benchmark runner.
-# Usage:  bash scripts/run_all_parallel.sh test           (correctness checks + tiny run, ~minutes)
-#         bash scripts/run_all_parallel.sh pilot [JOBS]   (20 states per depth, timing estimate)
-#         bash scripts/run_all_parallel.sh full  [JOBS]   (the real runs; requires test to pass)
+# Usage:  bash scripts/run_all.sh test           (correctness checks + tiny run, ~minutes)
+#         bash scripts/run_all.sh pilot [JOBS]   (20 states per depth, timing estimate)
+#         bash scripts/run_all.sh full  [JOBS]   (the real runs; requires test to pass)
 # JOBS defaults to the number of performance cores on this Mac.
 # Re-running skips jobs that already finished (marker files in $OUT/logs).
 set -euo pipefail
@@ -11,6 +11,9 @@ MODE=${1:-test}
 DEFAULT_JOBS=$(sysctl -n hw.perflevel0.physicalcpu 2>/dev/null || sysctl -n hw.ncpu)
 JOBS=${2:-$DEFAULT_JOBS}
 TL=300                      # seconds per state, same for every method
+TIER=${TIER:-tier1}
+DEPTHS=${DEPTHS:-"14 12 10 8 6"}
+WEIGHTS=${WEIGHTS:-"1 1.5 2 3 5"}
 IDA="--solver ida_numba"    # IDA* implementation used for every IDA* job
 SELFTEST=results/selftest   # test mode's own folder; never touches benchmark results
 
@@ -63,7 +66,7 @@ EOF
       --testset data/tier1_k8.json --limit 3 --time-limit 60 --out $OUT/wastar_pdb_w2_k8.csv
 
   touch "$OUT/PASSED"
-  echo "TEST PASSED. Next: bash scripts/run_all_parallel.sh pilot"
+  echo "TEST PASSED. Next: bash scripts/run_all.sh pilot"
   exit 0
 fi
 
@@ -77,7 +80,7 @@ else
   echo "unknown mode '$MODE' (use test, pilot or full)"; exit 1
 fi
 
-export OUT=results/$MODE
+if [ "$TIER" = "tier1" ]; then export OUT=results/$MODE; else export OUT=results/${TIER}_$MODE; fi
 mkdir -p "$OUT/logs"
 JOBFILE=$OUT/jobs.txt
 : > "$JOBFILE"
@@ -88,12 +91,11 @@ add () {   # add <csv-name> <testset> <limit> <solver args...>
   echo "$name $* --testset $set_ --limit $lim --time-limit $TL --out $OUT/$name.csv" >> "$JOBFILE"
 }
 
-for k in 14 12 10 8 6; do   # deepest first, so the longest jobs start early
-  T=data/tier1_k$k.json
+for k in $DEPTHS; do
+  T=data/${TIER}_k$k.json
 
-  # Main methods: all states
   add ida_pdb_k$k $T $MAIN $IDA --heuristic pdb
-  for w in 1 1.5 2 3 5; do
+  for w in $WEIGHTS; do
     add wastar_pdb_w${w}_k$k $T $MAIN --solver wastar --heuristic pdb --weight $w
   done
 

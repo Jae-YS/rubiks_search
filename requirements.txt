@@ -3,4 +3,5 @@ numba>=0.58
 # later:
 # torch            # learned heuristic
 # kociemba         # Tier-2 reference solver (takes cube.to_facelets() strings)
-# pandas matplotlib  # analysis + plots
+pandas 
+matplotlib  # analysis + plots
