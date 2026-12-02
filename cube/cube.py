@@ -145,7 +145,6 @@ def is_valid(state: State) -> bool:
     )
 
 
-# -- facelets --
 # Sticker indices: U1..U9 = 0..8, R = 9..17, F = 18..26, D = 27..35,
 # L = 36..44, B = 45..53 (each face read row by row, Kociemba layout).
 _CORNER_FACELETS = [
@@ -165,7 +164,7 @@ def to_facelet_colors(state: State) -> List[int]:
     """54 sticker colors as ints 0..5 (U,R,F,D,L,B)."""
     f = [0] * 54
     for face in range(6):
-        f[9 * face + 4] = face  # centers are fixed
+        f[9 * face + 4] = face 
     for pos in range(8):
         cub, ori = state[pos], state[8 + pos]
         for n in range(3):

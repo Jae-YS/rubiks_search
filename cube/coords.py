@@ -32,7 +32,7 @@ def _perm_rank(perm: Sequence[int]) -> int:
 def corner_index(state: State) -> int:
     rank = _perm_rank(state[0:8])
     ori = 0
-    for i in range(7):                    # 8th orientation is implied
+    for i in range(7):                   
         ori = ori * 3 + state[8 + i]
     return rank * 2187 + ori
 

@@ -28,12 +28,12 @@ def random_state(rng: random.Random) -> State:
     """Tier 2: a uniformly random reachable state (sample cubies, fix parity)."""
     cp = list(range(8)); rng.shuffle(cp)
     ep = list(range(12)); rng.shuffle(ep)
-    if _parity(cp) != _parity(ep):          # permutation parities must match
+    if _parity(cp) != _parity(ep):          
         ep[0], ep[1] = ep[1], ep[0]
     co = [rng.randrange(3) for _ in range(7)]
-    co.append((-sum(co)) % 3)                # twist sum must be 0 mod 3
+    co.append((-sum(co)) % 3)                
     eo = [rng.randrange(2) for _ in range(11)]
-    eo.append(sum(eo) % 2)                   # flip sum must be 0 mod 2
+    eo.append(sum(eo) % 2)                   
     state = tuple(cp) + tuple(co) + tuple(ep) + tuple(eo)
     assert is_valid(state)
     return state 

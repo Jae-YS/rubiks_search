@@ -28,13 +28,13 @@ def main():
     os.makedirs(args.out, exist_ok=True)
 
     for k in args.depths:
-        rng = random.Random(f"{args.seed}-{args.tag}-{k}")   # one stream per depth
+        rng = random.Random(f"{args.seed}-{args.tag}-{k}")   
         items = []
         for i in range(args.n):
             moves, s = random_walk(k, rng)
             items.append({"id": f"{args.tag}_k{k}_{i:03d}", "scramble_depth": k,
                           "scramble": format_moves(moves), "facelets": to_facelets(s),
-                          "optimal_length": None})   # filled in by labeling runs
+                          "optimal_length": None})   
         path = os.path.join(args.out, f"{args.tag}_k{k}.json")
         json.dump(items, open(path, "w"), indent=1)
         print(f"wrote {path} ({len(items)} states)")

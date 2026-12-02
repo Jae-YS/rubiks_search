@@ -25,7 +25,11 @@ FIELDS = ["run_id", "solver", "heuristic", "weight", "instance", "scramble_depth
 def build(args):
     kw = dict(time_limit=args.time_limit, node_limit=args.node_limit,
               track_memory=args.track_memory)
-    h = HEURISTICS[args.heuristic]
+    if args.heuristic == "pdb":
+        from solvers.pdb import PatternDatabaseHeuristic
+        h = PatternDatabaseHeuristic("pdb")
+    else:
+        h = HEURISTICS[args.heuristic]
     if args.solver == "ida":
         return IDAStarSolver(h, **kw)
     if args.solver == "wastar":
@@ -38,7 +42,7 @@ def build(args):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--solver", choices=["ida", "wastar", "bfs"], required=True)
-    ap.add_argument("--heuristic", choices=sorted(HEURISTICS), default="misplaced")
+    ap.add_argument("--heuristic", choices=sorted(HEURISTICS) + ["pdb"], default="misplaced")
     ap.add_argument("--weight", type=float, default=1.0)
     ap.add_argument("--testset", required=True)
     ap.add_argument("--limit", type=int, default=None, help="only first N instances")
@@ -61,7 +65,8 @@ def main():
         for it in items:
             r = solver.solve(from_facelets(it["facelets"]))
             w.writerow({"run_id": run_id, "solver": solver.name,
-                        "heuristic": args.heuristic, "weight": args.weight,
+                        "heuristic": args.heuristic,
+                        "weight": args.weight if args.solver == "wastar" else "",
                         "instance": it["id"], "scramble_depth": it.get("scramble_depth"),
                         "status": r.status, "verified": r.verified, "length": r.length,
                         "optimal_length": it.get("optimal_length"),

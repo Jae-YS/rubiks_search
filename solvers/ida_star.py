@@ -22,7 +22,7 @@ class IDAStarSolver(Solver):
     def _search(self, start: State) -> Optional[List[int]]:
         bound = self.h(start)
         path: List[int] = []
-        self.iterations = []                      # (bound, nodes so far) per iteration
+        self.iterations = []                      
         while bound <= self.max_bound:
             t = self._dfs(start, 0, bound, path)
             self.iterations.append((bound, self.nodes_expanded))

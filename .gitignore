@@ -1,6 +1,21 @@
+# Python
 __pycache__/
-*.pyc
-results/*.csv
-pdb/*.npy
-checkpoints/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
 venv/
+.venv/
+
+# Pattern databases (large, regenerable: ~170 MB)
+pdb/*.npy
+
+# Benchmark outputs (pilot/ and full/ from scripts/run_all.sh)
+results/**/*.csv
+!results/.gitkeep
+checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
