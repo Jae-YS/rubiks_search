@@ -10,8 +10,9 @@ venv/
 # Pattern databases (large, regenerable: ~170 MB)
 pdb/*.npy
 
-# Benchmark outputs (pilot/ and full/ from scripts/run_all.sh)
-results/**/*.csv
+# Benchmark outputs (pilot/, full/, selftest/ from scripts/run_all.sh):
+# CSVs, logs/*.log, logs/*.done, jobs.txt, PASSED markers
+results/*
 !results/.gitkeep
 checkpoints/
 

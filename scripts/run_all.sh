@@ -1,16 +1,82 @@
 #!/usr/bin/env bash
-# Parallel version of run_all.sh.
-# Usage:  bash scripts/run_all_parallel.sh pilot [JOBS]   (20 states per depth)
-#         bash scripts/run_all_parallel.sh full  [JOBS]   (the real runs)
+# Parallel benchmark runner.
+# Usage:  bash scripts/run_all_parallel.sh test           (correctness checks + tiny run, ~minutes)
+#         bash scripts/run_all_parallel.sh pilot [JOBS]   (20 states per depth, timing estimate)
+#         bash scripts/run_all_parallel.sh full  [JOBS]   (the real runs; requires test to pass)
 # JOBS defaults to the number of performance cores on this Mac.
 # Re-running skips jobs that already finished (marker files in $OUT/logs).
 set -euo pipefail
 
-MODE=${1:-pilot}
+MODE=${1:-test}
 DEFAULT_JOBS=$(sysctl -n hw.perflevel0.physicalcpu 2>/dev/null || sysctl -n hw.ncpu)
 JOBS=${2:-$DEFAULT_JOBS}
-if [ "$MODE" = "full" ]; then MAIN=500; SIDE=100; else MAIN=20; SIDE=20; fi
 TL=300                      # seconds per state, same for every method
+IDA="--solver ida_numba"    # IDA* implementation used for every IDA* job
+SELFTEST=results/selftest   # test mode's own folder; never touches benchmark results
+
+# One process per core: stop numpy/BLAS/numba from spawning extra threads.
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+       VECLIB_MAXIMUM_THREADS=1 NUMBA_NUM_THREADS=1
+
+# -- checks --
+for f in pdb/corners.npy pdb/edges_a.npy pdb/edges_b.npy; do
+  [ -e "$f" ] || { echo "missing $f - build it first: python3 -m solvers.pdb"; exit 1; }
+done
+
+# -- test --
+if [ "$MODE" = "test" ]; then
+  OUT=$SELFTEST
+  rm -rf "$OUT"; mkdir -p "$OUT"
+
+  echo "== 1/3 unit tests"
+  python3 -m unittest discover -s tests -t .
+
+  echo "== 2/3 numba IDA* matches Python IDA* (lengths and node counts)"
+  python3 - <<'EOF'
+import random, sys
+from cube.scramble import random_walk
+from solvers.ida_star import IDAStarSolver
+from solvers.ida_star_numba import NumbaIDAStarSolver, HAVE_NUMBA
+from solvers.heuristics import manhattan
+from solvers.pdb import PatternDatabaseHeuristic
+
+if not HAVE_NUMBA:
+    sys.exit("numba is not installed: pip install numba")
+rng = random.Random(1)
+cases = [random_walk(k, rng)[1] for k in (4, 6, 8) for _ in range(4)]
+for name, py_h in [("manhattan", manhattan), ("pdb", PatternDatabaseHeuristic("pdb"))]:
+    fast, slow = NumbaIDAStarSolver(name), IDAStarSolver(py_h)
+    for s in cases:
+        a, b = slow.solve(s), fast.solve(s)
+        if not (b.verified and a.length == b.length and a.nodes_expanded == b.nodes_expanded):
+            sys.exit(f"MISMATCH ({name}): python {a.length}/{a.nodes_expanded} "
+                     f"numba {b.length}/{b.nodes_expanded}")
+    print(f"  {name}: OK on {len(cases)} states")
+EOF
+
+  echo "== 3/3 tiny benchmark run (3 states each)"
+  for k in 6 10 14; do
+    python3 -m scripts.run_benchmark $IDA --heuristic pdb \
+        --testset data/tier1_k$k.json --limit 3 --time-limit 60 --out $OUT/ida_pdb_k$k.csv
+  done
+  python3 -m scripts.run_benchmark --solver wastar --heuristic pdb --weight 2 \
+      --testset data/tier1_k8.json --limit 3 --time-limit 60 --out $OUT/wastar_pdb_w2_k8.csv
+
+  touch "$OUT/PASSED"
+  echo "TEST PASSED. Next: bash scripts/run_all_parallel.sh pilot"
+  exit 0
+fi
+
+# -- pilot / full --
+if [ "$MODE" = "full" ]; then
+  MAIN=500; SIDE=100
+  [ -e "$SELFTEST/PASSED" ] || { echo "run 'test' mode first and make sure it passes"; exit 1; }
+elif [ "$MODE" = "pilot" ]; then
+  MAIN=20; SIDE=20
+else
+  echo "unknown mode '$MODE' (use test, pilot or full)"; exit 1
+fi
+
 export OUT=results/$MODE
 mkdir -p "$OUT/logs"
 JOBFILE=$OUT/jobs.txt
@@ -26,33 +92,37 @@ for k in 14 12 10 8 6; do   # deepest first, so the longest jobs start early
   T=data/tier1_k$k.json
 
   # Main methods: all states
-  add ida_pdb_k$k $T $MAIN --solver ida --heuristic pdb
+  add ida_pdb_k$k $T $MAIN $IDA --heuristic pdb
   for w in 1 1.5 2 3 5; do
     add wastar_pdb_w${w}_k$k $T $MAIN --solver wastar --heuristic pdb --weight $w
   done
 
   # Heuristic comparison: subset, only depths where they can finish
   if [ $k -le 12 ]; then
-    add ida_manhattan_k$k $T $SIDE --solver ida --heuristic manhattan
+    add ida_manhattan_k$k $T $SIDE $IDA --heuristic manhattan
     for w in 1 2 5; do
       add wastar_manhattan_w${w}_k$k $T $SIDE --solver wastar --heuristic manhattan --weight $w
     done
-  fi
-  if [ $k -le 8 ]; then
-    add ida_misplaced_k$k $T $SIDE --solver ida --heuristic misplaced
   fi
 done
 
 if [ ! -s "$JOBFILE" ]; then echo "Nothing to run, all jobs done -> $OUT/"; exit 0; fi
 
-# One process per core: stop numpy/BLAS from spawning extra threads.
-export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+# Compile numba once before going parallel, so jobs don't all compile at the same time.
+echo "warming up numba cache..."
+python3 -c "
+import random
+from cube.scramble import random_walk
+from solvers.ida_star_numba import NumbaIDAStarSolver
+NumbaIDAStarSolver('pdb').solve(random_walk(6, random.Random(0))[1])
+NumbaIDAStarSolver('manhattan').solve(random_walk(6, random.Random(0))[1])
+"
 
 echo "$(wc -l < "$JOBFILE" | tr -d ' ') jobs, $JOBS at a time. Logs in $OUT/logs/"
 xargs -P "$JOBS" -L 1 sh -c '
   name=$0
   echo "$(date +%H:%M:%S) start  $name"
-  if python -m scripts.run_benchmark "$@" > "$OUT/logs/$name.log" 2>&1; then
+  if python3 -m scripts.run_benchmark "$@" > "$OUT/logs/$name.log" 2>&1; then
     touch "$OUT/logs/$name.done"
     echo "$(date +%H:%M:%S) done   $name"
   else
