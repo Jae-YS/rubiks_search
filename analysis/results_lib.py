@@ -1,4 +1,5 @@
 import glob
+import os
 import pandas as pd
 
 KEY = ["solver", "heuristic", "weight", "instance"]
@@ -19,8 +20,12 @@ def load(folders="results/full", dedupe=True):
     if isinstance(folders, str):
         folders = [folders]
     files = [f for d in folders for f in sorted(glob.glob(f"{d}/*.csv"))]
+    empty = [f for f in files if os.path.getsize(f) == 0]   # job still on its first state, or crashed
+    for f in empty:
+        print(f"warning: skipping empty file {f}")
+    files = [f for f in files if f not in empty]
     if not files:
-        raise SystemExit(f"no result CSVs in {folders}")
+        raise SystemExit(f"no result CSVs with data in {folders}")
     df = pd.concat((pd.read_csv(f) for f in files), ignore_index=True)
     df.loc[df.solver != "weighted_astar", "weight"] = float("nan")   # fixes old IDA* rows
     if dedupe:
