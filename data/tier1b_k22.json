@@ -74,7 +74,7 @@
   "scramble_depth": 22,
   "scramble": "L L U B U R' L R' R' F' L' B F' R' L' F L' F' U B F' B'",
   "facelets": "RBFDUBDRBDRDURDURUBFRLFFDURLLBBDUFDBFFLRLFUUFRLUBBDLLL",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k22_011",
@@ -130,7 +130,7 @@
   "scramble_depth": 22,
   "scramble": "D' U F' L' B U' F D D U' D' U D R B D R' R' B F D' R",
   "facelets": "ULDRUDDLRFFFBRULLBBFUBFURRUDUBDDDDUUFBLFLDBRFLBLFBRRLR",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k22_019",

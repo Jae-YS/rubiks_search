@@ -53,7 +53,7 @@
   "scramble_depth": 24,
   "scramble": "L' U D' R' F B B L' U' F F D U' D' L B' R' L' F' B' R' B' B' R'",
   "facelets": "DRBBUURURDLUBRRFLLBBFLFDLRRDUULDDLFFLRDFLBUFBRFFDBDUUB",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k24_008",

@@ -11,7 +11,7 @@
   "scramble_depth": 18,
   "scramble": "R L' B D' F B F' D R' B U' D B L U B' U D",
   "facelets": "FFUUUUFLUFRRRRBBBURULRFFBLLLDUDDUBDFDFDDLBRRDBLLLBBRFD",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_002",
@@ -39,7 +39,7 @@
   "scramble_depth": 18,
   "scramble": "F' U R U F F B L' R D' B U D R R D' F U",
   "facelets": "FLBLUDFBBLRUFRRUBFDDDUFURRBFFLFDLRRDLDLBLLDDURFUBBURUB",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_006",
@@ -67,28 +67,28 @@
   "scramble_depth": 18,
   "scramble": "F' D' R U' D U U R' D' U' U' U' R' F L U U R'",
   "facelets": "UUFDUBURRBRLLRBFUFBFDFFBFUURLLBDRBDRLRRFLDDDDDFBUBLULL",
-  "optimal_length": null
+  "optimal_length": 14
  },
  {
   "id": "tier1b_k18_010",
   "scramble_depth": 18,
   "scramble": "B' R F F B' R' F' R L' B' D L U' U' D U' B F'",
   "facelets": "FDBRULLLRUULDRRRRUDFBUFLFFURDFBDBRBLDFBULFDUDUBLDBRFLB",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_011",
   "scramble_depth": 18,
   "scramble": "D' F F B' D' R B' D' F D' U' B F' B' D' L D' D'",
   "facelets": "FFBFURFDBUFRRRLUUBDRLDFURRRDBBDDLUUDUDLULLLBFDLRBBBLFF",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_012",
   "scramble_depth": 18,
   "scramble": "U R' U B' D R' U' F' U L R' L' U L' D' B U D'",
   "facelets": "DRLDUBDLDRUUURBFBRLBBRFFDRUFFLLDRRLBBFFLLDUDRBULDBUUFF",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_013",
@@ -109,49 +109,49 @@
   "scramble_depth": 18,
   "scramble": "F U' R F L U F U B' L R D' U D F' U L' R",
   "facelets": "UUFFULDLLBUUDRDRLDLDUDFFRBFFUDFDBDFBBUFBLRLRULRRBBRRLB",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_016",
   "scramble_depth": 18,
   "scramble": "D L' R F' B R' B U F' U' D' U B' F R' F' F' D",
   "facelets": "BRUFULDBUFFBLRBDDBRDLRFDFFFUULLDRFFDRDBBLBDURLUUUBLLRR",
-  "optimal_length": null
+  "optimal_length": 14
  },
  {
   "id": "tier1b_k18_017",
   "scramble_depth": 18,
   "scramble": "U' B D B' L U' U' L' B' R' F U D L' R F B U",
   "facelets": "DLLBUUBRUFFBLRFFFBDULBFURDDFRRBDDLFULRRULLUDUDDFRBBRLB",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_018",
   "scramble_depth": 18,
   "scramble": "D' F' B L L F' R' B U B' R U' U' U' F' U' F' D'",
   "facelets": "LRDDULUUULFFRRDRBFBBBDFFRDDDFBUDLBURURRULLDRFLBFBBFULL",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_019",
   "scramble_depth": 18,
   "scramble": "F' D U D' D' R' F U B' F B' L R' R' F' D L' U",
   "facelets": "BRLLUDFFDBLDURBRURLDLRFRDBDFUBLDFRUBUBUBLFUFRFDLRBDULF",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_020",
   "scramble_depth": 18,
   "scramble": "R U D' F' U F' L U' L' D' D' D' L D L' F B' U",
   "facelets": "DRLBUFLBDLUBBRUFFBURFUFLUFRLLUDDDURRFDFFLBRLBDDRLBRDUB",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_021",
   "scramble_depth": 18,
   "scramble": "F L R B' D L' U L D R R U D U' F L L U'",
   "facelets": "UFRUUFLRLDLBFRRFULUFBBFURBLDUDBDRDLURLFBLDBLFUDFDBRBDR",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_022",
@@ -200,7 +200,7 @@
   "scramble_depth": 18,
   "scramble": "L' F U' D L' B' L D U L' B U' F B D' L' D' R'",
   "facelets": "DRUBUFBBUBLLDRLFFDDRRUFLLDRDRUBDDBURLDRRLFLLBFFFUBUFBU",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_029",
@@ -228,21 +228,21 @@
   "scramble_depth": 18,
   "scramble": "D' F' L' R L' L' R' B' L' R R D F L B F D R",
   "facelets": "DDUBUFLLUBUBFRBFUFUURBFRDLRRDUBDRLLLFLFFLUBRBLRRDBDDFD",
-  "optimal_length": null
+  "optimal_length": 14
  },
  {
   "id": "tier1b_k18_033",
   "scramble_depth": 18,
   "scramble": "R D' F' L B' D' U D L B U' D' B' F D B L R",
   "facelets": "RFULUDRDFRLLRRRLUBFRDUFBRFDBLFBDFDULUBUULBLDDFDBFBRULB",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_034",
   "scramble_depth": 18,
   "scramble": "D B D' B' R D D U L' D R' L' B' F D F' U' D'",
   "facelets": "RUFLUFBBFLRRURUDBLDRUDFFRULDBBBDLLRUUFRDLFDDFURBLBLBDF",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_035",
@@ -263,7 +263,7 @@
   "scramble_depth": 18,
   "scramble": "U' F' B L' D' F' D' U F' D' L L F' U' D F' D' U'",
   "facelets": "BLBRURLLFUUDDRDDFLUURFFFBURDBFDDLFLURBFULRLRRLBUBBFBDD",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_038",
@@ -291,7 +291,7 @@
   "scramble_depth": 18,
   "scramble": "R U' F D U' D' L' D' L D F' L' R' F D' B F B'",
   "facelets": "DUUBUUBDFRRRLRRFBLUFDDFBULRFUUFDDRRBLULRLLDLLBFFBBFDDB",
-  "optimal_length": null
+  "optimal_length": 14
  },
  {
   "id": "tier1b_k18_042",
@@ -312,21 +312,21 @@
   "scramble_depth": 18,
   "scramble": "F' B U' L B' F' D' L' D' F' L' R' L U L B' R' D'",
   "facelets": "URRBUUDRDRLUDRDBFRLUBLFLLFDURLRDUBFFBUFBLFLBFFDRBBLDDU",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_045",
   "scramble_depth": 18,
   "scramble": "D' L F' D' D' D' U B D' F B B B D' U B U' D'",
   "facelets": "RBLRUUDURBBDURFLLLFFDUFRFBBLDDFDDBDUFBRRLLUDUFLULBFBRR",
-  "optimal_length": null
+  "optimal_length": 14
  },
  {
   "id": "tier1b_k18_046",
   "scramble_depth": 18,
   "scramble": "B' F' B D' F U D D F D' R B' U B U' F U D",
   "facelets": "RURDULFRDLBUDRBDDBLUFFFRBFRLRFDDFLBRULUULLUBDFLBUBFDRB",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_047",
@@ -354,7 +354,7 @@
   "scramble_depth": 18,
   "scramble": "F B B R' B R' U' R' U L' B L U' F D' B L' U'",
   "facelets": "BFRRUDFFRUFUDRDLUFRRBFFRDLUBBBUDLLDLDBDULLFBLFURLBRDBU",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_051",
@@ -368,7 +368,7 @@
   "scramble_depth": 18,
   "scramble": "L F' L' F D B' U D R' B' L' L' F R' L' R F R",
   "facelets": "UDRBUFLFDBDURRUUFLBLLLFFBRLDUFUDUDLDBDUBLBRLRFRRBBRFDF",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_053",
@@ -382,7 +382,7 @@
   "scramble_depth": 18,
   "scramble": "R' R' L R F U' D B L D' F' U F' U' D B L' F'",
   "facelets": "FFUUURRBDFUBFRLDLLUURFFLLFBDDRDDBFBDLLBBLURRBLRUDBRFDU",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_055",
@@ -403,21 +403,21 @@
   "scramble_depth": 18,
   "scramble": "F U' F' D' U' D F D F' L U' R F U' D' U R D'",
   "facelets": "UUBLULRRDFBRRRDUUFUURFFDBBLUUFBDLDFLRFBBLDLRLDFFLBDDRB",
-  "optimal_length": null
+  "optimal_length": 14
  },
  {
   "id": "tier1b_k18_058",
   "scramble_depth": 18,
   "scramble": "D D B R L' F' U' R' B' R F' B' D' F L D B B",
   "facelets": "FRFFULUFLDDRDRFDDLLLBRFBRRBDFRBDRBLFDDBLLBUUFUULUBUUBR",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_059",
   "scramble_depth": 18,
   "scramble": "B R R L' B U R' F L' U B' L' L' U' F U' U' U'",
   "facelets": "LFFLUFLBRULRBRFDDLULBRFRRRBDDRLDBBRUFUFULFDDFUUDDBBBUL",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_060",
@@ -431,14 +431,14 @@
   "scramble_depth": 18,
   "scramble": "L' D F U' L' D' L' R U D' U' F' U' L' B' B' D B'",
   "facelets": "DDLLURRDRDDFBRUBRLFBFDFRDBRLLDFDFURUBFUULFRUFULLBBLBUB",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_062",
   "scramble_depth": 18,
   "scramble": "L' R L' R' B F B' B' L U L U L' U' D R B' B'",
   "facelets": "DDRUUFFLULUBFRRFUDDBBDFRFDRLFURDBBBRRLLFLLDBUURBUBLFDL",
-  "optimal_length": null
+  "optimal_length": 14
  },
  {
   "id": "tier1b_k18_063",
@@ -459,14 +459,14 @@
   "scramble_depth": 18,
   "scramble": "U L B D L R F' B' R' R' F' D' U R' R' F' D U'",
   "facelets": "FBLLUFRRRBLBFRLDDUUBDDFRRRFFULUDFFDBRUBDLBUFUDUDBBRLLL",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_066",
   "scramble_depth": 18,
   "scramble": "D' U R D B' F F U' F' U' D L' B D L U' L U",
   "facelets": "BRUFULULFRFLURDBLURBDUFRFBUDRRFDDLBBDDFULLBULFFRRBBLDD",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_067",
@@ -487,14 +487,14 @@
   "scramble_depth": 18,
   "scramble": "U U D' R' B' F F F R' F' L' B' R U' B R B' U'",
   "facelets": "BRLFUULRDLLBLRUDRLBUFDFBBBRDUFLDFUBFRLUBLFFDRDDUFBDURR",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_070",
   "scramble_depth": 18,
   "scramble": "U R B L' D R' L' D U F' D F' D R L R' L' L'",
   "facelets": "BDDFUBRULBUFBRFDDLDFULFRRRBFDRFDBBBFLRFRLUULULLDDBUULR",
-  "optimal_length": null
+  "optimal_length": 14
  },
  {
   "id": "tier1b_k18_071",
@@ -508,35 +508,35 @@
   "scramble_depth": 18,
   "scramble": "F' U' F U L F R B' U U U L' B' F' U' U' B' D'",
   "facelets": "LRBFUFDDDBDRURRURRLLLLFLURBBBLLDFFBFUUFULBRFRDUFDBBDDU",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_073",
   "scramble_depth": 18,
   "scramble": "L' R' F' U' R' R' R' B R' R' F' B' L D' D' U' L' F",
   "facelets": "DDFUUDLDDFBRURURFLFFRFFLUDDFLBBDLUUUBBDRLRRLLURLRBBBFB",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_074",
   "scramble_depth": 18,
   "scramble": "F' U R' F L B' F L R U U F' B R' U' F F U'",
   "facelets": "LDUDULLRRBBFLRURUUBBDBFDLUBFFUUDRFLLDRUFLDDBDRFBLBRFFR",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_075",
   "scramble_depth": 18,
   "scramble": "L B' U' F D B F D F' B' F D L' U L' L' R' D",
   "facelets": "LLDFUBRURBURRRBDBUUFDLFUUFFFDLBDDBUFBRBRLDDLLFFURBDRLL",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_076",
   "scramble_depth": 18,
   "scramble": "R' D' D' D' U F' F' R' U L' B L' F R U L' F D",
   "facelets": "RDBRUFUULDDRRRLLFFFFBUFDURDLUFLDLBRDFBLBLBUDBDBUUBLRFR",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_077",
@@ -550,28 +550,28 @@
   "scramble_depth": 18,
   "scramble": "L' D R' R' U' R B L R' R' L' B R' B' B' F' L' R",
   "facelets": "RDBLULLRLBBRDRLFFDUFUDFRDDRBLUBDURRFUFFBLBFRLDFBUBULUD",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_079",
   "scramble_depth": 18,
   "scramble": "F D B F L' L' B U' B' F D' U' R U' F U F U'",
   "facelets": "RBBDURUUDBFRDRBDUFLFLLFRDBFFRLLDRLURUFBDLBFFRDDBUBLULU",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_080",
   "scramble_depth": 18,
   "scramble": "L' U' B' B' L' R' D' B L D B R' D' U U L' R' U",
   "facelets": "LDFBUFBFFLLRDRDDLBRRUBFBDFBLURDDURBDBRUULLFRFULUFBRLUD",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_081",
   "scramble_depth": 18,
   "scramble": "U' L' L' R R L' D' B' U L L U B' D' D' R' F D'",
   "facelets": "BBBDUFUFBLDULRLDFFRLDRFDFRRDBFLDULDUDRFRLUUBLRURUBFLBB",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_082",
@@ -585,7 +585,7 @@
   "scramble_depth": 18,
   "scramble": "B' B' B' F' F' D B D' D' L' U D' B' U D' U F' F'",
   "facelets": "FUDDUDDDLBFFFRFDRRFLUFFUFULULBLDDUUDLBRBLLRBRLRURBRBBB",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_084",
@@ -620,35 +620,35 @@
   "scramble_depth": 18,
   "scramble": "B F B' U' B' U' B' U' B' F B' U R' U' B F L D'",
   "facelets": "URLRUUFRRDBBDRULFUDFFDFFBLUDBBRDLFFLBBLLLBRURDDRLBDFUU",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_089",
   "scramble_depth": 18,
   "scramble": "D' D' R' D' U R' U R' L F R L U U D' U D B",
   "facelets": "LFDUURFDDRBLBRDDRRUBBBFUUUFLLLRDURLFUFRLLLBFBBDFRBDDFU",
-  "optimal_length": null
+  "optimal_length": 14
  },
  {
   "id": "tier1b_k18_090",
   "scramble_depth": 18,
   "scramble": "R' D' F F L' B' F B D B U F F D L F' F' U'",
   "facelets": "RRUUUDDBRFLLDRDDRUBUUFFFLLFBBLRDBRLRBRLULUFFUFDDBBLBFD",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_091",
   "scramble_depth": 18,
   "scramble": "U' L' U' B U' B L L F F R' D R' U B' U' L' R'",
   "facelets": "DDLFULFDDLBBRRLRBBLFFUFDUBULRFUDUDRURRUDLFRLBDBBFBLRUF",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_092",
   "scramble_depth": 18,
   "scramble": "U D' B F F B' U' D R B' L F F R F B B B",
   "facelets": "LLFBUURRRFLDDRLLUUUUUFFFRBBBRDFDBULLFDBRLUBRDRDDBBDFFL",
-  "optimal_length": null
+  "optimal_length": 12
  },
  {
   "id": "tier1b_k18_093",
@@ -669,21 +669,21 @@
   "scramble_depth": 18,
   "scramble": "R' F' U' F R L' R' R' D' B F' D' B R' F' F' B' L'",
   "facelets": "URBDUFUDBUDRURBFLFFBLLFFLRRDUURDUFULBRLLLDDBBDFRLBFDBR",
-  "optimal_length": null
+  "optimal_length": 16
  },
  {
   "id": "tier1b_k18_096",
   "scramble_depth": 18,
   "scramble": "B' B' L' R' U' L' D B D' D' R L' B F U F' B' L",
   "facelets": "DRDDUFUFFLUBBRBBFDBLUFFUUDLRBURDRRUFBLRBLDFUFRDLRBLLLD",
-  "optimal_length": null
+  "optimal_length": 14
  },
  {
   "id": "tier1b_k18_097",
   "scramble_depth": 18,
   "scramble": "U' B R F R' U F L R' B' R R U' R' U D R U",
   "facelets": "RRLRULDDRFDUFRUDDUBFULFRDRFRDLUDBBBLDBLLLFULBBUFFBBFUR",
-  "optimal_length": null
+  "optimal_length": 18
  },
  {
   "id": "tier1b_k18_098",
@@ -697,7 +697,7 @@
   "scramble_depth": 18,
   "scramble": "U F' B F B' L' F' R L F' L' B D' R F U' U' B'",
   "facelets": "DURDUFDBDFRURRULDBRURRFDDFFBUULDBLDULLBBLBUFLFLFRBLRFB",
-  "optimal_length": null
+  "optimal_length": 14
  },
  {
   "id": "tier1b_k18_100",

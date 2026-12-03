@@ -3,9 +3,25 @@ import pandas as pd
 
 KEY = ["solver", "heuristic", "weight", "instance"]
 
+# Where each tier's results live, used when a script is not given --folders.
+DEFAULT_FOLDERS = {
+    "tier1": ["results/full"],
+    "tier1b": ["results/tier1b_pilot", "results/tier1b_full"],
+}
 
-def load(folder="results/full", dedupe=True):
-    df = pd.concat((pd.read_csv(f) for f in glob.glob(f"{folder}/*.csv")), ignore_index=True)
+
+def load(folders="results/full", dedupe=True):
+    """Load result CSVs from one folder or a list of folders.
+
+    With dedupe, a (solver, heuristic, weight, instance) row that appears in
+    several runs or folders is kept once, from the latest run_id.
+    """
+    if isinstance(folders, str):
+        folders = [folders]
+    files = [f for d in folders for f in sorted(glob.glob(f"{d}/*.csv"))]
+    if not files:
+        raise SystemExit(f"no result CSVs in {folders}")
+    df = pd.concat((pd.read_csv(f) for f in files), ignore_index=True)
     df.loc[df.solver != "weighted_astar", "weight"] = float("nan")   # fixes old IDA* rows
     if dedupe:
         df = df.sort_values("run_id").drop_duplicates(KEY, keep="last")
