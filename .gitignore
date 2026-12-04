@@ -1,18 +1,13 @@
-# Python
 __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# Virtual environments
 venv/
 .venv/
 
-# Pattern databases (large, regenerable: ~170 MB) and network checkpoints
 pdb/*.npy
 checkpoints/
 
-# Results: everything is ignored except the folders and files listed here.
-# Ad-hoc outputs (results/results.csv, pilot/, selftest/, figures/) stay local.
 results/*
 !results/.gitkeep
 !results/*.txt
@@ -30,8 +25,6 @@ results/*
 !results/neural_dev/
 !results/diagnostics/
 
-# Run-control files from scripts/run_all.sh and per-job logs: the CSVs hold the same rows.
-# (Top-level results/*.log such as pdb_build.log are kept.)
 results/**/logs/
 results/**/*.done
 results/**/jobs*.txt
@@ -39,11 +32,9 @@ results/**/PASSED
 results/*/**/*.log
 !results/tables/make_tables.log
 
-# Archives made for sharing
 *.zip
 __MACOSX/
 
-# OS / editor
 .DS_Store
 .vscode/
 .idea/

@@ -43,7 +43,7 @@ CHUNK = 1_000_000          # expansions between clock checks
 FOUND, EXHAUSTED, PAUSED = 1, 0, 2
 
 
-# ------------------------------------------------------------ cube kernels --
+# -- cube kernels --
 @njit(cache=True)
 def _apply(s, m, MV, out):
     for i in range(8):
@@ -153,7 +153,7 @@ def _allowed(path, d, m):
     return True
 
 
-# ------------------------------------------------------------- search core --
+# -- search core --
 @njit(cache=True)
 def _dfs_resume(stack, next_m, path, ctx, bound, chunk, node_limit,
                 MV, pc, pea, peb, ea, eb, manc, mane, flags):
@@ -203,7 +203,7 @@ def _dfs_resume(stack, next_m, path, ctx, bound, chunk, node_limit,
     return EXHAUSTED
 
 
-# ------------------------------------------------------------------ solver --
+# -- solver --
 class NumbaIDAStarSolver(Solver):
     name = "ida_star_numba"
 
