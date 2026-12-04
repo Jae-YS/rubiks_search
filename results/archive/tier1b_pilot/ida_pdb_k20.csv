@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_000,20,timeout,False,,,110287714,302.7584,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_001,20,solved,True,16,,852050,2.2699,,R F' B L D' B' D' R' U' D B D' R U' F R'
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_002,20,timeout,False,,,109850062,301.6067,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_003,20,solved,True,18,,63663733,176.6751,,U B' R' D' R L' F U U D' F U D' B R L' D R
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_004,20,timeout,False,,,106614072,300.8861,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_005,20,timeout,False,,,103677048,300.2771,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_006,20,timeout,False,,,109053235,300.0757,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_007,20,timeout,False,,,107604309,301.7218,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_008,20,solved,True,18,,21015635,56.0277,,U R' U R' D' F' U' L U L B' D' R D' L' U F D
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_009,20,timeout,False,,,112763177,301.6141,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_010,20,timeout,False,,,111408722,301.3642,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_011,20,solved,True,18,,30127096,80.1991,,U L U L U' F R F U D L' F R F' R' U U D'
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_012,20,timeout,False,,,109990011,300.9874,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_013,20,timeout,False,,,107409586,302.5994,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_014,20,timeout,False,,,105833565,301.0892,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_015,20,timeout,False,,,105874057,302.4418,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_016,20,timeout,False,,,106860425,300.6560,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_017,20,timeout,False,,,108424846,301.0771,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_018,20,timeout,False,,,105522837,302.5524,,
+20261202-171234,ida_star_numba,pdb,,tier1b_k20_019,20,timeout,False,,,109002091,300.2520,,

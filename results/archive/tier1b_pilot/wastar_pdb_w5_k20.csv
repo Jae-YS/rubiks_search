@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_000,20,memory_limit,False,,,512309,104.9464,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_001,20,solved,True,22,,370836,67.9725,,L F R L' F' B D' B' D' R' U' D B U' B D' F U' D B' U D'
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_002,20,memory_limit,False,,,506492,100.3081,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_003,20,solved,True,26,,304985,56.8198,,R L' B R F' R' U' B' U' L F' B L U F R' U' L' U' R B U L U F' L'
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_004,20,memory_limit,False,,,511120,97.5592,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_005,20,memory_limit,False,,,507144,95.5010,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_006,20,memory_limit,False,,,520628,96.0089,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_007,20,memory_limit,False,,,509028,94.1772,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_008,20,memory_limit,False,,,513083,96.0769,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_009,20,memory_limit,False,,,518669,95.5903,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_010,20,memory_limit,False,,,512034,96.7901,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_011,20,memory_limit,False,,,515606,100.2517,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_012,20,memory_limit,False,,,508586,96.4657,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_013,20,memory_limit,False,,,509894,96.3397,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_014,20,memory_limit,False,,,513369,94.9215,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_015,20,memory_limit,False,,,511715,94.4318,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_016,20,memory_limit,False,,,515365,94.5673,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_017,20,memory_limit,False,,,520939,99.6033,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_018,20,memory_limit,False,,,508576,96.3166,,
+20261202-181145,weighted_astar,pdb,5.0,tier1b_k20_019,20,memory_limit,False,,,510924,96.4077,,

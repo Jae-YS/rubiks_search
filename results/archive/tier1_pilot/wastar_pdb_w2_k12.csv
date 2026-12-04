@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_000,12,solved,True,12,,1521,0.2821,,B D' L' U' R L' D R L U' R' L
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_001,12,solved,True,12,,323,0.0577,,B' U' F R' L' F B L U' D' F B'
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_002,12,solved,True,12,,1823,0.3256,,D' B' R' F' B L F' B L' D' R' L'
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_003,12,solved,True,10,,44,0.0079,,U' D R R B' R' D R F B'
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_004,12,solved,True,12,,1167,0.2065,,F' B' R D' L B' D F' R' U' F R'
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_005,12,solved,True,8,,8,0.0015,,L U' B D F R' B' L'
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_006,12,solved,True,12,,68,0.0121,,R' F' B' U U D' R' L' F' D F B
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_007,12,solved,True,16,,2280,0.4228,,L L F F L F F R' L U' D B R' F F U
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_008,12,solved,True,10,,12,0.0023,,D R L' B U' F' R' B U' L'
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_009,12,solved,True,12,,734,0.1308,,L' B' R F' B' L U D' R L' U F
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_010,12,solved,True,12,,51,0.0091,,F' B D R L U' L' D L F' L F
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_011,12,solved,True,12,,46,0.0082,,D' R F D D R' D' L' F R' L B
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_012,12,solved,True,10,,26,0.0047,,L U' F' B' U F F L L B'
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_013,12,solved,True,10,,10,0.0019,,U' B' U B' U R' B L' F B
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_014,12,solved,True,12,,1459,0.2634,,L D' F F B' R F' R' B' L U R'
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_015,12,solved,True,12,,36007,6.6846,,U' D F F R' F L F U' R' D' B'
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_016,12,solved,True,12,,3672,0.6537,,L D' F R U F' L' F' D' R F L'
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_017,12,solved,True,10,,151,0.0267,,D' R' L B B D F L' F U
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_018,12,solved,True,10,,10,0.0019,,R U' R L U' B U D' R D'
+20261202-003952,weighted_astar,pdb,2.0,tier1_k12_019,12,solved,True,12,,142,0.0250,,D' B R' U' F R' F F B R' U' F'

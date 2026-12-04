@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_000,22,timeout,False,,,107463881,301.0132,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_001,22,timeout,False,,,106650411,300.0058,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_002,22,timeout,False,,,106956633,301.8107,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_003,22,timeout,False,,,105631889,301.9193,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_004,22,timeout,False,,,101328616,300.4316,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_005,22,timeout,False,,,106400661,300.3473,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_006,22,timeout,False,,,106825768,301.1027,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_007,22,timeout,False,,,106444032,301.8839,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_008,22,timeout,False,,,111823494,300.4297,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_009,22,timeout,False,,,110679938,301.5516,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_010,22,solved,True,18,,85870926,234.9736,,F U' F L F' R L F B' L F R' L' U' B' U' L L
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_011,22,timeout,False,,,108462233,300.5993,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_012,22,timeout,False,,,107779673,300.0656,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_013,22,timeout,False,,,108495943,301.2774,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_014,22,timeout,False,,,110473938,301.1906,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_015,22,timeout,False,,,109137261,300.0489,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_016,22,timeout,False,,,108974959,300.5936,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_017,22,timeout,False,,,105855604,302.3791,,
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_018,22,solved,True,18,,100309853,292.8181,,R' D F' B' R R D' B' R' D D F' U B' L F U' D
+20261202-160126,ida_star_numba,pdb,,tier1b_k22_019,22,timeout,False,,,109985210,301.9631,,

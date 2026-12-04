@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_000,10,solved,True,10,,10655,0.8067,,U' B' L L U L F F R L
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_001,10,solved,True,10,,2576,0.1988,,R L D' U B' U F' B L' B
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_002,10,solved,True,10,,12213,0.9519,,F' U F' R R B' R R L' B'
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_003,10,solved,True,10,,43245,3.3373,,R' F' D B R' F D' B' U R
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_004,10,solved,True,10,,1627,0.1182,,U D R F' D' B B D' F' B'
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_005,10,solved,True,10,,8638,0.6414,,D' F' U L U U F L' U F'
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_006,10,solved,True,10,,1690,0.1235,,L' F D D B B R B' D' L
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_007,10,solved,True,8,,264,0.0189,,B L U' L B U B' U
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_008,10,solved,True,8,,165,0.0116,,F L' B' U B R' L' B'
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_009,10,solved,True,8,,274,0.0193,,F' U' U' B' U F' B D
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_010,10,solved,True,8,,81,0.0056,,R L' B' D L L D F
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_011,10,solved,True,10,,11999,0.9233,,D U' L L B' L' B' U R' L'
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_012,10,solved,True,8,,247,0.0179,,R L B U D' B B D'
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_013,10,solved,True,10,,7883,0.5832,,L F' U' B U F' U D' R' L'
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_014,10,solved,True,10,,4560,0.3499,,L B' U' F' B' U U D D F
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_015,10,solved,True,10,,19822,1.5075,,L' D' R R U U L L U U
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_016,10,solved,True,10,,1816,0.1328,,R' L' U F B' F U' D F' U'
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_017,10,solved,True,10,,6942,0.5095,,D L' F' D' B' U' F' B D R'
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_018,10,solved,True,8,,208,0.0149,,U' D' L' D' F U R L'
+20261202-005324,weighted_astar,manhattan,1.0,tier1_k10_019,10,solved,True,6,,97,0.0068,,B' D B U' D' L

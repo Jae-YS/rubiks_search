@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_000,8,solved,True,8,,512,0.0399,,B U B' L R' U' B' R
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_001,8,solved,True,8,,23,0.0017,,U' B R D' B' F D F'
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_002,8,solved,True,8,,169,0.0122,,L' B F R L D' F' R
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_003,8,solved,True,8,,3561,0.2771,,U U F' U' D D B L
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_004,8,solved,True,6,,126,0.0094,,F' U' R' L F U'
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_005,8,solved,True,6,,6,0.0004,,U U R D' F B'
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_006,8,solved,True,8,,3826,0.2873,,R' D' R' F R' U U L
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_007,8,solved,True,8,,52,0.0053,,U' L L F' L F' L' U
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_008,8,solved,True,8,,482,0.0826,,L F' U' B' D' F U U
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_009,8,solved,True,8,,2892,0.2313,,L' R' D R U U R F'
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_010,8,solved,True,8,,4038,0.3339,,D B L' F F B B U
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_011,8,solved,True,8,,903,0.0751,,D F' R' F D' F F U'
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_012,8,solved,True,8,,953,0.0829,,B' D' B' R' F B' U B'
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_013,8,solved,True,8,,273,0.0203,,F' B R' D L L D' F
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_014,8,solved,True,8,,130,0.0091,,R F' D' F U L' F' B
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_015,8,solved,True,4,,4,0.0003,,F' F' D' F
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_016,8,solved,True,8,,10622,0.8022,,D L' F' B R' U' F' D'
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_017,8,solved,True,8,,25,0.0018,,B' R' U' F F D L D'
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_018,8,solved,True,8,,37,0.0026,,L B B L' F' F' R' F
+20261202-005527,weighted_astar,manhattan,2.0,tier1_k8_019,8,solved,True,8,,1082,0.0804,,R L R F' R' U U D

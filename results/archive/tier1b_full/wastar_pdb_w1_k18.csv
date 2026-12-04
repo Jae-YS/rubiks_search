@@ -1,0 +1,101 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_000,18,memory_limit,False,,,502986,179.1361,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_001,18,solved,True,16,,98564,25.8450,,U' D' B U' L' B' U D' B' R D' B' D B' R' L
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_002,18,memory_limit,False,,,498446,153.3964,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_003,18,memory_limit,False,,,504404,157.0566,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_004,18,memory_limit,False,,,497583,177.2953,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_005,18,memory_limit,False,,,502420,171.0536,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_006,18,memory_limit,False,,,503947,159.5656,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_007,18,memory_limit,False,,,504658,154.2443,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_008,18,memory_limit,False,,,506266,153.1140,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_009,18,solved,True,14,,915,0.2897,,R U U L' F' R U' D R U' D' R' D F
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_010,18,memory_limit,False,,,502720,147.3629,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_011,18,memory_limit,False,,,505316,142.2202,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_012,18,memory_limit,False,,,503318,139.6236,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_013,18,memory_limit,False,,,504027,128.4962,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_014,18,memory_limit,False,,,501990,139.2292,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_015,18,memory_limit,False,,,505499,147.5254,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_016,18,solved,True,14,,2117,0.5230,,D' F F L U D' F L F' R' D F' B U'
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_017,18,memory_limit,False,,,503904,137.1293,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_018,18,memory_limit,False,,,500049,158.0039,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_019,18,solved,True,16,,81862,21.0372,,U' L D' F R' R' L' B F' B U' F' R U' D F
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_020,18,memory_limit,False,,,502610,139.6717,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_021,18,memory_limit,False,,,504775,143.0510,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_022,18,memory_limit,False,,,504537,144.9400,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_023,18,memory_limit,False,,,505531,159.8960,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_024,18,memory_limit,False,,,504192,144.3222,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_025,18,memory_limit,False,,,503716,158.9375,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_026,18,memory_limit,False,,,504160,159.5888,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_027,18,memory_limit,False,,,503126,156.6182,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_028,18,memory_limit,False,,,504917,162.0336,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_029,18,memory_limit,False,,,499426,149.0363,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_030,18,memory_limit,False,,,505876,163.3609,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_031,18,memory_limit,False,,,505378,149.3784,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_032,18,solved,True,14,,8354,2.0632,,R' D' F' B' L' F' D' R R L B L' F D
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_033,18,memory_limit,False,,,505066,149.2696,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_034,18,memory_limit,False,,,504403,142.2035,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_035,18,memory_limit,False,,,497357,145.5296,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_036,18,memory_limit,False,,,504336,156.8105,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_037,18,memory_limit,False,,,500780,150.3357,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_038,18,memory_limit,False,,,500455,146.2113,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_039,18,memory_limit,False,,,501909,149.2903,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_040,18,memory_limit,False,,,506186,147.8069,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_041,18,solved,True,14,,8828,2.1303,,F' D F' R L F D' L' D L U F' U R'
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_042,18,memory_limit,False,,,501815,143.6772,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_043,18,memory_limit,False,,,503565,148.7096,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_044,18,memory_limit,False,,,503156,132.5855,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_045,18,solved,True,14,,4664,1.1398,,U D B' U' D F' B D B' U' D' F L' D
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_046,18,solved,True,16,,171211,43.3209,,U' D' F' U B' U' B R' D F' U' D D F' D F
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_047,18,memory_limit,False,,,503553,133.0250,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_048,18,memory_limit,False,,,503267,130.3862,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_049,18,memory_limit,False,,,497488,128.6584,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_050,18,memory_limit,False,,,503844,135.8325,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_051,18,memory_limit,False,,,504993,139.1168,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_052,18,memory_limit,False,,,505866,131.8149,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_053,18,memory_limit,False,,,504078,134.1355,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_054,18,solved,True,16,,123773,30.1398,,F L B' D' U F U' F D L' B' U D' F' R L'
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_055,18,memory_limit,False,,,505522,123.8169,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_056,18,memory_limit,False,,,504544,134.4504,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_057,18,solved,True,14,,1299,0.2997,,D R' D F' R' U L' F D' F' U F U F'
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_058,18,memory_limit,False,,,502734,127.3187,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_059,18,solved,True,16,,344526,86.9406,,U' F' U L L B U' L F' R U' B' R R L B'
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_060,18,memory_limit,False,,,505524,130.6323,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_061,18,memory_limit,False,,,501740,128.0083,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_062,18,solved,True,14,,48247,12.3145,,B B R' U D' L U' L' U' L' F' B L L
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_063,18,memory_limit,False,,,504087,138.3922,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_064,18,memory_limit,False,,,505667,138.0812,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_065,18,memory_limit,False,,,502822,137.3477,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_066,18,memory_limit,False,,,503703,139.6309,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_067,18,memory_limit,False,,,498008,140.7999,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_068,18,memory_limit,False,,,505902,155.5455,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_069,18,solved,True,16,,84216,21.9521,,U B R' B' U R' B L F R F B R U U D
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_070,18,solved,True,14,,1966,0.4965,,L D' F D' F U' D' R L D' L B' R' U'
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_071,18,memory_limit,False,,,498380,126.8408,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_072,18,solved,True,16,,85326,20.8459,,D B U' U' F B L U B R' F' L' U' F' U F
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_073,18,memory_limit,False,,,504002,127.6465,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_074,18,memory_limit,False,,,504996,137.3573,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_075,18,solved,True,16,,203904,54.7910,,D' L' R L' U' L D' B D' F' B' D' F' U B L'
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_076,18,memory_limit,False,,,506848,142.0175,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_077,18,memory_limit,False,,,503530,141.7990,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_078,18,memory_limit,False,,,503346,136.9267,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_079,18,memory_limit,False,,,505441,139.5418,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_080,18,memory_limit,False,,,504817,160.1005,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_081,18,memory_limit,False,,,504879,141.2371,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_082,18,memory_limit,False,,,499186,143.2769,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_083,18,memory_limit,False,,,497656,150.7305,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_084,18,memory_limit,False,,,505770,142.3418,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_085,18,memory_limit,False,,,503592,144.6227,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_086,18,memory_limit,False,,,499787,144.3808,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_087,18,memory_limit,False,,,505230,158.3096,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_088,18,solved,True,16,,81804,20.5047,,D L' F' B' U R U' F' B B U B U B U F'
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_089,18,solved,True,14,,1526,0.4447,,B' U L' R' F' R L' U' R U' D R D D
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_090,18,solved,True,16,,123121,32.9407,,U F F L' D' F F U' B' D' F' L F F D R
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_091,18,memory_limit,False,,,506199,137.9188,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_092,18,solved,True,12,,728,0.1624,,F' B R F B' D D F B L' B R
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_093,18,memory_limit,False,,,503528,125.7109,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_094,18,memory_limit,False,,,505245,126.3089,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_095,18,solved,True,16,,379622,98.4845,,L F F B R B' D F B' D R L F' U F R
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_096,18,solved,True,14,,7284,1.7075,,R' U D F' U' D B' D' L U R L B B
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_097,18,memory_limit,False,,,502142,132.6975,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_098,18,memory_limit,False,,,503261,135.3709,,
+20261202-220135,weighted_astar,pdb,1.0,tier1b_k18_099,18,solved,True,14,,48076,11.4163,,B U U F' R' D B' L F R' L' F L U'

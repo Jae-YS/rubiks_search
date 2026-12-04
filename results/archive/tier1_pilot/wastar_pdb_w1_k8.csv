@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_000,8,solved,True,8,,9,0.0019,,B U B' R' L U' B' R
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_001,8,solved,True,8,,8,0.0016,,U' B R D' F B' D F'
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_002,8,solved,True,8,,8,0.0016,,L' F B R L D' F' R
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_003,8,solved,True,8,,8,0.0016,,U U F' U' D D B L
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_004,8,solved,True,6,,6,0.0012,,F' U' R' L F U'
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_005,8,solved,True,6,,6,0.0012,,U U R D' F B'
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_006,8,solved,True,8,,8,0.0016,,R' D' R' F R' U U L
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_007,8,solved,True,8,,10,0.0020,,U' L L F' L F' L' U
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_008,8,solved,True,8,,8,0.0016,,L F' U' B' D' F U U
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_009,8,solved,True,8,,8,0.0016,,R' L' D R U U R F'
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_010,8,solved,True,8,,8,0.0016,,D B L' F F B B U
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_011,8,solved,True,8,,10,0.0020,,D F' R' F D' F F U'
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_012,8,solved,True,8,,9,0.0018,,B' D' B' R' F B' U B'
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_013,8,solved,True,8,,9,0.0018,,F' B R' D L L D' F
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_014,8,solved,True,8,,9,0.0019,,R F' D' F U L' F' B
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_015,8,solved,True,4,,4,0.0008,,F F D' F
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_016,8,solved,True,8,,9,0.0018,,D L' F' B R' U' F' D'
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_017,8,solved,True,8,,8,0.0016,,B' R' U' F F D L D'
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_018,8,solved,True,8,,11,0.0022,,L B B L' F F R' F
+20261202-005526,weighted_astar,pdb,1.0,tier1_k8_019,8,solved,True,8,,8,0.0016,,L R R F' R' U U D

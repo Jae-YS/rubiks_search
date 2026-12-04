@@ -1,0 +1,10 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-005530,weighted_astar,manhattan,5.0,tier1_k8_000,8,solved,True,8,,181308,19.2570,,B U B' L R' U' B' R
+20261202-005530,weighted_astar,manhattan,5.0,tier1_k8_001,8,solved,True,8,,44,0.0034,,U' B R D' B' F D F'
+20261202-005530,weighted_astar,manhattan,5.0,tier1_k8_002,8,memory_limit,False,,,484668,42.0032,,
+20261202-005530,weighted_astar,manhattan,5.0,tier1_k8_003,8,solved,True,20,,67012,5.2208,,U F' D D F U F' U' B L U' D' L U L' D L U' L' U
+20261202-005530,weighted_astar,manhattan,5.0,tier1_k8_004,8,solved,True,14,,15109,1.1539,,U R' U' F' U' L F F R F' U' F' R' F
+20261202-005530,weighted_astar,manhattan,5.0,tier1_k8_005,8,solved,True,6,,6,0.0005,,U U R D' F B'
+20261202-005530,weighted_astar,manhattan,5.0,tier1_k8_006,8,memory_limit,False,,,484823,41.6373,,
+20261202-005530,weighted_astar,manhattan,5.0,tier1_k8_007,8,solved,True,8,,4399,0.3321,,U' L L F' L F' L' U
+20261202-005530,weighted_astar,manhattan,5.0,tier1_k8_008,8,solved,True,16,,48047,3.9221,,L U' B' U F' D' U' F U R U L' U' R' U L

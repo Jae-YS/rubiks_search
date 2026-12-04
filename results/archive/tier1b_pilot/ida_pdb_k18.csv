@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_000,18,timeout,False,,,105973720,301.3601,,
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_001,18,solved,True,16,,598874,1.6888,,U' D' B U' L' B' U D' B' R D' B' D B' R' L
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_002,18,timeout,False,,,106853000,300.3484,,
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_003,18,timeout,False,,,108297471,300.4557,,
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_004,18,timeout,False,,,105698765,302.0399,,
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_005,18,solved,True,18,,45986980,130.4809,,U' F' D R R U' D' B' D R' L F F B' U' R' U' F
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_006,18,solved,True,18,,84567591,232.4735,,R' U' D B L U U B' U' L F B D L' U F U' D
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_007,18,timeout,False,,,108230686,300.9815,,
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_008,18,timeout,False,,,104160165,300.2644,,
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_009,18,solved,True,14,,5062,0.0165,,R U U L' F' R U' D R U' D' R' D F
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_010,18,solved,True,16,,4460531,11.6423,,F B' U' D' L' D' B R' L F R F F B R' B
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_011,18,solved,True,16,,1527391,4.0527,,D D L' D F U D F' D B R' D F F B D
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_012,18,solved,True,16,,503153,1.4024,,U' D B' D L U' R U' F U R D' B U' R U'
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_013,18,solved,True,18,,97810835,282.8548,,R' D' L' F B D R L' F' L' D B D' B R R U L'
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_014,18,timeout,False,,,107601087,300.7750,,
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_015,18,solved,True,16,,818970,2.2477,,R' L U' F U' R' L' B U' F' U' L' F' R' U F'
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_016,18,solved,True,14,,26069,0.0700,,D' F F L U D' F L F' R' D F' B U'
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_017,18,solved,True,18,,46575854,128.6687,,U' F B R L U D B' R F' R R L L B' D' B' U
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_018,18,solved,True,16,,2105943,5.6181,,D F U F U' R' B U' B' R F L L F B' D
+20261202-181207,ida_star_numba,pdb,,tier1b_k18_019,18,solved,True,16,,556455,1.4765,,U' L D' F R R L' F' B B U' F' R U' D F

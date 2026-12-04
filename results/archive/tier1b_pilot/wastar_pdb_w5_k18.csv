@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_000,18,memory_limit,False,,,510909,104.1300,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_001,18,memory_limit,False,,,517779,104.4802,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_002,18,memory_limit,False,,,510121,93.8915,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_003,18,memory_limit,False,,,518365,93.8407,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_004,18,memory_limit,False,,,508477,93.1827,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_005,18,memory_limit,False,,,509956,94.9358,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_006,18,solved,True,28,,410817,76.1724,,U U R F' L F B' L' U U B' U D' B' L U' L' U' B D' B U B' U' D B' U B'
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_007,18,memory_limit,False,,,520406,96.9168,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_008,18,memory_limit,False,,,511794,97.6885,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_009,18,memory_limit,False,,,508049,99.2395,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_010,18,memory_limit,False,,,507318,94.7719,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_011,18,memory_limit,False,,,509884,95.2949,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_012,18,memory_limit,False,,,508685,95.0190,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_013,18,memory_limit,False,,,508471,95.2637,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_014,18,memory_limit,False,,,511389,98.6572,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_015,18,memory_limit,False,,,509308,103.8335,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_016,18,solved,True,24,,2072,0.3781,,U' R L U R' R' B' F U' D' F U R' B D' F' B R B' R' F B' R U'
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_017,18,memory_limit,False,,,509250,96.8803,,
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_018,18,solved,True,20,,36181,6.6347,,D F' L L U D' F' U' R' D D R D F F B' D F' D' F'
+20261202-190519,weighted_astar,pdb,5.0,tier1b_k18_019,18,memory_limit,False,,,514013,98.3517,,

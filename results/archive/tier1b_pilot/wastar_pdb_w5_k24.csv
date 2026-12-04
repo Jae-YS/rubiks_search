@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_000,24,memory_limit,False,,,508700,107.7362,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_001,24,solved,True,30,,417837,77.9408,,U U F L' L' D' R' F F D B U' B U U L B U' L' D' L F' D' B' U' L' U B D F
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_002,24,memory_limit,False,,,509810,104.3208,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_003,24,memory_limit,False,,,509296,96.5934,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_004,24,memory_limit,False,,,508174,96.8894,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_005,24,memory_limit,False,,,505933,97.2587,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_006,24,memory_limit,False,,,509488,98.5557,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_007,24,memory_limit,False,,,507926,96.6938,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_008,24,memory_limit,False,,,511787,95.9639,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_009,24,memory_limit,False,,,508830,97.9058,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_010,24,memory_limit,False,,,514841,97.1776,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_011,24,memory_limit,False,,,515419,102.5317,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_012,24,memory_limit,False,,,508779,98.9156,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_013,24,solved,True,32,,281891,51.9736,,U U R' B L' F' D B L' R D' B' D B U F' L' F L' B U B' U' U' B' L' B' R' L U R B
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_014,24,memory_limit,False,,,513313,95.6623,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_015,24,memory_limit,False,,,508127,94.1735,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_016,24,memory_limit,False,,,508736,100.1759,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_017,24,solved,True,30,,168418,33.3323,,U R B' R' B L' R F F U D' R F B' F R' B' D L' D' L B D F U L' U' F' D' B'
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_018,24,memory_limit,False,,,509808,102.6150,,
+20261202-153134,weighted_astar,pdb,5.0,tier1b_k24_019,24,solved,True,26,,235914,44.0257,,D' F D' R L' U D L U' U' R D B' U' R' L' D' R U D' F' R F D B U'

@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_000,22,memory_limit,False,,,508868,105.2501,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_001,22,memory_limit,False,,,508234,107.8746,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_002,22,solved,True,28,,47242,8.3368,,U U R' F R D' F L' B' R U D' B' U' D D B U F' D R L' F' D' F R' L D'
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_003,22,solved,True,28,,412780,76.6412,,U R U' L R' B' R' U L' D F' R' F F R' U' R U' D R U R F R' U' F' U D'
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_004,22,memory_limit,False,,,514733,94.8564,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_005,22,memory_limit,False,,,513813,95.1387,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_006,22,memory_limit,False,,,506953,93.7911,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_007,22,solved,True,22,,153666,27.8344,,R L F B' D' F' D' F R B' R' D' U D' R U U R' D R F' B
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_008,22,memory_limit,False,,,508827,93.5902,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_009,22,memory_limit,False,,,510110,94.0962,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_010,22,memory_limit,False,,,507593,93.5553,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_011,22,memory_limit,False,,,505678,94.7022,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_012,22,solved,True,24,,128304,23.0641,,U F U' B' U' D' R U R' U' R F' R' D' F' B R B' L' F L D R' L
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_013,22,memory_limit,False,,,508970,93.4095,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_014,22,memory_limit,False,,,510085,93.9992,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_015,22,memory_limit,False,,,511041,95.1271,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_016,22,memory_limit,False,,,509724,98.4268,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_017,22,memory_limit,False,,,514088,97.1345,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_018,22,memory_limit,False,,,509754,94.6205,,
+20261202-170418,weighted_astar,pdb,5.0,tier1b_k22_019,22,memory_limit,False,,,507049,96.6953,,
