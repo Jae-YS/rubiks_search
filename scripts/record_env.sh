@@ -8,11 +8,8 @@
   echo "macos: $(sw_vers -productVersion)"
   echo "python: $(python3 --version 2>&1)"
   python3 -c "import numpy, pandas, numba; print('numpy', numpy.__version__); print('pandas', pandas.__version__); print('numba', numba.__version__)"
-  echo "git_commit: $(git rev-parse HEAD)"
-  echo "git_uncommitted_files: $(git status --porcelain | wc -l | tr -d ' ')"
   echo "time_limit_s: 300"
   echo "max_stored: 5000000"
   echo "parallel_jobs: JOBS=?, WJOBS=?"
 } > results/ENVIRONMENT.txt
-pip freeze > results/requirements-frozen.txt
 cat results/ENVIRONMENT.txt
