@@ -1,0 +1,101 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution,checkpoint,batch_size,beam_width,nn_states,nn_seconds
+20261204-021435,batch_wastar,neural,1.5,tier2_000,,solved,True,21,,320127,34.6408,,F' D U U R' D R' U' D' D' R D B L' F U' F' D F D' R,checkpoints/cube3/iter_70000.pt,1000,,3294432,30.9782
+20261204-021435,batch_wastar,neural,1.5,tier2_001,,solved,True,22,,264127,27.8968,,R' U' B' L U' R B' F' B' D' L' B' D F L' D' L F' L' D F U',checkpoints/cube3/iter_70000.pt,1000,,2715958,25.1255
+20261204-021435,batch_wastar,neural,1.5,tier2_002,,solved,True,20,,89127,9.4083,,R F D F' R' U D' F R' U' F' L F' L' U' L L U F U',checkpoints/cube3/iter_70000.pt,1000,,909204,8.4804
+20261204-021435,batch_wastar,neural,1.5,tier2_003,,solved,True,21,,114127,11.8631,,U B F' U' D' L U D' R' B' B' D' D' L D B' L F U L L,checkpoints/cube3/iter_70000.pt,1000,,1168246,10.7824
+20261204-021435,batch_wastar,neural,1.5,tier2_004,,memory_limit,False,,,485127,52.7459,,,checkpoints/cube3/iter_70000.pt,1000,,5011114,46.5542
+20261204-021435,batch_wastar,neural,1.5,tier2_005,,memory_limit,False,,,485127,52.2706,,,checkpoints/cube3/iter_70000.pt,1000,,5004084,46.3291
+20261204-021435,batch_wastar,neural,1.5,tier2_006,,solved,True,22,,75127,7.7465,,F' R' R' F' R' B' L B' U' D L D' B' R D' R R B' R' D U F,checkpoints/cube3/iter_70000.pt,1000,,763718,7.0569
+20261204-021435,batch_wastar,neural,1.5,tier2_007,,memory_limit,False,,,485127,53.3140,,,checkpoints/cube3/iter_70000.pt,1000,,5002981,46.5311
+20261204-021435,batch_wastar,neural,1.5,tier2_008,,memory_limit,False,,,485127,55.6819,,,checkpoints/cube3/iter_70000.pt,1000,,5007195,48.1027
+20261204-021435,batch_wastar,neural,1.5,tier2_009,,memory_limit,False,,,485127,51.5492,,,checkpoints/cube3/iter_70000.pt,1000,,5009267,45.9378
+20261204-021435,batch_wastar,neural,1.5,tier2_010,,memory_limit,False,,,485127,50.6603,,,checkpoints/cube3/iter_70000.pt,1000,,5006557,45.2683
+20261204-021435,batch_wastar,neural,1.5,tier2_011,,solved,True,23,,350127,36.1721,,B' U' R L' U' U' B' L' F R' U' R D' U' B L' U' L' B D L D' B',checkpoints/cube3/iter_70000.pt,1000,,3603801,32.4840
+20261204-021435,batch_wastar,neural,1.5,tier2_012,,solved,True,23,,361127,37.2526,,D U' B U' R B' U' B D U F' R' D' F' U F' D R L' F' U F L,checkpoints/cube3/iter_70000.pt,1000,,3719288,33.4887
+20261204-021435,batch_wastar,neural,1.5,tier2_013,,solved,True,22,,203127,20.7433,,R D' R' U L' D L' B' D' B' L U D' B U F' U' B U L' B L,checkpoints/cube3/iter_70000.pt,1000,,2086059,18.7688
+20261204-021435,batch_wastar,neural,1.5,tier2_014,,solved,True,19,,105127,10.7326,,B' D' L B U R' B U L' D D L' R F' L F D' B U,checkpoints/cube3/iter_70000.pt,1000,,1066969,9.7719
+20261204-021435,batch_wastar,neural,1.5,tier2_015,,solved,True,22,,127127,12.8341,,R D B B L R D' D' L' U' B' U' L' U' B B L F L' B' R' R',checkpoints/cube3/iter_70000.pt,1000,,1299735,11.6733
+20261204-021435,batch_wastar,neural,1.5,tier2_016,,solved,True,21,,125127,12.6427,,D' R L F U B U D' R B' B' U B D U L F' F' R' F' R,checkpoints/cube3/iter_70000.pt,1000,,1281086,11.5046
+20261204-021435,batch_wastar,neural,1.5,tier2_017,,solved,True,22,,176127,17.8935,,B L D' F' L' B F' D D F F R' F' B' B' L B L B L L R,checkpoints/cube3/iter_70000.pt,1000,,1802509,16.1870
+20261204-021435,batch_wastar,neural,1.5,tier2_018,,memory_limit,False,,,485127,50.3753,,,checkpoints/cube3/iter_70000.pt,1000,,5009417,45.0498
+20261204-021435,batch_wastar,neural,1.5,tier2_019,,memory_limit,False,,,485127,50.3044,,,checkpoints/cube3/iter_70000.pt,1000,,5001591,44.9385
+20261204-021435,batch_wastar,neural,1.5,tier2_020,,solved,True,22,,341127,35.0098,,D F R' U U R B' U B D' R' F' L L F' L' L' B D' R' B F',checkpoints/cube3/iter_70000.pt,1000,,3499126,31.4542
+20261204-021435,batch_wastar,neural,1.5,tier2_021,,solved,True,20,,178127,18.1044,,U D B' D' L' B' L' F' D' F R' F L B R' L' F R F' D',checkpoints/cube3/iter_70000.pt,1000,,1822470,16.3728
+20261204-021435,batch_wastar,neural,1.5,tier2_022,,solved,True,22,,238127,24.3085,,U' L B' U R U' U' L' L' F' D B' R U F U' F' R' D F U L,checkpoints/cube3/iter_70000.pt,1000,,2449057,21.9979
+20261204-021435,batch_wastar,neural,1.5,tier2_023,,memory_limit,False,,,484127,50.2827,,,checkpoints/cube3/iter_70000.pt,1000,,5002310,44.9926
+20261204-021435,batch_wastar,neural,1.5,tier2_024,,memory_limit,False,,,485127,50.0834,,,checkpoints/cube3/iter_70000.pt,1000,,5001570,44.8914
+20261204-021435,batch_wastar,neural,1.5,tier2_025,,solved,True,22,,165127,16.7885,,R' B U F B U' B' L U' D' B B D' F L U L L U' L' D B,checkpoints/cube3/iter_70000.pt,1000,,1694668,15.2323
+20261204-021435,batch_wastar,neural,1.5,tier2_026,,solved,True,21,,55127,5.5104,,U F U R' U F' D L F D' F' L F' D F' L F' F' U F' F',checkpoints/cube3/iter_70000.pt,1000,,559719,5.0645
+20261204-021435,batch_wastar,neural,1.5,tier2_027,,memory_limit,False,,,485127,50.0693,,,checkpoints/cube3/iter_70000.pt,1000,,5004289,44.9048
+20261204-021435,batch_wastar,neural,1.5,tier2_028,,solved,True,21,,215127,21.8961,,B' R L' U F D' B' U' D L U B U L L D L F U L U',checkpoints/cube3/iter_70000.pt,1000,,2201301,19.7950
+20261204-021435,batch_wastar,neural,1.5,tier2_029,,solved,True,22,,218127,22.2273,,D' R' F' B' R B R' U L' F' U B' U F D' U B U' F' D' U L',checkpoints/cube3/iter_70000.pt,1000,,2240594,20.1201
+20261204-021435,batch_wastar,neural,1.5,tier2_030,,solved,True,23,,237127,24.1709,,D' B' R' U F' D U' L F L' B' U L F' L' D R B U' L' B L U,checkpoints/cube3/iter_70000.pt,1000,,2437357,21.8486
+20261204-021435,batch_wastar,neural,1.5,tier2_031,,memory_limit,False,,,485127,50.2576,,,checkpoints/cube3/iter_70000.pt,1000,,5005471,44.9255
+20261204-021435,batch_wastar,neural,1.5,tier2_032,,solved,True,21,,327127,33.5689,,F' U' F' L' D R' D F R' F L B F' F' L F L' B F U B,checkpoints/cube3/iter_70000.pt,1000,,3366367,30.2282
+20261204-021435,batch_wastar,neural,1.5,tier2_033,,solved,True,22,,338127,34.8214,,F' D B U R' F' U' R' L R' B B R B F' U R' F' U' B' U R,checkpoints/cube3/iter_70000.pt,1000,,3484267,31.3188
+20261204-021435,batch_wastar,neural,1.5,tier2_034,,memory_limit,False,,,486127,50.1971,,,checkpoints/cube3/iter_70000.pt,1000,,5006262,44.9670
+20261204-021435,batch_wastar,neural,1.5,tier2_035,,solved,True,22,,219127,22.3640,,B' D D F' B' D F D' F D B' L F' D R D' R' D F B L' U,checkpoints/cube3/iter_70000.pt,1000,,2252540,20.2489
+20261204-021435,batch_wastar,neural,1.5,tier2_036,,solved,True,22,,374127,38.3804,,U L U L D' R' F L U L B D' L B R L F D' L' D L R,checkpoints/cube3/iter_70000.pt,1000,,3851362,34.5663
+20261204-021435,batch_wastar,neural,1.5,tier2_037,,solved,True,19,,16127,1.5076,,F B U R B' U R F D B' F D L U' R' D' L' F L,checkpoints/cube3/iter_70000.pt,1000,,154675,1.3987
+20261204-021435,batch_wastar,neural,1.5,tier2_038,,solved,True,22,,49127,4.8650,,U F' D B' L' F L' R L' U R D R' D' L' D' L' D' L' D R D',checkpoints/cube3/iter_70000.pt,1000,,496091,4.4702
+20261204-021435,batch_wastar,neural,1.5,tier2_039,,memory_limit,False,,,484127,50.1656,,,checkpoints/cube3/iter_70000.pt,1000,,5004170,44.9490
+20261204-021435,batch_wastar,neural,1.5,tier2_040,,solved,True,22,,95127,9.5857,,F' R' D F' R' L' F B B R' D L' D' D' R' R' U L' F' F' L D',checkpoints/cube3/iter_70000.pt,1000,,972786,8.7539
+20261204-021435,batch_wastar,neural,1.5,tier2_041,,solved,True,22,,268127,27.4382,,D' B' D' L L B L B F' D' D' B U' L' U' L' U' L U R B U,checkpoints/cube3/iter_70000.pt,1000,,2759816,24.7573
+20261204-021435,batch_wastar,neural,1.5,tier2_042,,solved,True,21,,305127,31.3303,,F D U' L' R D B' D' B' D L' F U' L' U F D R B' F' L',checkpoints/cube3/iter_70000.pt,1000,,3138599,28.1525
+20261204-021435,batch_wastar,neural,1.5,tier2_043,,solved,True,21,,229127,23.3719,,U' L' D' U' L' D F L R F U R' D' R U' L U' L' U' D' F,checkpoints/cube3/iter_70000.pt,1000,,2348848,21.0982
+20261204-021435,batch_wastar,neural,1.5,tier2_044,,solved,True,20,,287127,29.6159,,L' U' D R' D R' B' F' R L B D' L' U' L F' U' F D' U,checkpoints/cube3/iter_70000.pt,1000,,2946996,26.4724
+20261204-021435,batch_wastar,neural,1.5,tier2_045,,solved,True,21,,109127,10.9954,,D' L B' D L' B L' D B D F' R D B R' F R' D' F' R F,checkpoints/cube3/iter_70000.pt,1000,,1115212,10.0056
+20261204-021435,batch_wastar,neural,1.5,tier2_046,,solved,True,22,,123127,12.4941,,R' B D L B' F' L' F' R F L F' D' B' R' B' D' R' B R D B',checkpoints/cube3/iter_70000.pt,1000,,1257468,11.3370
+20261204-021435,batch_wastar,neural,1.5,tier2_047,,solved,True,21,,204127,20.9509,,D' F' U B R U' B R' L B U' F' L' D' L B L F' D R' D',checkpoints/cube3/iter_70000.pt,1000,,2097733,18.8877
+20261204-021435,batch_wastar,neural,1.5,tier2_048,,solved,True,23,,384127,39.6751,,F L' F B' D F U B R' D F L L B' U' B U' L' R B L U L',checkpoints/cube3/iter_70000.pt,1000,,3960462,35.6207
+20261204-021435,batch_wastar,neural,1.5,tier2_049,,solved,True,20,,90127,9.0371,,R U' L U F' R F' R B' U' F U B U R' U' B' L D F',checkpoints/cube3/iter_70000.pt,1000,,918300,8.2417
+20261204-021435,batch_wastar,neural,1.5,tier2_050,,memory_limit,False,,,485127,50.2366,,,checkpoints/cube3/iter_70000.pt,1000,,5006039,44.9907
+20261204-021435,batch_wastar,neural,1.5,tier2_051,,solved,True,23,,468127,48.2334,,F' L' D' L D F' U' F B U' R U F' D' U F' L' F L F' F' U F',checkpoints/cube3/iter_70000.pt,1000,,4817776,43.2427
+20261204-021435,batch_wastar,neural,1.5,tier2_052,,solved,True,22,,185127,18.8319,,R U' L D' L' R R U' B U R D B U R' U B' D' B L' B' D,checkpoints/cube3/iter_70000.pt,1000,,1900729,17.0754
+20261204-021435,batch_wastar,neural,1.5,tier2_053,,solved,True,20,,258127,26.2856,,U D R U' D' R U R' L F' B U' R F' U R' U' R' F R',checkpoints/cube3/iter_70000.pt,1000,,2638250,23.6754
+20261204-021435,batch_wastar,neural,1.5,tier2_054,,solved,True,23,,344127,35.5367,,U R F' F' L' F' U D B' D' B' F U U L U' L' U' B' U R D B,checkpoints/cube3/iter_70000.pt,1000,,3543389,31.8508
+20261204-021435,batch_wastar,neural,1.5,tier2_055,,solved,True,22,,327127,33.7708,,R B' L D' F R' D L' R' F U D' R B R' D F' L' U' L F U',checkpoints/cube3/iter_70000.pt,1000,,3369011,30.2628
+20261204-021435,batch_wastar,neural,1.5,tier2_056,,memory_limit,False,,,485127,50.3407,,,checkpoints/cube3/iter_70000.pt,1000,,5008423,45.0064
+20261204-021435,batch_wastar,neural,1.5,tier2_057,,solved,True,22,,405127,41.7070,,R' D L' F B R B R B F' F' R F R' U F' U' R R F R' U',checkpoints/cube3/iter_70000.pt,1000,,4170703,37.4053
+20261204-021435,batch_wastar,neural,1.5,tier2_058,,solved,True,21,,319127,32.7445,,B' U' R U' B' F U B' L B L' F L' F U F' L' B D' U R',checkpoints/cube3/iter_70000.pt,1000,,3280076,29.4340
+20261204-021435,batch_wastar,neural,1.5,tier2_059,,solved,True,20,,383127,39.3222,,U L' B D' B' D' F R' R' B R U' F U L' R R U' L' R',checkpoints/cube3/iter_70000.pt,1000,,3939798,35.3458
+20261204-021435,batch_wastar,neural,1.5,tier2_060,,solved,True,21,,182127,18.5381,,F U R R D B' R R D F' U' B' U F D R' F' U' B' R' F,checkpoints/cube3/iter_70000.pt,1000,,1868601,16.7870
+20261204-021435,batch_wastar,neural,1.5,tier2_061,,memory_limit,False,,,485127,50.2337,,,checkpoints/cube3/iter_70000.pt,1000,,5004527,44.9792
+20261204-021435,batch_wastar,neural,1.5,tier2_062,,solved,True,22,,60127,5.9913,,D U F' D F' D B' D L' F D B D' F' U R' F' B' U' R U B,checkpoints/cube3/iter_70000.pt,1000,,609734,5.4986
+20261204-021435,batch_wastar,neural,1.5,tier2_063,,solved,True,22,,50127,4.9413,,U L' F' U' F D' D' F' B D' B F' U R D R' U' R' D' F' R' D',checkpoints/cube3/iter_70000.pt,1000,,506771,4.5437
+20261204-021435,batch_wastar,neural,1.5,tier2_064,,solved,True,22,,181127,18.4289,,B' U B B U' L' B' F D F D F D' F L B' F' F' R F' R' F',checkpoints/cube3/iter_70000.pt,1000,,1860904,16.7023
+20261204-021435,batch_wastar,neural,1.5,tier2_065,,solved,True,23,,435127,44.8207,,D U' B F D U F U B' F' D F' U F U' B' B' U' L F U B U',checkpoints/cube3/iter_70000.pt,1000,,4486419,40.2285
+20261204-021435,batch_wastar,neural,1.5,tier2_066,,solved,True,22,,185127,18.8211,,B U R U F D' U' B' B' L F R' D' R' F R F' R D R' R' B',checkpoints/cube3/iter_70000.pt,1000,,1902527,17.0597
+20261204-021435,batch_wastar,neural,1.5,tier2_067,,solved,True,22,,111127,11.2227,,U B L' D B' D' R' B' D B' L U F' R' D' U' R' D B U F' F',checkpoints/cube3/iter_70000.pt,1000,,1138486,10.2193
+20261204-021435,batch_wastar,neural,1.5,tier2_068,,solved,True,21,,69127,6.8733,,U F L F R D' F' B U' L' R' B R B' D' R' D' D' B' B' R,checkpoints/cube3/iter_70000.pt,1000,,700949,6.2828
+20261204-021435,batch_wastar,neural,1.5,tier2_069,,solved,True,22,,220127,22.5307,,F' D U' F' U R L' D F B L B' U L' B L' B' R' B R' D' D',checkpoints/cube3/iter_70000.pt,1000,,2266511,20.3725
+20261204-021435,batch_wastar,neural,1.5,tier2_070,,solved,True,19,,257127,26.3529,,B' L R' B' D' R F' L' R' D B' R U' L' F L R B R,checkpoints/cube3/iter_70000.pt,1000,,2632036,23.6270
+20261204-021435,batch_wastar,neural,1.5,tier2_071,,solved,True,23,,226127,23.0946,,D' U' R' B D' L' D' F' L' R' D' L' D R D R' F' F' R F D' L' F',checkpoints/cube3/iter_70000.pt,1000,,2324238,20.8848
+20261204-021435,batch_wastar,neural,1.5,tier2_072,,solved,True,19,,17127,1.6174,,U L' U B D B D F' D R L U' L B L' D U L B',checkpoints/cube3/iter_70000.pt,1000,,165724,1.5054
+20261204-021435,batch_wastar,neural,1.5,tier2_073,,solved,True,22,,387127,39.9542,,D F' R R D R' B' R' U' F R' F' R' D' L D' B' R D L' F' D,checkpoints/cube3/iter_70000.pt,1000,,3977424,35.8204
+20261204-021435,batch_wastar,neural,1.5,tier2_074,,solved,True,22,,237127,24.2024,,D F' D F' F' L R D B' R D R' L D' F D' B' L B L' B D,checkpoints/cube3/iter_70000.pt,1000,,2437406,21.8950
+20261204-021435,batch_wastar,neural,1.5,tier2_075,,solved,True,22,,215127,21.9507,,L' F' D' B R F U F R' U' R B' B' F D F' D' U L D' U' R,checkpoints/cube3/iter_70000.pt,1000,,2211195,19.8538
+20261204-021435,batch_wastar,neural,1.5,tier2_076,,solved,True,23,,145127,14.7292,,R B' U L D R' F' F' L D L' R' U L R' D B L B' D' B U' B',checkpoints/cube3/iter_70000.pt,1000,,1489441,13.3777
+20261204-021435,batch_wastar,neural,1.5,tier2_077,,solved,True,21,,315127,32.4845,,L' B R' U' B' U L D' L' B U' L' F' L' D R' D L D' R B',checkpoints/cube3/iter_70000.pt,1000,,3239298,29.0843
+20261204-021435,batch_wastar,neural,1.5,tier2_078,,memory_limit,False,,,486127,50.3327,,,checkpoints/cube3/iter_70000.pt,1000,,5005884,44.9670
+20261204-021435,batch_wastar,neural,1.5,tier2_079,,solved,True,22,,244127,24.8895,,F B L' B' F' B' U F' R D' L D' R' D L' D' L D F' D' F' R',checkpoints/cube3/iter_70000.pt,1000,,2507464,22.5002
+20261204-021435,batch_wastar,neural,1.5,tier2_080,,solved,True,24,,442127,45.9772,,L' F D L D B L U' F L D' F L' F' D' L B R' U' F' U R' U' F,checkpoints/cube3/iter_70000.pt,1000,,4555850,41.1193
+20261204-021435,batch_wastar,neural,1.5,tier2_081,,solved,True,21,,464127,48.0385,,L' F L' L' U' R' D' R' L L D R' U D' R' U' B D B' F L,checkpoints/cube3/iter_70000.pt,1000,,4784281,43.0127
+20261204-021435,batch_wastar,neural,1.5,tier2_082,,memory_limit,False,,,486127,50.3235,,,checkpoints/cube3/iter_70000.pt,1000,,5001406,44.9108
+20261204-021435,batch_wastar,neural,1.5,tier2_083,,solved,True,23,,277127,28.4198,,D R U' L' U' F R' D B' U' D L' B R F D F' D' F' D F U F',checkpoints/cube3/iter_70000.pt,1000,,2842308,25.5166
+20261204-021435,batch_wastar,neural,1.5,tier2_084,,solved,True,21,,26127,2.5266,,R' D' R' F' L' U' R' D' L B' R' L R' U' F B' U' B' U F' U',checkpoints/cube3/iter_70000.pt,1000,,259029,2.3358
+20261204-021435,batch_wastar,neural,1.5,tier2_085,,solved,True,23,,162127,16.4755,,L' F L U' R D' B F' L' F L' U' F' U' B U L' D' B D B' D L,checkpoints/cube3/iter_70000.pt,1000,,1661544,14.9254
+20261204-021435,batch_wastar,neural,1.5,tier2_086,,solved,True,22,,154127,15.6339,,L' D U R' L B D' B' F U' L F' L F U' F' R' U' L' R B U',checkpoints/cube3/iter_70000.pt,1000,,1579062,14.1777
+20261204-021435,batch_wastar,neural,1.5,tier2_087,,solved,True,23,,97127,9.8108,,D L' B D' F U' R F' D R B' U' F D' R U R F R R F' R' D,checkpoints/cube3/iter_70000.pt,1000,,993570,8.9461
+20261204-021435,batch_wastar,neural,1.5,tier2_088,,solved,True,21,,315127,32.4436,,U' F' D L' D R F L B L D' L B U' B' U R' F D B U',checkpoints/cube3/iter_70000.pt,1000,,3243318,29.1351
+20261204-021435,batch_wastar,neural,1.5,tier2_089,,solved,True,22,,88127,8.8247,,R F U' B' L' F R' D D B F D' B L U R B B R' B' R' R',checkpoints/cube3/iter_70000.pt,1000,,896763,8.0540
+20261204-021435,batch_wastar,neural,1.5,tier2_090,,solved,True,21,,297127,30.6242,,R L' F L L R' B L F L' B' R F' D' L' U F U' L F R',checkpoints/cube3/iter_70000.pt,1000,,3055420,27.4031
+20261204-021435,batch_wastar,neural,1.5,tier2_091,,solved,True,20,,17127,1.6335,,U' B R D F' U' R U F' D F L U F' U' R U' R' U R',checkpoints/cube3/iter_70000.pt,1000,,166078,1.5179
+20261204-021435,batch_wastar,neural,1.5,tier2_092,,memory_limit,False,,,485127,50.3543,,,checkpoints/cube3/iter_70000.pt,1000,,5006965,44.9715
+20261204-021435,batch_wastar,neural,1.5,tier2_093,,solved,True,23,,443127,45.8047,,L B' D L' U U R U' B U' F B' U F D U' R F' U F R U U,checkpoints/cube3/iter_70000.pt,1000,,4564030,41.0335
+20261204-021435,batch_wastar,neural,1.5,tier2_094,,solved,True,22,,214127,21.8504,,B' F' D F F R B L U F U U B U R' F R F L D L L,checkpoints/cube3/iter_70000.pt,1000,,2201624,19.7615
+20261204-021435,batch_wastar,neural,1.5,tier2_095,,solved,True,23,,341127,35.1081,,U F U R' F U R' B' U' D F U' F' R' B' U B D B' D' R F D',checkpoints/cube3/iter_70000.pt,1000,,3513496,31.5044
+20261204-021435,batch_wastar,neural,1.5,tier2_096,,solved,True,23,,334127,34.4422,,R F' R' R' B R L D' F U' R F R F' L' U' L' U L U' L' U' L,checkpoints/cube3/iter_70000.pt,1000,,3444437,30.9645
+20261204-021435,batch_wastar,neural,1.5,tier2_097,,solved,True,21,,106127,10.7595,,R' D U' F L F B U R B L F' U' D B L' L' B' D' L' R,checkpoints/cube3/iter_70000.pt,1000,,1084614,9.7425
+20261204-021435,batch_wastar,neural,1.5,tier2_098,,solved,True,20,,81127,8.1287,,D U F' L B U' F R U B' F D R' B' R' B R U F' D',checkpoints/cube3/iter_70000.pt,1000,,826357,7.4175
+20261204-021435,batch_wastar,neural,1.5,tier2_099,,solved,True,23,,123127,12.3814,,L U' R' L F' L B' U' R L F U' U' B' U R U' B U L B L U',checkpoints/cube3/iter_70000.pt,1000,,1258741,11.2748
