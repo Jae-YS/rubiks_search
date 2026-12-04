@@ -1,122 +1,242 @@
 [
  {
   "id": "dev_000",
-  "facelets": "UBLFUUFBLFRBDRBBDRUDDFFRFULRLUBDFLFDBRRDLLFLDDRRUBLBUU"
+  "facelets": "UBLFUUFBLFRBDRBBDRUDDFFRFULRLUBDFLFDBRRDLLFLDDRRUBLBUU",
+  "kociemba_solution": "B2 L' D' F B U2 L B' L2 B2 R D F2 D' F2 B2 U' B2 R2 F2",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 30,
+  "kociemba_s": 0.027
  },
  {
   "id": "dev_001",
-  "facelets": "BFFRULBBLFDURRDRLRDDDUFURLUUFFRDBDFFUFRULLLBBLULRBBDDB"
+  "facelets": "BFFRULBBLFDURRDRLRDDDUFURLUUFFRDBDFFUFRULLLBBLULRBBDDB",
+  "kociemba_solution": "U' R2 D' B' L F' L' B R' B L' U2 D F2 U B2 R2 B2 L2 U",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 27,
+  "kociemba_s": 0.005
  },
  {
   "id": "dev_002",
-  "facelets": "LDDLUUDBURLRBRLURRRUFDFLLRLDFFUDBURBFFBFLBBFBFRDDBDUUL"
+  "facelets": "LDDLUUDBURLRBRLURRRUFDFLLRLDFFUDBURBFFBFLBBFBFRDDBDUUL",
+  "kociemba_solution": "F2 U L' D2 L2 D' R' F2 L B' L2 U2 R2 U' B2 U L2 U2 F2 U",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 31,
+  "kociemba_s": 0.002
  },
  {
   "id": "dev_003",
-  "facelets": "UBBRUBRRLUUDLRUUULBUFDFFRLFDDRDDLLBUBFDDLRDBFLRRFBFBLF"
+  "facelets": "UBBRUBRRLUUDLRUUULBUFDFFRLFDDRDDLLBUBFDDLRDBFLRRFBFBLF",
+  "kociemba_solution": "U' D L2 D2 F D2 L' B2 R B R D L2 B2 L2 D F2 U2 L2 U2",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 31,
+  "kociemba_s": 0.005
  },
  {
   "id": "dev_004",
-  "facelets": "FLFUUDBBUFFRRRBUURLRLFFFRDBBRLRDBDBBDLDDLURUDUFLDBLULF"
+  "facelets": "FLFUUDBBUFFRRRBUURLRLFFFRDBBRLRDBDBBDLDDLURUDUFLDBLULF",
+  "kociemba_solution": "B2 D' R2 U F R B' L B' R' F2 B2 U' L2 U' F2 L2 D2 B2 D",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 29,
+  "kociemba_s": 0.002
  },
  {
   "id": "dev_005",
-  "facelets": "BBRUUFUFFRDUURBDFBFLDBFFLDLFLBRDRBDUULLRLLRBDFDLUBURRD"
+  "facelets": "BBRUUFUFFRDUURBDFBFLDBFFLDLFLBRDRBDUULLRLLRBDFDLUBURRD",
+  "kociemba_solution": "F R' B' D B U2 F' U F U L F U2 L2 U' R2 F2 U D' B2",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 26,
+  "kociemba_s": 0.113
  },
  {
   "id": "dev_006",
-  "facelets": "BLFRUDDRRUFDDRUURLBFBLFLRBBFULBDBFDDDULULBUDURFRFBLFRL"
+  "facelets": "BLFRUDDRRUFDDRUURLBFBLFLRBBFULBDBFDDDULULBUDURFRFBLFRL",
+  "kociemba_solution": "U L2 D' R2 F B D L' U R2 B D' F2 D' L2 F2 U B2 R2 L2 D'",
+  "kociemba_htm": 21,
+  "kociemba_qtm": 30,
+  "kociemba_s": 0.011
  },
  {
   "id": "dev_007",
-  "facelets": "BBDUUFLLFRUFFRRRLDBUDFFDFDDLBBFDDUDLRBUBLLFRULRUUBLBRR"
+  "facelets": "BBDUUFLLFRUFFRRRLDBUDFFDFDDLBBFDDUDLRBUBLLFRULRUUBLBRR",
+  "kociemba_solution": "U D L F' R U L' B R2 F2 R2 U2 F' D2 B2 U' L2 U' B2 U'",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 28,
+  "kociemba_s": 0.401
  },
  {
   "id": "dev_008",
-  "facelets": "BBFBULLFUBFRDRDRRDUURLFRLFFFRDLDUBLLURFDLBRDDUULFBBBUD"
+  "facelets": "BBFBULLFUBFRDRDRRDUURLFRLFFFRDLDUBLLURFDLBRDDUULFBBBUD",
+  "kociemba_solution": "U' B2 D B L' U' F' D B' R' U D2 R2 B2 D R2 B2 D L2 D2",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 28,
+  "kociemba_s": 0.0
  },
  {
   "id": "dev_009",
-  "facelets": "LRLFURLFLDUDBRLDBFUUBRFRRBBUDRLDUFDRBLFLLDDUBFFUBBDUFR"
+  "facelets": "LRLFURLFLDUDBRLDBFUUBRFRRBBUDRLDUFDRBLFLLDDUBFFUBBDUFR",
+  "kociemba_solution": "R F' D R2 D' L F' D2 F2 L' F2 L B' L2 U2 R2 U D B2 D'",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 28,
+  "kociemba_s": 1.34
  },
  {
   "id": "dev_010",
-  "facelets": "RFFBUFRUBULLLRLRFLDBLLFUDDDBBBDDDBUFFRFFLBURLDRUDBUURR"
+  "facelets": "RFFBUFRUBULLLRLRFLDBLLFUDDDBBBDDDBUFFRFFLBURLDRUDBUURR",
+  "kociemba_solution": "F D' L2 U B' U' R2 U B R' L' D' L2 F2 U D R2 F2 D B2 D2",
+  "kociemba_htm": 21,
+  "kociemba_qtm": 29,
+  "kociemba_s": 0.154
  },
  {
   "id": "dev_011",
-  "facelets": "ULBUUBDFBLRLBRLRFRFDDDFDUUBFBUFDLFUDRRRLLRLRLUDFUBBBFD"
+  "facelets": "ULBUUBDFBLRLBRLRFRFDDDFDUUBFBUFDLFUDRRRLLRLRLUDFUBBBFD",
+  "kociemba_solution": "R2 B2 L' B2 L2 U R' L F L F2 U F2 L2 F2 U' R2 B2 U2 R2",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 32,
+  "kociemba_s": 0.002
  },
  {
   "id": "dev_012",
-  "facelets": "FRFBUFBLUFLRURRRULUDLUFBBLBDBUFDRBDDRDLLLFDDRUFDBBUFRL"
+  "facelets": "FRFBUFBLUFLRURRRULUDLUFBBLBDBUFDRBDDRDLLLFDDRUFDBBUFRL",
+  "kociemba_solution": "D' B' L' B2 L2 D2 B' U L U F L' B2 U2 F2 D B2 L2 U2 D",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 29,
+  "kociemba_s": 0.224
  },
  {
   "id": "dev_013",
-  "facelets": "RFBBULFFBDDDLRDLLFDURBFFFBULLBRDURUDUDLFLRUUULRBRBDRBF"
+  "facelets": "RFBBULFFBDDDLRDLLFDURBFFFBULLBRDURUDUDLFLRUUULRBRBDRBF",
+  "kociemba_solution": "R' F' R L' U' L D2 L' B2 D B' L' U2 L2 D' F2 U2 D",
+  "kociemba_htm": 18,
+  "kociemba_qtm": 24,
+  "kociemba_s": 0.171
  },
  {
   "id": "dev_014",
-  "facelets": "RDBFUFLLUFDDDRRURRFFLUFLRDRDRBLDBBUDFUDBLLLBFLBUFBUBRU"
+  "facelets": "RDBFUFLLUFDDDRRURRFFLUFLRDRDRBLDBBUDFUDBLLLBFLBUFBUBRU",
+  "kociemba_solution": "F' U2 R' U' F D' F U' B2 R' U2 F' R B2 U2 L2 D' F2 U' D2",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 28,
+  "kociemba_s": 3.133
  },
  {
   "id": "dev_015",
-  "facelets": "BLUUUFLFRULBRRLFFFUDBRFBRBLBUDDDRFDDLFFRLURBDLBDUBDRLU"
+  "facelets": "BLUUUFLFRULBRRLFFFUDBRFBRBLBUDDDRFDDLFFRLURBDLBDUBDRLU",
+  "kociemba_solution": "R2 D F U2 R' L D R F U L' F2 D2 F2 D' F2 R2 U B2 R2 L2",
+  "kociemba_htm": 21,
+  "kociemba_qtm": 31,
+  "kociemba_s": 0.029
  },
  {
   "id": "dev_016",
-  "facelets": "RLLUUDLRDLRULRBLFDUUFUFBDFBRRDRDDRLRFFFULLBBBBFUDBBFDU"
+  "facelets": "RLLUUDLRDLRULRBLFDUUFUFBDFBRRDRDDRLRFFFULLBBBBFUDBBFDU",
+  "kociemba_solution": "D' F L U L U R F B D' L2 U D2 F2 L2 F2 U' F2 L2",
+  "kociemba_htm": 19,
+  "kociemba_qtm": 26,
+  "kociemba_s": 0.0
  },
  {
   "id": "dev_017",
-  "facelets": "RBFRUURBBLRLLRUUDUBDDLFDBLFRURBDFFFBDFDRLBUUUDRFFBDLLL"
+  "facelets": "RBFRUURBBLRLLRUUDUBDDLFDBLFRURBDFFFBDFDRLBUUUDRFFBDLLL",
+  "kociemba_solution": "U F R' B2 U F' R' B L F' L2 F B2 U2 B2 U' R2 U2 B2 D' L2",
+  "kociemba_htm": 21,
+  "kociemba_qtm": 30,
+  "kociemba_s": 1.066
  },
  {
   "id": "dev_018",
-  "facelets": "UBFRUUBFURBUBRDBLDLRFLFDRULDFUFDDBRFBUDLLURDFLLRRBFLBD"
+  "facelets": "UBFRUUBFURBUBRDBLDLRFLFDRULDFUFDDBRFBUDLLURDFLLRRBFLBD",
+  "kociemba_solution": "R' F' L' U' D2 R' F L' B L B U' D' F2 B2 L2 U R2 L2 D F2",
+  "kociemba_htm": 21,
+  "kociemba_qtm": 28,
+  "kociemba_s": 0.028
  },
  {
   "id": "dev_019",
-  "facelets": "FBBLURFUBRFDLRULLBRBUDFFBRFUUUBDDURRDUDDLRFDLLLLFBFDBR"
+  "facelets": "FBBLURFUBRFDLRULLBRBUDFFBRFUUUBDDURRDUDDLRFDLLLLFBFDBR",
+  "kociemba_solution": "U' B2 U B L F U2 B' U F' B' L2 B2 U' F2 D B2 L2 U' L2",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 28,
+  "kociemba_s": 0.027
  },
  {
   "id": "dev_020",
-  "facelets": "LBRUUURBRFFBLRRBDFBDURFDDFLLLUUDFRBUDLDFLDFRFUUBBBRLLD"
+  "facelets": "LBRUUURBRFFBLRRBDFBDURFDDFLLLUUDFRBUDLDFLDFRFUUBBBRLLD",
+  "kociemba_solution": "L U' F' R L' F' R D2 B D' B' L F2 U2 B2 U2 D L2 U2 B2 D'",
+  "kociemba_htm": 21,
+  "kociemba_qtm": 29,
+  "kociemba_s": 1.718
  },
  {
   "id": "dev_021",
-  "facelets": "BDBRUUFDLDLRFRLFFUUBBRFUFLURDLBDLLRRUFRULDDUDDFLBBRBBF"
+  "facelets": "BDBRUUFDLDLRFRLFFUUBBRFUFLURDLBDLLRRUFRULDDUDDFLBBRBBF",
+  "kociemba_solution": "R2 U D2 F' B' D' R L2 F' R' F2 B2 R2 U B2 U2 F2 D R2 D2",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 31,
+  "kociemba_s": 0.002
  },
  {
   "id": "dev_022",
-  "facelets": "LLFFURBDRDUULRFRFDLLFRFBRUUULFDDUDBFBRDDLBBRBLFUDBBLUR"
+  "facelets": "LLFFURBDRDUULRFRFDLLFRFBRUUULFDDUDBFBRDDLBBRBLFUDBBLUR",
+  "kociemba_solution": "F' R' F U2 B' U2 L2 B' R U' L U R U L2 B2 U2 F2 U' D'",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 27,
+  "kociemba_s": 2.678
  },
  {
   "id": "dev_023",
-  "facelets": "BLDDUBFULBLFFRBURLRLUUFRULLRDFBDUDRBRBDDLFBUFLFURBFDDR"
+  "facelets": "BLDDUBFULBLFFRBURLRLUUFRULLRDFBDUDRBRBDDLFBUFLFURBFDDR",
+  "kociemba_solution": "B' L' F2 L' U2 D L' F' B2 U F U2 F2 B2 R2 B2 U2 D F2 B2",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 31,
+  "kociemba_s": 0.025
  },
  {
   "id": "dev_024",
-  "facelets": "BLBLUBFURBDUBRDFDBLBDRFLFFDDRRRDFFUDUUUULDRBLRFLLBFLRU"
+  "facelets": "BLBLUBFURBDUBRDFDBLBDRFLFFDDRRRDFFUDUUUULDRBLRFLLBFLRU",
+  "kociemba_solution": "U B2 D' L2 U' F' B U' L2 B' R' B' D F2 L2 U F2 D2 R2 U'",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 28,
+  "kociemba_s": 0.069
  },
  {
   "id": "dev_025",
-  "facelets": "RBDFUUBLDRLFFRFLBUUDBRFUDRBFBDFDLURRFDLDLDLRRLUULBBBUF"
+  "facelets": "RBDFUUBLDRLFFRFLBUUDBRFUDRBFBDFDLURRFDLDLDLRRLUULBBBUF",
+  "kociemba_solution": "U D R U' D' R' U' B R' F' U' L U F2 D F2 L2 D2 L2 D' L2 F2",
+  "kociemba_htm": 22,
+  "kociemba_qtm": 29,
+  "kociemba_s": 0.217
  },
  {
   "id": "dev_026",
-  "facelets": "BLLDUFFUUBRFRRLDDRUFRRFBFULDBBFDRLLFDFRDLUULLUURDBBDBB"
+  "facelets": "BLLDUFFUUBRFRRLDDRUFRRFBFULDBBFDRLLFDFRDLUULLUURDBBDBB",
+  "kociemba_solution": "R' F' D' L2 D R2 B' D2 F' R B2 U2 L2 D' L2 B2 L2 D' L2 F2",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 31,
+  "kociemba_s": 0.002
  },
  {
   "id": "dev_027",
-  "facelets": "FURRUBRUFUDDBRRLFDURRRFLLFDBUFLDDDBRLDBLLFLFUBLUBBDFUB"
+  "facelets": "FURRUBRUFUDDBRRLFDURRRFLLFDBUFLDDDBRLDBLLFLFUBLUBBDFUB",
+  "kociemba_solution": "R' D2 L' U F' D' F D2 R2 B R2 U' R' B2 R2 B2 U D' B2 U2",
+  "kociemba_htm": 20,
+  "kociemba_qtm": 29,
+  "kociemba_s": 0.94
  },
  {
   "id": "dev_028",
-  "facelets": "BLRDUFFDLBRDRRFDFUUBUDFBDFLLDBUDLDRLRLRULRRLFBBUUBBFUF"
+  "facelets": "BLRDUFFDLBRDRRFDFUUBUDFBDFLLDBUDLDRLRLRULRRLFBBUUBBFUF",
+  "kociemba_solution": "U2 R2 B2 L2 B' U' F2 B2 L' U' B U' F2 B2 U' L2 U2 D2 B2",
+  "kociemba_htm": 19,
+  "kociemba_qtm": 31,
+  "kociemba_s": 0.007
  },
  {
   "id": "dev_029",
-  "facelets": "RFLUUDRDDLLBRRRLLUFBFDFDBBUDUBBDUULLDFUBLFRRRDRFUBLFFB"
+  "facelets": "RFLUUDRDDLLBRRRLLUFBFDFDBBUDUBBDUULLDFUBLFRRRDRFUBLFFB",
+  "kociemba_solution": "D F2 R2 U L2 B2 L F' D F R D' L2 U R2 D L2 B2 U2 L2 U",
+  "kociemba_htm": 21,
+  "kociemba_qtm": 31,
+  "kociemba_s": 0.048
  }
 ]
