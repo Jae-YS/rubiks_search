@@ -20,6 +20,7 @@ results/*
 !results/timing/
 !results/memory/
 !results/tables/
+!results/training/
 checkpoints/
 
 # Backups written by analysis/label_tier1.py (unlabeled originals)
