@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261203-120446,ida_star_numba,pdb,,tier1_k6_000,6,solved,True,4,4,4,0.0002,22872,U' L' F' B
+20261203-120446,ida_star_numba,pdb,,tier1_k6_001,6,solved,True,6,6,6,0.0001,22872,F' B U R' U R
+20261203-120446,ida_star_numba,pdb,,tier1_k6_002,6,solved,True,6,6,6,0.0002,22872,B U' F D B D'
+20261203-120446,ida_star_numba,pdb,,tier1_k6_003,6,solved,True,2,2,2,0.0001,22872,U R'
+20261203-120446,ida_star_numba,pdb,,tier1_k6_004,6,solved,True,6,6,6,0.0001,22872,R U' R U' D D
+20261203-120446,ida_star_numba,pdb,,tier1_k6_005,6,solved,True,6,6,6,0.0001,22872,U D D B' U B
+20261203-120446,ida_star_numba,pdb,,tier1_k6_006,6,solved,True,6,6,6,0.0002,22872,B D D F' R' B
+20261203-120446,ida_star_numba,pdb,,tier1_k6_007,6,solved,True,6,6,6,0.0001,22872,U L F' R L' F
+20261203-120446,ida_star_numba,pdb,,tier1_k6_008,6,solved,True,6,6,6,0.0002,22872,B R' D' R D L
+20261203-120446,ida_star_numba,pdb,,tier1_k6_009,6,solved,True,6,6,6,0.0001,22872,U D R' U D F
+20261203-120446,ida_star_numba,pdb,,tier1_k6_010,6,solved,True,6,6,6,0.0001,22872,U B' D' F U' L
+20261203-120446,ida_star_numba,pdb,,tier1_k6_011,6,solved,True,6,6,6,0.0001,22872,D L' D' F L U'
+20261203-120446,ida_star_numba,pdb,,tier1_k6_012,6,solved,True,6,6,6,0.0001,22872,F F R' F' D' R
+20261203-120446,ida_star_numba,pdb,,tier1_k6_013,6,solved,True,6,6,6,0.0001,22872,D' L F' B' U' R'
+20261203-120446,ida_star_numba,pdb,,tier1_k6_014,6,solved,True,6,6,6,0.0001,22872,U F F L' D D
+20261203-120446,ida_star_numba,pdb,,tier1_k6_015,6,solved,True,6,6,6,0.0001,22872,D' F' D' R U B
+20261203-120446,ida_star_numba,pdb,,tier1_k6_016,6,solved,True,6,6,6,0.0002,22872,F L F D' L' B'
+20261203-120446,ida_star_numba,pdb,,tier1_k6_017,6,solved,True,4,4,4,0.0001,22872,U' R' L F'
+20261203-120446,ida_star_numba,pdb,,tier1_k6_018,6,solved,True,6,6,6,0.0001,22872,B' D' L F F D
+20261203-120446,ida_star_numba,pdb,,tier1_k6_019,6,solved,True,6,6,6,0.0001,22872,D' B U' F' L D

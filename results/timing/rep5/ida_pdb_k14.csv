@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261203-135700,ida_star_numba,pdb,,tier1_k14_000,14,solved,True,12,12,1543,0.0058,,D L' D R D R F B' R' L D' L'
+20261203-135700,ida_star_numba,pdb,,tier1_k14_001,14,solved,True,12,12,160,0.0006,,F' U R B R' U U R' D' R U' F'
+20261203-135700,ida_star_numba,pdb,,tier1_k14_002,14,solved,True,14,14,6916,0.0163,,R D' F' U' R B D' L U B B D' R R
+20261203-135700,ida_star_numba,pdb,,tier1_k14_003,14,solved,True,12,12,943,0.0034,,L F R D' F' U D F' R' U L F'
+20261203-135700,ida_star_numba,pdb,,tier1_k14_004,14,solved,True,12,12,515,0.0018,,R' F' R F L B D F R L L U'
+20261203-135700,ida_star_numba,pdb,,tier1_k14_005,14,solved,True,14,14,25477,0.0472,,U' R' L F L' F' U' F' D D F' B R' B
+20261203-135700,ida_star_numba,pdb,,tier1_k14_006,14,solved,True,14,14,2391,0.0043,,U U R B D L' B' U R U D' B D R'
+20261203-135700,ida_star_numba,pdb,,tier1_k14_007,14,solved,True,14,14,59508,0.1065,,D' R B B D' R' U' F U R L' D D F
+20261203-135700,ida_star_numba,pdb,,tier1_k14_008,14,solved,True,14,14,3865,0.0074,,U' R' D' L L U U D R' L' U R' L' D'
+20261203-135700,ida_star_numba,pdb,,tier1_k14_009,14,solved,True,14,14,25710,0.0493,,B' R' D' R' F F B U D R U' B U U
+20261203-135700,ida_star_numba,pdb,,tier1_k14_010,14,solved,True,14,14,13421,0.0238,,F B R F' L' F' R U' R D' F' B B U
+20261203-135700,ida_star_numba,pdb,,tier1_k14_011,14,solved,True,12,12,1220,0.0022,,B U U D F' D F U U D R B
+20261203-135700,ida_star_numba,pdb,,tier1_k14_012,14,solved,True,14,14,3387,0.0062,,U B' R R D' F' R' L' U' F L' F U L
+20261203-135700,ida_star_numba,pdb,,tier1_k14_013,14,solved,True,14,14,13447,0.0246,,R U' L' U R' U' R' B D B U' F L' F
+20261203-135700,ida_star_numba,pdb,,tier1_k14_014,14,solved,True,14,14,49366,0.0899,,U' F' R' U' R' U F B' R R U' D' F R
+20261203-135700,ida_star_numba,pdb,,tier1_k14_015,14,solved,True,14,14,15008,0.0278,,D L F B R' F D' F' U' B' L U' L F
+20261203-135700,ida_star_numba,pdb,,tier1_k14_016,14,solved,True,14,14,11933,0.0218,,U' B' R L U' L' F B' R R U R L' D'
+20261203-135700,ida_star_numba,pdb,,tier1_k14_017,14,solved,True,12,12,1211,0.0023,,B U L U U L L B U D D F'
+20261203-135700,ida_star_numba,pdb,,tier1_k14_018,14,solved,True,12,12,126,0.0003,,L' B R' U D F' R' L' B R' B' R
+20261203-135700,ida_star_numba,pdb,,tier1_k14_019,14,solved,True,14,14,10973,0.0203,,F' D R' B' U' D' F F U U L F D' R'

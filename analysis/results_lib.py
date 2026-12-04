@@ -7,7 +7,7 @@ KEY = ["solver", "heuristic", "weight", "instance"]
 # Where each tier's results live, used when a script is not given --folders.
 DEFAULT_FOLDERS = {
     "tier1": ["results/full"],
-    "tier1b": ["results/tier1b_pilot", "results/tier1b_full"],
+    "tier1b": ["results/tier1b"],          # built by scripts/consolidate_tier1b.py
 }
 
 

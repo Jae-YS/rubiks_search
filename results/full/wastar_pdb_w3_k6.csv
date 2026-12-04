@@ -1,0 +1,501 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_000,6,solved,True,4,,4,0.0009,,U' L' F' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_001,6,solved,True,6,,6,0.0013,,F' B U R' U R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_002,6,solved,True,6,,6,0.0013,,B U' F D B D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_003,6,solved,True,2,,2,0.0005,,U R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_004,6,solved,True,6,,6,0.0012,,R U' R U' D D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_005,6,solved,True,6,,6,0.0012,,U D D B' U B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_006,6,solved,True,6,,6,0.0013,,B D D F' R' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_007,6,solved,True,6,,6,0.0013,,U L F' R L' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_008,6,solved,True,6,,6,0.0013,,B R' D' R D L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_009,6,solved,True,6,,6,0.0012,,U D R' U D F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_010,6,solved,True,6,,6,0.0012,,U B' D' F U' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_011,6,solved,True,6,,6,0.0012,,D L' D' F L U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_012,6,solved,True,6,,6,0.0012,,F F R' F' D' R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_013,6,solved,True,6,,6,0.0012,,D' L F' B' U' R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_014,6,solved,True,6,,6,0.0012,,U F F L' D D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_015,6,solved,True,6,,6,0.0012,,D' F' D' R U B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_016,6,solved,True,6,,6,0.0012,,F L F D' L' B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_017,6,solved,True,4,,4,0.0008,,U' R' L F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_018,6,solved,True,6,,6,0.0012,,B' D' L F F D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_019,6,solved,True,6,,6,0.0012,,D' B U' F' L D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_020,6,solved,True,6,,6,0.0012,,D' F D' F L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_021,6,solved,True,6,,6,0.0012,,R L B' L L F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_022,6,solved,True,6,,6,0.0012,,L' U L' B U L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_023,6,solved,True,6,,6,0.0012,,F D' R' L' B U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_024,6,solved,True,6,,6,0.0012,,D' F' B U' D' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_025,6,solved,True,6,,6,0.0012,,F U U L L F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_026,6,solved,True,6,,6,0.0012,,D R U' R U U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_027,6,solved,True,6,,6,0.0013,,F' D F R' B' L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_028,6,solved,True,4,,4,0.0008,,R F' L F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_029,6,solved,True,6,,6,0.0012,,F' B U R R B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_030,6,solved,True,6,,6,0.0012,,B D L D F B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_031,6,solved,True,6,,6,0.0012,,R' L' D B L' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_032,6,solved,True,4,,4,0.0008,,L' B' L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_033,6,solved,True,6,,6,0.0012,,R R L D B' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_034,6,solved,True,6,,6,0.0012,,U F L B' D' R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_035,6,solved,True,6,,6,0.0012,,B U' B' R B' U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_036,6,solved,True,4,,4,0.0008,,U U D' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_037,6,solved,True,6,,6,0.0012,,U' D D B L' U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_038,6,solved,True,6,,6,0.0012,,L L U' R L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_039,6,solved,True,6,,6,0.0012,,U R' L' F' B' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_040,6,solved,True,6,,6,0.0012,,F R' D B D R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_041,6,solved,True,6,,6,0.0011,,U U D' L D' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_042,6,solved,True,4,,4,0.0008,,F' U D F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_043,6,solved,True,6,,6,0.0012,,L' F B' R U' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_044,6,solved,True,6,,6,0.0012,,B' R D L' U' D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_045,6,solved,True,6,,6,0.0011,,D F' B U D D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_046,6,solved,True,6,,6,0.0011,,R U U D F B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_047,6,solved,True,6,,6,0.0012,,L F' R' B B U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_048,6,solved,True,4,,4,0.0008,,F U' L' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_049,6,solved,True,6,,6,0.0012,,B' U L' B' D R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_050,6,solved,True,6,,6,0.0012,,B' L U U L B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_051,6,solved,True,6,,8,0.0016,,L F' R F B' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_052,6,solved,True,6,,6,0.0012,,F' D L D' F B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_053,6,solved,True,6,,6,0.0011,,L' U D' R' L F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_054,6,solved,True,6,,6,0.0011,,D' R' L F U' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_055,6,solved,True,6,,6,0.0012,,R L' U B' U F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_056,6,solved,True,6,,6,0.0012,,U' D' F' U' R R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_057,6,solved,True,6,,6,0.0012,,F R R D F' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_058,6,solved,True,6,,6,0.0012,,F R' L' D' R F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_059,6,solved,True,6,,6,0.0012,,F U' F F U L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_060,6,solved,True,6,,6,0.0012,,R U F R R U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_061,6,solved,True,4,,4,0.0008,,L D F B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_062,6,solved,True,6,,6,0.0012,,R R L' D' L' F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_063,6,solved,True,6,,6,0.0012,,D F B B L D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_064,6,solved,True,6,,6,0.0011,,F' R' L D F' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_065,6,solved,True,6,,6,0.0011,,F' U D R' F B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_066,6,solved,True,6,,7,0.0013,,F F B B U D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_067,6,solved,True,6,,6,0.0011,,F B D L L D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_068,6,solved,True,6,,6,0.0012,,F D R' F F B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_069,6,solved,True,6,,6,0.0011,,U U D R' F' B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_070,6,solved,True,6,,6,0.0012,,U F' R' L D' L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_071,6,solved,True,6,,6,0.0012,,L' D F R R F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_072,6,solved,True,6,,6,0.0011,,D B U' D' B' U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_073,6,solved,True,6,,6,0.0012,,D' L' D R' D B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_074,6,solved,True,6,,6,0.0012,,B D' L B' U U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_075,6,solved,True,6,,6,0.0011,,U' D' F U B D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_076,6,solved,True,6,,6,0.0012,,R' U U D' B R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_077,6,solved,True,6,,7,0.0013,,F B' R F' R' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_078,6,solved,True,6,,6,0.0012,,R' L B' R' U' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_079,6,solved,True,6,,6,0.0012,,U B L L B R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_080,6,solved,True,6,,6,0.0011,,R' F' B U L F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_081,6,solved,True,6,,6,0.0012,,D B D R R L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_082,6,solved,True,6,,6,0.0012,,D R' D' F D' B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_083,6,solved,True,6,,6,0.0012,,D F B U' F' R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_084,6,solved,True,6,,8,0.0015,,R' D R' U R L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_085,6,solved,True,6,,6,0.0011,,R' L' U' R B' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_086,6,solved,True,6,,6,0.0011,,R' L U L' B' R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_087,6,solved,True,6,,6,0.0012,,L' F' D F' U U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_088,6,solved,True,6,,8,0.0015,,D' R U R' L B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_089,6,solved,True,4,,4,0.0008,,D' L B D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_090,6,solved,True,6,,6,0.0011,,B' U' B' U D F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_091,6,solved,True,6,,6,0.0011,,R L U R' U D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_092,6,solved,True,6,,6,0.0012,,D' R' L' F L' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_093,6,solved,True,6,,7,0.0013,,B L' D' B' D R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_094,6,solved,True,6,,6,0.0012,,F' R' F' R' B R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_095,6,solved,True,6,,6,0.0011,,U' F B D R L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_096,6,solved,True,6,,6,0.0012,,D F U' F R' D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_097,6,solved,True,6,,6,0.0011,,R R L F B R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_098,6,solved,True,6,,6,0.0011,,F' L U D' F' B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_099,6,solved,True,6,,6,0.0012,,U F B' L D B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_100,6,solved,True,6,,6,0.0012,,L' D D F U' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_101,6,solved,True,6,,6,0.0011,,D L F D D R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_102,6,solved,True,6,,6,0.0011,,D' B B R' U' D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_103,6,solved,True,6,,6,0.0011,,B' D' L' D' L U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_104,6,solved,True,4,,4,0.0008,,D' F B R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_105,6,solved,True,4,,4,0.0007,,D D B' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_106,6,solved,True,6,,6,0.0011,,U' L' U F F D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_107,6,solved,True,4,,4,0.0008,,F' D B' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_108,6,solved,True,6,,6,0.0011,,D L D' L D' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_109,6,solved,True,6,,6,0.0011,,F U D' F' R' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_110,6,solved,True,6,,6,0.0011,,F R' L U F' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_111,6,solved,True,6,,6,0.0011,,D L U B' D D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_112,6,solved,True,4,,4,0.0007,,R R L' U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_113,6,solved,True,6,,6,0.0011,,D' R D D F D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_114,6,solved,True,6,,6,0.0012,,R F F R B B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_115,6,solved,True,6,,6,0.0011,,L' D R' D L' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_116,6,solved,True,6,,6,0.0011,,R' F' B' D D L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_117,6,solved,True,6,,6,0.0011,,R F R' L B B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_118,6,solved,True,6,,6,0.0011,,D' L' B B R' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_119,6,solved,True,6,,6,0.0011,,U U D F D B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_120,6,solved,True,6,,6,0.0011,,F F D' R' L' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_121,6,solved,True,6,,6,0.0011,,F F D R' L' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_122,6,solved,True,6,,6,0.0011,,L L F' R' F' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_123,6,solved,True,6,,6,0.0011,,R U' R' L U' D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_124,6,solved,True,6,,6,0.0011,,B B U' D B' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_125,6,solved,True,6,,6,0.0011,,B' D' B' U' D L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_126,6,solved,True,6,,6,0.0011,,B B U' D' F F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_127,6,solved,True,6,,6,0.0012,,R F' U' F U' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_128,6,solved,True,6,,6,0.0011,,U F R F' B D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_129,6,solved,True,6,,6,0.0011,,U D D R' U F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_130,6,solved,True,4,,4,0.0008,,U D' R' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_131,6,solved,True,6,,6,0.0012,,D F D F' D L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_132,6,solved,True,6,,6,0.0011,,U' D F F L' B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_133,6,solved,True,6,,6,0.0011,,R L' B' R L F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_134,6,solved,True,6,,6,0.0011,,L L D' B' R R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_135,6,solved,True,4,,4,0.0008,,R U U L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_136,6,solved,True,6,,6,0.0011,,U' F B' L' F R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_137,6,solved,True,6,,6,0.0011,,L U' R R L' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_138,6,solved,True,6,,6,0.0011,,D' B' U' D D L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_139,6,solved,True,6,,6,0.0011,,U' F B B D L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_140,6,solved,True,6,,6,0.0011,,U F F U' D' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_141,6,solved,True,6,,6,0.0011,,L D D B B L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_142,6,solved,True,4,,4,0.0008,,U L' U L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_143,6,solved,True,6,,6,0.0012,,U' L F B' L U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_144,6,solved,True,6,,6,0.0011,,R F' R F U U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_145,6,solved,True,6,,6,0.0011,,B' D R' L' D' R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_146,6,solved,True,6,,6,0.0012,,F' R D' L B' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_147,6,solved,True,6,,6,0.0011,,R R B' D R L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_148,6,solved,True,6,,7,0.0013,,B R B' U' B B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_149,6,solved,True,6,,6,0.0011,,F' B' L' B D' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_150,6,solved,True,6,,6,0.0011,,F' R' U D L' D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_151,6,solved,True,6,,6,0.0011,,U B U' D B' D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_152,6,solved,True,6,,6,0.0011,,D B U' R L F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_153,6,solved,True,6,,6,0.0011,,D F' D L B U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_154,6,solved,True,6,,6,0.0011,,F B' R D R L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_155,6,solved,True,6,,6,0.0011,,F U' D F F B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_156,6,solved,True,6,,6,0.0011,,U' B U D' L' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_157,6,solved,True,6,,6,0.0011,,B' R' L B' R B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_158,6,solved,True,6,,6,0.0011,,B' L' F U B L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_159,6,solved,True,6,,6,0.0011,,B' R L' F R R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_160,6,solved,True,6,,6,0.0011,,L B B R' B B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_161,6,solved,True,6,,6,0.0011,,R' B' U F F R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_162,6,solved,True,6,,6,0.0011,,B U B R' L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_163,6,solved,True,6,,6,0.0011,,B R B U U D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_164,6,solved,True,6,,6,0.0011,,D F U D' F D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_165,6,solved,True,6,,6,0.0011,,U' L F' D' F R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_166,6,solved,True,6,,6,0.0011,,U' D' L U D L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_167,6,solved,True,6,,6,0.0011,,R D F L B' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_168,6,solved,True,6,,6,0.0011,,U' B B L U D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_169,6,solved,True,6,,6,0.0011,,D F F B' D' R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_170,6,solved,True,6,,6,0.0011,,U D' R L F' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_171,6,solved,True,6,,6,0.0012,,U' R F D F B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_172,6,solved,True,6,,6,0.0012,,F' U' F' R U' B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_173,6,solved,True,6,,6,0.0011,,R' U' D' B' L' F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_174,6,solved,True,6,,6,0.0012,,U B D B U F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_175,6,solved,True,6,,6,0.0011,,R' F D R' L F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_176,6,solved,True,6,,7,0.0013,,D R' U' R L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_177,6,solved,True,6,,6,0.0011,,R' U' D R' L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_178,6,solved,True,6,,6,0.0011,,D F' D R' D' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_179,6,solved,True,6,,6,0.0011,,D F' B U' L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_180,6,solved,True,6,,6,0.0011,,U D F' U' F' R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_181,6,solved,True,6,,6,0.0011,,U D' B R F L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_182,6,solved,True,2,,2,0.0004,,U' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_183,6,solved,True,4,,4,0.0008,,L U' F U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_184,6,solved,True,6,,6,0.0011,,B B U D R F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_185,6,solved,True,6,,6,0.0011,,U D' L U F' L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_186,6,solved,True,2,,2,0.0004,,F' L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_187,6,solved,True,6,,6,0.0011,,L' F' L' F' R' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_188,6,solved,True,6,,6,0.0011,,R R U R L' U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_189,6,solved,True,6,,6,0.0011,,F' U' F U D' R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_190,6,solved,True,6,,6,0.0011,,R L D' B L' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_191,6,solved,True,4,,4,0.0007,,F F B D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_192,6,solved,True,6,,6,0.0011,,L B D' R' F B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_193,6,solved,True,6,,6,0.0011,,B B U B' R L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_194,6,solved,True,6,,6,0.0011,,F' U' D' R B' U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_195,6,solved,True,6,,6,0.0011,,F' B B L' D L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_196,6,solved,True,6,,6,0.0011,,F R' L U L D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_197,6,solved,True,4,,4,0.0007,,D D R' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_198,6,solved,True,6,,6,0.0011,,D R R U' D B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_199,6,solved,True,6,,6,0.0011,,B R' B' D' R' L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_200,6,solved,True,6,,6,0.0011,,F' R F R L B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_201,6,solved,True,6,,6,0.0011,,R D F U B R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_202,6,solved,True,6,,6,0.0011,,F' L U' B U U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_203,6,solved,True,6,,6,0.0011,,U F' D F F B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_204,6,solved,True,6,,6,0.0011,,F F R' B R L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_205,6,solved,True,6,,6,0.0011,,U L D D B' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_206,6,solved,True,6,,6,0.0011,,U D' L F U R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_207,6,solved,True,6,,6,0.0011,,U' R' F U' D D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_208,6,solved,True,6,,6,0.0011,,L F B' L F' R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_209,6,solved,True,6,,6,0.0011,,U' D F' L L U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_210,6,solved,True,6,,6,0.0011,,L' F U' D D F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_211,6,solved,True,6,,6,0.0011,,R' U U F R' U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_212,6,solved,True,6,,8,0.0015,,L L D R U D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_213,6,solved,True,6,,6,0.0011,,B R' U L' U D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_214,6,solved,True,6,,6,0.0011,,R' B R' U U D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_215,6,solved,True,6,,6,0.0011,,F F B' D' F R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_216,6,solved,True,6,,6,0.0011,,D' R' F D' B' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_217,6,solved,True,4,,4,0.0008,,L' F R B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_218,6,solved,True,6,,6,0.0011,,F' U' R' U' D' R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_219,6,solved,True,6,,6,0.0011,,U' L' F' R' D' R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_220,6,solved,True,6,,6,0.0011,,D' R R U F' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_221,6,solved,True,6,,6,0.0011,,B R' F R' D' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_222,6,solved,True,6,,6,0.0011,,R' F' U U D' R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_223,6,solved,True,6,,6,0.0011,,R U' B' D L' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_224,6,solved,True,6,,6,0.0011,,R' L B L L B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_225,6,solved,True,6,,9,0.0016,,D F' U U F B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_226,6,solved,True,6,,6,0.0011,,R' L L U F' U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_227,6,solved,True,2,,2,0.0004,,D' F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_228,6,solved,True,6,,6,0.0011,,R' L' F R U' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_229,6,solved,True,6,,6,0.0011,,B U U D' B U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_230,6,solved,True,6,,6,0.0011,,R' U D D L F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_231,6,solved,True,6,,6,0.0011,,R F R' L F L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_232,6,solved,True,6,,6,0.0011,,F' B B U R L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_233,6,solved,True,6,,6,0.0011,,R R U' F R L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_234,6,solved,True,6,,6,0.0011,,R' B' U R L D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_235,6,solved,True,6,,6,0.0011,,D' L U R' L D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_236,6,solved,True,6,,6,0.0011,,F' U F' L' F F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_237,6,solved,True,4,,4,0.0007,,R R D D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_238,6,solved,True,6,,6,0.0011,,F' L D D B R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_239,6,solved,True,6,,7,0.0013,,F U' L U U D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_240,6,solved,True,6,,6,0.0011,,D' B L' D' L U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_241,6,solved,True,6,,7,0.0013,,B B L' B' D F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_242,6,solved,True,6,,6,0.0011,,F' U' B B L D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_243,6,solved,True,6,,6,0.0011,,R U' D L' D B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_244,6,solved,True,6,,6,0.0011,,B U' B' U R L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_245,6,solved,True,2,,2,0.0004,,D F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_246,6,solved,True,4,,4,0.0008,,D F' D F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_247,6,solved,True,6,,6,0.0011,,L L F F D R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_248,6,solved,True,6,,6,0.0011,,R U' R L B B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_249,6,solved,True,6,,6,0.0011,,R U' F' R L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_250,6,solved,True,6,,6,0.0011,,D' R' U R' U R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_251,6,solved,True,6,,6,0.0011,,U' L' B' L D' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_252,6,solved,True,6,,6,0.0011,,F B R' F L' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_253,6,solved,True,6,,6,0.0011,,B D' L B R D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_254,6,solved,True,6,,6,0.0011,,F D' F' D B R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_255,6,solved,True,6,,6,0.0011,,B U' D' F R' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_256,6,solved,True,6,,6,0.0011,,D D R D R B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_257,6,solved,True,6,,6,0.0011,,F' D' B B D D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_258,6,solved,True,6,,6,0.0011,,U' R' F' B' U D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_259,6,solved,True,6,,6,0.0011,,F' R' U R F L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_260,6,solved,True,6,,6,0.0011,,U R R L B U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_261,6,solved,True,6,,6,0.0011,,B U' R F L U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_262,6,solved,True,6,,8,0.0015,,F' R' B' R R L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_263,6,solved,True,6,,6,0.0011,,U' D L F B B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_264,6,solved,True,6,,6,0.0011,,F B D B' L' U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_265,6,solved,True,6,,7,0.0013,,D D R R L' F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_266,6,solved,True,6,,7,0.0013,,F U' B U D' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_267,6,solved,True,4,,4,0.0007,,D R L U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_268,6,solved,True,6,,6,0.0011,,L B U L' F B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_269,6,solved,True,6,,6,0.0011,,U U D F' D' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_270,6,solved,True,4,,4,0.0008,,F D' R' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_271,6,solved,True,6,,6,0.0011,,U' L D' F L B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_272,6,solved,True,6,,6,0.0011,,F U D' F U U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_273,6,solved,True,6,,6,0.0011,,R' F B' L D B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_274,6,solved,True,6,,6,0.0011,,B D' L D' B' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_275,6,solved,True,6,,6,0.0011,,B U D' L U B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_276,6,solved,True,6,,6,0.0011,,R' U' L B R F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_277,6,solved,True,6,,6,0.0011,,F U F B' L' F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_278,6,solved,True,6,,6,0.0011,,F B' L D L F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_279,6,solved,True,6,,6,0.0011,,B U' D' R F' B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_280,6,solved,True,6,,6,0.0011,,R L F' L' F' B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_281,6,solved,True,6,,6,0.0011,,U' F' U B' R L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_282,6,solved,True,6,,6,0.0011,,F R' D' B L B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_283,6,solved,True,6,,6,0.0011,,B' R F L' U L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_284,6,solved,True,6,,6,0.0011,,D' F D' L L U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_285,6,solved,True,6,,6,0.0011,,L' U D R' B' R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_286,6,solved,True,4,,4,0.0008,,U' B U F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_287,6,solved,True,6,,6,0.0011,,F B' U' R B' R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_288,6,solved,True,6,,6,0.0011,,L' D' F' R' L' B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_289,6,solved,True,6,,7,0.0013,,R' L' D L' D' R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_290,6,solved,True,6,,6,0.0011,,B' R L' F D' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_291,6,solved,True,6,,6,0.0011,,R' D' F' L L B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_292,6,solved,True,6,,6,0.0011,,R' U F U' F B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_293,6,solved,True,6,,6,0.0011,,B B U R B R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_294,6,solved,True,6,,6,0.0011,,B R' D R B D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_295,6,solved,True,6,,6,0.0011,,U R' L' D B' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_296,6,solved,True,6,,6,0.0011,,R R L' B' R D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_297,6,solved,True,6,,6,0.0011,,R' D F L' F R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_298,6,solved,True,6,,6,0.0011,,F' D R L' U' F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_299,6,solved,True,6,,6,0.0011,,U' R' L' D F' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_300,6,solved,True,6,,6,0.0011,,F B U' R D B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_301,6,solved,True,6,,6,0.0011,,D F L' U' L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_302,6,solved,True,6,,6,0.0011,,F' U B' R U D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_303,6,solved,True,6,,6,0.0011,,B D' B U' R D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_304,6,solved,True,6,,6,0.0011,,R' D L D' F D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_305,6,solved,True,6,,6,0.0011,,U' D D L' U' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_306,6,solved,True,6,,6,0.0011,,U B' U' R L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_307,6,solved,True,6,,6,0.0011,,L D' R B R D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_308,6,solved,True,6,,6,0.0011,,D' F R D L' D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_309,6,solved,True,6,,6,0.0011,,U' D R D R L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_310,6,solved,True,6,,6,0.0011,,L U D' L L B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_311,6,solved,True,6,,6,0.0011,,B' R D L' B' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_312,6,solved,True,6,,6,0.0011,,L' F' D R' B L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_313,6,solved,True,6,,6,0.0011,,B' L U U F R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_314,6,solved,True,6,,6,0.0011,,F L' D' F' U' D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_315,6,solved,True,6,,6,0.0011,,F U D D L F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_316,6,solved,True,6,,6,0.0011,,R L L F B B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_317,6,solved,True,6,,6,0.0011,,L' F B B L' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_318,6,solved,True,6,,6,0.0011,,L' U' R D' B L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_319,6,solved,True,6,,6,0.0011,,F' D' F D B R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_320,6,solved,True,6,,7,0.0013,,D' F' D L U' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_321,6,solved,True,6,,6,0.0011,,F' D D R L D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_322,6,solved,True,4,,4,0.0008,,B' R F' R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_323,6,solved,True,6,,6,0.0011,,R F L F B' U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_324,6,solved,True,6,,6,0.0011,,R U' F U F F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_325,6,solved,True,6,,6,0.0011,,R B L U' L D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_326,6,solved,True,6,,6,0.0011,,R L' B B R R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_327,6,solved,True,6,,6,0.0011,,F B' D R' L' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_328,6,solved,True,6,,6,0.0011,,L F U R U D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_329,6,solved,True,6,,6,0.0011,,B B U' R R B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_330,6,solved,True,6,,6,0.0011,,R U R R B U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_331,6,solved,True,6,,6,0.0011,,R' U' D' B' U L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_332,6,solved,True,6,,6,0.0011,,U U R U D L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_333,6,solved,True,6,,6,0.0011,,D D R' L' D F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_334,6,solved,True,6,,6,0.0011,,L F' B B D L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_335,6,solved,True,6,,6,0.0011,,U B U D F' L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_336,6,solved,True,6,,6,0.0011,,L' U' L' D D B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_337,6,solved,True,6,,6,0.0011,,R' L F' B B R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_338,6,solved,True,4,,4,0.0007,,F B D F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_339,6,solved,True,6,,6,0.0011,,F' B B D D F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_340,6,solved,True,4,,4,0.0008,,R' F F L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_341,6,solved,True,6,,6,0.0011,,D R R U' F D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_342,6,solved,True,6,,6,0.0011,,R' L' U D R' L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_343,6,solved,True,6,,6,0.0011,,L F B B D' R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_344,6,solved,True,6,,6,0.0011,,D' B L' D' R F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_345,6,solved,True,4,,4,0.0007,,U F' L' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_346,6,solved,True,6,,6,0.0011,,U F' U R' F' L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_347,6,solved,True,4,,4,0.0007,,F' B' U F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_348,6,solved,True,6,,6,0.0011,,F' R L F U D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_349,6,solved,True,6,,6,0.0011,,U' D' F R R D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_350,6,solved,True,6,,6,0.0011,,R L D B' L B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_351,6,solved,True,6,,6,0.0011,,D L L D' L B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_352,6,solved,True,6,,6,0.0011,,F B R' U F D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_353,6,solved,True,6,,6,0.0011,,D B' D' F' U' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_354,6,solved,True,6,,6,0.0011,,F D' R' L' B B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_355,6,solved,True,6,,6,0.0011,,F' R' L' B R U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_356,6,solved,True,6,,6,0.0011,,D R' U B' D' F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_357,6,solved,True,4,,4,0.0007,,U' D L F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_358,6,solved,True,6,,6,0.0011,,B L' U R D' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_359,6,solved,True,6,,6,0.0011,,L U F D R' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_360,6,solved,True,6,,6,0.0011,,R L B B U U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_361,6,solved,True,6,,6,0.0011,,L' F F U L B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_362,6,solved,True,6,,6,0.0011,,R' L B B D F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_363,6,solved,True,6,,6,0.0011,,U U R R L U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_364,6,solved,True,6,,6,0.0011,,F R' D L' F R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_365,6,solved,True,6,,6,0.0011,,U F' L' F D D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_366,6,solved,True,6,,6,0.0011,,F' R L F' B U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_367,6,solved,True,6,,6,0.0011,,R R L' D R' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_368,6,solved,True,6,,6,0.0011,,L' U' D' B U' F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_369,6,solved,True,6,,6,0.0011,,D' B R L' D' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_370,6,solved,True,6,,6,0.0011,,B L F R B' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_371,6,solved,True,6,,6,0.0011,,L' D R D' F' R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_372,6,solved,True,6,,6,0.0011,,B R' F F B B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_373,6,solved,True,6,,6,0.0011,,F R L B' L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_374,6,solved,True,6,,6,0.0011,,U B R' L' F D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_375,6,solved,True,6,,6,0.0012,,D B R' L' B B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_376,6,solved,True,6,,6,0.0012,,R B' U' R' U D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_377,6,solved,True,4,,4,0.0008,,D R D B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_378,6,solved,True,6,,6,0.0011,,L' D' L' U U F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_379,6,solved,True,6,,6,0.0012,,U' B' R' F' R L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_380,6,solved,True,6,,6,0.0011,,F' R L' U R F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_381,6,solved,True,6,,7,0.0013,,U U L' U U D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_382,6,solved,True,4,,4,0.0007,,U F' U' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_383,6,solved,True,4,,4,0.0008,,F' L U' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_384,6,solved,True,6,,6,0.0011,,L F L' F B L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_385,6,solved,True,4,,4,0.0008,,F D' B R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_386,6,solved,True,6,,6,0.0011,,U' R R F' L U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_387,6,solved,True,6,,6,0.0011,,U B R' D' F' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_388,6,solved,True,6,,6,0.0011,,B L' U U R F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_389,6,solved,True,6,,6,0.0011,,D' L F U' R U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_390,6,solved,True,6,,6,0.0011,,R U D F L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_391,6,solved,True,6,,6,0.0011,,D' L U' F' D R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_392,6,solved,True,6,,6,0.0011,,R' L' B D L F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_393,6,solved,True,6,,6,0.0011,,R' L D' R' L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_394,6,solved,True,6,,6,0.0011,,F' R' U' R D' F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_395,6,solved,True,6,,6,0.0011,,B' D F R' B R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_396,6,solved,True,6,,6,0.0011,,R R B' R B' U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_397,6,solved,True,6,,6,0.0011,,U R' F' B L' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_398,6,solved,True,6,,6,0.0011,,D' L D' F U' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_399,6,solved,True,6,,6,0.0011,,R' F B R F B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_400,6,solved,True,6,,6,0.0011,,U D F' B U D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_401,6,solved,True,4,,4,0.0008,,D L' D' R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_402,6,solved,True,6,,6,0.0011,,R F' D F B D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_403,6,solved,True,6,,6,0.0011,,B R' F' R' D D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_404,6,solved,True,6,,6,0.0011,,B R B R' L U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_405,6,solved,True,6,,6,0.0011,,B U' B L' U' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_406,6,solved,True,6,,6,0.0011,,U' D' R' L' F F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_407,6,solved,True,6,,6,0.0011,,B U' R R L U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_408,6,solved,True,6,,6,0.0011,,U L D' R' L' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_409,6,solved,True,6,,6,0.0011,,U' F' B R L D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_410,6,solved,True,6,,6,0.0011,,B R L' F F D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_411,6,solved,True,6,,6,0.0011,,F' R L' D B' R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_412,6,solved,True,2,,2,0.0004,,U U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_413,6,solved,True,6,,6,0.0011,,L U F R D F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_414,6,solved,True,6,,6,0.0011,,B U' R' L U L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_415,6,solved,True,6,,6,0.0012,,D' L U' R F' B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_416,6,solved,True,6,,6,0.0011,,F U R' F' L' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_417,6,solved,True,6,,6,0.0011,,R L U D' B' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_418,6,solved,True,6,,6,0.0011,,F' D F' U B' U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_419,6,solved,True,6,,6,0.0011,,L' D L' B U F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_420,6,solved,True,6,,6,0.0011,,L D' R L' F L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_421,6,solved,True,6,,6,0.0011,,F' D' B U' D B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_422,6,solved,True,6,,6,0.0011,,F' R' L' B' R B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_423,6,solved,True,6,,6,0.0011,,U B R D L' F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_424,6,solved,True,6,,6,0.0011,,F' R' F' L L F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_425,6,solved,True,6,,6,0.0011,,L' F B B L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_426,6,solved,True,4,,4,0.0008,,L' B R L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_427,6,solved,True,6,,6,0.0011,,D L' U D R' D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_428,6,solved,True,6,,6,0.0011,,D' F' B D B L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_429,6,solved,True,6,,6,0.0011,,R' L' U D B' R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_430,6,solved,True,6,,6,0.0011,,R D R' F R' D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_431,6,solved,True,6,,6,0.0011,,L F B D F' B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_432,6,solved,True,6,,6,0.0011,,R' U' R R F U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_433,6,solved,True,6,,6,0.0011,,R' L F' R B L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_434,6,solved,True,6,,6,0.0011,,L U D B' D' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_435,6,solved,True,6,,6,0.0011,,L F' R' L' F' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_436,6,solved,True,6,,6,0.0011,,U B' L U U L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_437,6,solved,True,4,,4,0.0008,,L' D F' U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_438,6,solved,True,6,,6,0.0011,,U U D' R' B B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_439,6,solved,True,6,,6,0.0011,,L F F B B U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_440,6,solved,True,6,,6,0.0011,,F' R B' U R F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_441,6,solved,True,4,,4,0.0008,,F' R' F B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_442,6,solved,True,6,,6,0.0011,,R' F' B' R' L F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_443,6,solved,True,6,,6,0.0011,,U' D D R' L D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_444,6,solved,True,6,,6,0.0011,,F' R' D D B' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_445,6,solved,True,6,,6,0.0011,,R F B' R F B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_446,6,solved,True,6,,6,0.0011,,R' F U' R' U D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_447,6,solved,True,6,,6,0.0011,,D L' U D L' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_448,6,solved,True,6,,6,0.0011,,R' D L D R F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_449,6,solved,True,6,,6,0.0011,,R U' R D' L' D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_450,6,solved,True,6,,6,0.0011,,R' L F' U' B' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_451,6,solved,True,6,,6,0.0011,,D' B R B' U L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_452,6,solved,True,6,,6,0.0011,,U L D F L U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_453,6,solved,True,6,,6,0.0011,,D' R L' B D D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_454,6,solved,True,6,,6,0.0011,,U' F R F F R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_455,6,solved,True,6,,6,0.0011,,U' L B U' D L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_456,6,solved,True,6,,6,0.0011,,D R U R L' F'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_457,6,solved,True,6,,6,0.0011,,D' B U' D B L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_458,6,solved,True,6,,6,0.0011,,L L F' R L U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_459,6,solved,True,6,,6,0.0011,,D R L' B B U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_460,6,solved,True,6,,8,0.0014,,D D F U U D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_461,6,solved,True,6,,6,0.0011,,R' D F F R' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_462,6,solved,True,6,,6,0.0011,,F' U' D R' B' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_463,6,solved,True,4,,4,0.0008,,L' B D D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_464,6,solved,True,6,,6,0.0011,,L F B R' D L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_465,6,solved,True,6,,6,0.0011,,B U L L D' R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_466,6,solved,True,6,,6,0.0011,,F' U U D' B' L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_467,6,solved,True,6,,6,0.0011,,F' D' L' F R' L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_468,6,solved,True,6,,6,0.0011,,U' D B R' U' B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_469,6,solved,True,6,,6,0.0011,,L B B R' F' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_470,6,solved,True,6,,6,0.0011,,U' R U U R R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_471,6,solved,True,4,,4,0.0007,,R R B' U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_472,6,solved,True,6,,7,0.0013,,F' L F R U U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_473,6,solved,True,4,,4,0.0008,,L B U L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_474,6,solved,True,6,,6,0.0011,,R F' U U F U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_475,6,solved,True,6,,6,0.0011,,F' U U F' L' B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_476,6,solved,True,6,,6,0.0011,,B' U U B U' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_477,6,solved,True,6,,6,0.0011,,U R B' U' B B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_478,6,solved,True,6,,6,0.0011,,U' F F B B L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_479,6,solved,True,6,,6,0.0011,,D' B L' B' R' F
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_480,6,solved,True,6,,6,0.0011,,F' D' L L B R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_481,6,solved,True,6,,6,0.0011,,U D' F U' R' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_482,6,solved,True,6,,6,0.0011,,F F D' R F' B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_483,6,solved,True,6,,6,0.0011,,U' R' U R' U R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_484,6,solved,True,6,,6,0.0011,,D D L' F B B
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_485,6,solved,True,6,,6,0.0011,,U L' U F' R' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_486,6,solved,True,6,,6,0.0011,,L L F B' U' D
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_487,6,solved,True,4,,4,0.0008,,L' D F U'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_488,6,solved,True,4,,4,0.0008,,L' B R B'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_489,6,solved,True,6,,6,0.0011,,U U R' U' B' R'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_490,6,solved,True,6,,6,0.0011,,R' F' R U' F' L'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_491,6,solved,True,6,,6,0.0011,,B R' U F B R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_492,6,solved,True,6,,6,0.0011,,F' R D R U' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_493,6,solved,True,6,,6,0.0011,,L' U' F' R' L L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_494,6,solved,True,6,,6,0.0011,,F B' L U B R
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_495,6,solved,True,6,,6,0.0011,,L U F U' B' D'
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_496,6,solved,True,6,,6,0.0011,,L' B L' F F L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_497,6,solved,True,6,,6,0.0011,,B' L' B D R' L
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_498,6,solved,True,6,,6,0.0011,,L F' R' L B U
+20261202-061519,weighted_astar,pdb,3.0,tier1_k6_499,6,solved,True,6,,6,0.0011,,D B' L B D L'

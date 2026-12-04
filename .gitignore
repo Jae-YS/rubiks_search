@@ -14,6 +14,12 @@ pdb/*.npy
 # CSVs, logs/*.log, logs/*.done, jobs.txt, PASSED markers
 results/*
 !results/.gitkeep
+!results/full/
+!results/tier1b/
+!results/tier2/
+!results/timing/
+!results/memory/
+!results/tables/
 checkpoints/
 
 # Backups written by analysis/label_tier1.py (unlabeled originals)

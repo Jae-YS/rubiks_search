@@ -1,0 +1,13 @@
+solver,weight,scramble_depth,n,median,max
+ida_star_numba,-,6,20,0.02,0.02
+ida_star_numba,-,10,20,0.02,0.02
+ida_star_numba,-,14,20,0.02,0.02
+weighted_astar,1.0,6,20,0.03,0.03
+weighted_astar,1.0,10,20,0.06,0.51
+weighted_astar,1.0,14,20,12.57,557.94
+weighted_astar,2.0,6,20,0.03,0.03
+weighted_astar,2.0,10,20,0.06,1.14
+weighted_astar,2.0,14,18,17.53,1125.13
+weighted_astar,5.0,6,20,0.03,0.03
+weighted_astar,5.0,10,20,0.06,495.05
+weighted_astar,5.0,14,13,264.09,2668.62

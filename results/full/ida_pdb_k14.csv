@@ -1,0 +1,501 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261202-010511,ida_star_numba,pdb,,tier1_k14_000,14,solved,True,12,,1543,0.0043,,D L' D R D R F B' R' L D' L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_001,14,solved,True,12,,160,0.0005,,F' U R B R' U U R' D' R U' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_002,14,solved,True,14,,6916,0.0190,,R D' F' U' R B D' L U B B D' R R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_003,14,solved,True,12,,943,0.0025,,L F R D' F' U D F' R' U L F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_004,14,solved,True,12,,515,0.0014,,R' F' R F L B D F R L L U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_005,14,solved,True,14,,25477,0.0672,,U' R' L F L' F' U' F' D D F' B R' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_006,14,solved,True,14,,2391,0.0064,,U U R B D L' B' U R U D' B D R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_007,14,solved,True,14,,59508,0.1615,,D' R B B D' R' U' F U R L' D D F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_008,14,solved,True,14,,3865,0.0122,,U' R' D' L L U U D R' L' U R' L' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_009,14,solved,True,14,,25710,0.0770,,B' R' D' R' F F B U D R U' B U U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_010,14,solved,True,14,,13421,0.0375,,F B R F' L' F' R U' R D' F' B B U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_011,14,solved,True,12,,1220,0.0040,,B U U D F' D F U U D R B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_012,14,solved,True,14,,3387,0.0106,,U B' R R D' F' R' L' U' F L' F U L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_013,14,solved,True,14,,13447,0.0400,,R U' L' U R' U' R' B D B U' F L' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_014,14,solved,True,14,,49366,0.1354,,U' F' R' U' R' U F B' R R U' D' F R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_015,14,solved,True,14,,15008,0.0399,,D L F B R' F D' F' U' B' L U' L F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_016,14,solved,True,14,,11933,0.0320,,U' B' R L U' L' F B' R R U R L' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_017,14,solved,True,12,,1211,0.0036,,B U L U U L L B U D D F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_018,14,solved,True,12,,126,0.0004,,L' B R' U D F' R' L' B R' B' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_019,14,solved,True,14,,10973,0.0304,,F' D R' B' U' D' F F U U L F D' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_020,14,solved,True,14,,35890,0.1006,,B R' U' L L U U D F' L' F B R D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_021,14,solved,True,14,,7352,0.0200,,R B' D' L B' U' D B B U' D' B D' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_022,14,solved,True,14,,47822,0.1236,,L' B' D L L U' F L F U R' D B' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_023,14,solved,True,14,,12271,0.0338,,F' U U B' L' U F B U' D' R D' B R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_024,14,solved,True,14,,16181,0.0432,,U' D' F' U U D B D' F F U' B D F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_025,14,solved,True,12,,95,0.0003,,R B' R' F B U' D' R' D' F' L L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_026,14,solved,True,14,,53005,0.1376,,D F F D R' F U' D D R R U U D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_027,14,solved,True,14,,30774,0.1208,,L' F U D D R' D R F' L U' D R' L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_028,14,solved,True,12,,77,0.0003,,F U' L' U F' B' L F R R L D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_029,14,solved,True,14,,15336,0.0419,,F' D L' F R D' B R' B' D D L F L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_030,14,solved,True,14,,10500,0.0288,,R R L' B D R U' L F' D' B L' F' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_031,14,solved,True,14,,24512,0.0649,,D R' L B R L U' L U D' R' L' D' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_032,14,solved,True,14,,11500,0.0307,,R' B' R B' R' D F' U' R R L B D' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_033,14,solved,True,10,,11,0.0001,,D' F R' F L' F' B' L D D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_034,14,solved,True,10,,10,0.0000,,U' B U U F R F L U' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_035,14,solved,True,12,,406,0.0011,,F R' L F' R F B B D' F R L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_036,14,solved,True,14,,32658,0.0855,,R L' B' L U D D F F B' D L' U D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_037,14,solved,True,14,,21312,0.0545,,R L' U' D' R' B L U F' B' L' F' R' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_038,14,solved,True,12,,947,0.0025,,B' D' R R L F R R B L F F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_039,14,solved,True,14,,10434,0.0281,,F' B B L U' F L' U' D' F' U' L L F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_040,14,solved,True,14,,3456,0.0097,,U F' L' U R' D R D' R U L L B' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_041,14,solved,True,14,,26872,0.0737,,F B' L' U' D' F' D' B D' R' B D' L' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_042,14,solved,True,10,,51,0.0002,,U U F D F' B R' B' U R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_043,14,solved,True,14,,57884,0.1487,,F B' D' B' R' U' L' D F L L F' U' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_044,14,solved,True,14,,32931,0.0852,,D' R' U U D L' U' F B R' B R R U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_045,14,solved,True,14,,39736,0.1051,,B L F F L U D' L U' L U' D' F' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_046,14,solved,True,10,,14,0.0001,,B R F' U D F U F D F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_047,14,solved,True,14,,26225,0.0690,,F' B' R' B' D F' R R D' F F B R B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_048,14,solved,True,14,,53024,0.1367,,F R R L F R F' D' R' D R L' U R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_049,14,solved,True,14,,15956,0.0426,,R' D B' U F U U L' D' R' D' R R F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_050,14,solved,True,14,,25434,0.0682,,B' L' U' F' R' L F F U' B R' L' B B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_051,14,solved,True,14,,11788,0.0308,,R' U' R L B' D' F F R' B L' F B D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_052,14,solved,True,12,,367,0.0010,,U' D B' R L' F B' L' U' L' B R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_053,14,solved,True,14,,91946,0.2536,,B R' D' F' R R F R L F D F L' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_054,14,solved,True,14,,66746,0.1787,,B U R R F' R' F' R' L L U' R L L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_055,14,solved,True,12,,816,0.0022,,L' B L F L B L U' F B R' U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_056,14,solved,True,14,,7219,0.0205,,R' F F U L B U U L' D' R F U R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_057,14,solved,True,10,,13,0.0001,,U' R R D F U U D F L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_058,14,solved,True,14,,12725,0.0350,,R L B B D' B' D D F F U D' R B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_059,14,solved,True,14,,11289,0.0311,,R' F U R' L' F' R' B L' B' L' D L U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_060,14,solved,True,8,,9,0.0000,,B' D' F U R L' F R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_061,14,solved,True,14,,21115,0.0690,,R' L B D' R R D F' B U U L U U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_062,14,solved,True,14,,14264,0.0423,,F B B R R U L D L B U' R' U' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_063,14,solved,True,14,,5523,0.0152,,U' L F' R F' R R L' F L' B' D' R L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_064,14,solved,True,14,,24810,0.0656,,U' D' R' U' R' U' L U U D D F' D' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_065,14,solved,True,14,,38746,0.1010,,B' D R L' U' D' R F' R' U' D' R L U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_066,14,solved,True,14,,95718,0.2450,,L B L U R B R' U U L F R' L L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_067,14,solved,True,14,,1461,0.0039,,U U L U L' D R U L D R U' L F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_068,14,solved,True,14,,32086,0.0821,,L' U U L' U D R L L U' D' F L' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_069,14,solved,True,14,,11246,0.0293,,F R' U F U U F F D F R D B' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_070,14,solved,True,14,,20089,0.0530,,F' D' L U' F' L L F' U' F B' U B U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_071,14,solved,True,14,,26622,0.0697,,R' U U L U R U R U R R B R U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_072,14,solved,True,14,,16035,0.0424,,R' L F' U F' R F' B R' F' B' L' U' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_073,14,solved,True,10,,30,0.0001,,B' U U F' L B R' L' D F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_074,14,solved,True,14,,14363,0.0377,,U' D D B' R' F L U D' F L F B L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_075,14,solved,True,12,,1059,0.0029,,L F F B B U U R D' F L F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_076,14,solved,True,14,,24814,0.0648,,D L' U' R L U F R' U F R U L' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_077,14,solved,True,14,,70244,0.1835,,L' B R' L' U' L L B' U' F' B R' L' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_078,14,solved,True,14,,19400,0.0517,,B' U' R' L' D R' F' B B U' D' F B D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_079,14,solved,True,14,,59264,0.1539,,B' L F' B L' U D' B' R' L F' L' F R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_080,14,solved,True,14,,101627,0.2624,,B' U' D' F' B L U U F F B' R L F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_081,14,solved,True,14,,36700,0.0947,,B' R' B' U F' R' D R B' R' U F' L L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_082,14,solved,True,14,,27187,0.0711,,B' D F L L D' F L' B' U L' D' R R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_083,14,solved,True,14,,16947,0.0453,,D' R' L' U' L D F' R' L L U' D B R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_084,14,solved,True,12,,323,0.0009,,R' B' D L U U F' B' D L F' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_085,14,solved,True,14,,19301,0.0501,,F U R' L F' B' U' B R' D F' R' F' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_086,14,solved,True,14,,39868,0.1029,,R' B D F' B R R F B' R D' L D D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_087,14,solved,True,14,,31182,0.0811,,D' L' D' R' D' L D F B U U B' L' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_088,14,solved,True,14,,38428,0.0995,,B R' F' D' F' U U D R' B R R F F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_089,14,solved,True,14,,15766,0.0427,,F' U' F U' L' B' U' D' L D' F' B' L F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_090,14,solved,True,14,,28912,0.0760,,D B' U D F L' U' F' B B L' U' R' L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_091,14,solved,True,14,,24268,0.0644,,D' L' D L' U B R' L L B' D' L D B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_092,14,solved,True,12,,179,0.0005,,D' F' L U F D L L F' D D F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_093,14,solved,True,14,,78741,0.2043,,D' B U D L' B B L F R F B' L B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_094,14,solved,True,14,,92564,0.2368,,L L B' U' F L' B R U B D F' R' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_095,14,solved,True,14,,5954,0.0160,,R R D' B U U R D' F F R' L D B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_096,14,solved,True,14,,21540,0.0574,,F R' F L' B U' D' L' U' D D L B B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_097,14,solved,True,14,,48110,0.1236,,U' F F R' F F B B U L' U' F' D' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_098,14,solved,True,14,,20491,0.0548,,L U R' D B R' D F' D R' D B R' U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_099,14,solved,True,12,,440,0.0012,,F D' B U U D D F R B D D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_100,14,solved,True,14,,7910,0.0211,,U D D B' R L F F U' F' L' U B D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_101,14,solved,True,14,,20926,0.0567,,B' U L F' U' L' U' D' R B' D F L' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_102,14,solved,True,14,,26509,0.0686,,R F B' D' B' L' B D F' R' L L F' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_103,14,solved,True,14,,11348,0.0302,,R R F' L' U F' L B R U U F R F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_104,14,solved,True,12,,961,0.0027,,B' D B' L L U' L D' B' D F L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_105,14,solved,True,14,,43058,0.1126,,D D F U' R' U' L D B' U' F' D D B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_106,14,solved,True,14,,22509,0.0582,,U L D R' U' F' L' U' B D' B D L U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_107,14,solved,True,14,,50810,0.1314,,B' R B' R' L L F' D' R' L' U' R' F' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_108,14,solved,True,14,,16343,0.0424,,U' D' R' L' F F R' F R L' D' R U' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_109,14,solved,True,14,,12412,0.0327,,R L' U' D' F D R R U B' U U B' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_110,14,solved,True,10,,35,0.0001,,B B R F F B R' U D' L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_111,14,solved,True,14,,10496,0.0277,,R L B U' F' U D' L B B U B' U' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_112,14,solved,True,14,,24742,0.0655,,B U' B' D' L' U B' R R F U R' F D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_113,14,solved,True,8,,9,0.0000,,F' B L B' D' L B B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_114,14,solved,True,14,,86029,0.2205,,R' L D' R' L' D' B' U' D L' B U' D L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_115,14,solved,True,14,,37133,0.0931,,F' D D B' D' F' R' F B B U' L' B' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_116,14,solved,True,14,,10536,0.0287,,F F B' L' D' F D' B L' B' R' D R L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_117,14,solved,True,14,,9086,0.0242,,R L D F' B B R' L' U' D' B R U F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_118,14,solved,True,14,,4968,0.0132,,U B D' F F D' B L' F B L L U' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_119,14,solved,True,14,,39400,0.1032,,B R U' D R D' L B' L' F B B U B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_120,14,solved,True,14,,25284,0.0650,,F B' R L D' F F R U D B' R L' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_121,14,solved,True,12,,457,0.0013,,L U D' R' L' U R B B L' U B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_122,14,solved,True,14,,24099,0.0632,,U' D' F' D' F' U L F B L D F U D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_123,14,solved,True,14,,41796,0.1083,,R' F B' R' U' F' R L L D' B' R' U' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_124,14,solved,True,14,,25798,0.0692,,L U U F R D F' U' L' B D' F R D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_125,14,solved,True,14,,7584,0.0203,,R L B R' L B R' L' U B' L' B L B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_126,14,solved,True,14,,29268,0.0759,,D D L D D R' D' B L' U R' F' D' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_127,14,solved,True,14,,27198,0.0715,,L D' L' U' R D' B' L' U L F B U' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_128,14,solved,True,12,,98,0.0003,,R F' U' F D' F' R L B' U L' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_129,14,solved,True,14,,1166,0.0032,,U F' L' F B D F' R L U U F U' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_130,14,solved,True,14,,61390,0.1608,,D B' L' D B R F R U' R' L D D B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_131,14,solved,True,14,,70788,0.1820,,D' F' B U' F' U' F U U R F' U U D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_132,14,solved,True,14,,20241,0.0523,,D F L' U F R R D' R' U' D R' L' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_133,14,solved,True,12,,487,0.0013,,F' U' F B R' D L U L D' F' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_134,14,solved,True,12,,315,0.0009,,R B B D F L' U F F B' R B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_135,14,solved,True,14,,34751,0.0927,,L D D L B R L L F U' D' B U' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_136,14,solved,True,14,,5594,0.0147,,U D' F' U D B U B' D F F B' R D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_137,14,solved,True,14,,26489,0.0688,,D' F F D R' L F' B U R' U L F' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_138,14,solved,True,14,,1689,0.0046,,U F' D R' D' B' U' R U B' U F F R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_139,14,solved,True,14,,11049,0.0286,,U D' L' F B' U F' R R F D D B' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_140,14,solved,True,14,,29563,0.0777,,D R L' D F' L' B' R L' F U U F R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_141,14,solved,True,14,,10254,0.0266,,U D R U B U U D' R' F' R F' B B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_142,14,solved,True,14,,23463,0.0624,,D' L F D B' U D' F L L F' D' F R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_143,14,solved,True,14,,9046,0.0246,,F R' D' L D' R D' F' R F' L' F' B D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_144,14,solved,True,14,,31679,0.0830,,B' U B R' U F' U R' U' D F' R R D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_145,14,solved,True,14,,26031,0.0666,,D F B' U' B' U' F B' U' F F D' F D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_146,14,solved,True,12,,133,0.0004,,D L F' D B U L' D' R F' R D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_147,14,solved,True,14,,18480,0.0479,,U D' L F' B R R L B' R D' F F B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_148,14,solved,True,14,,32181,0.0920,,R U' L F' U U L' D F' B L U' B R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_149,14,solved,True,14,,43606,0.1283,,D D B D' R F U L U F R B U' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_150,14,solved,True,14,,48282,0.1448,,B L L B' L' U U D D F' L B D R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_151,14,solved,True,12,,972,0.0027,,L L U L' U' B' D D R R L L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_152,14,solved,True,14,,18208,0.0497,,L F' D D F B U' D' L' U' F' L U U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_153,14,solved,True,14,,18222,0.0487,,R' D' F' D R U D' R F F U U B B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_154,14,solved,True,14,,84855,0.2152,,L B R B' U' L' F' B U' D D R U' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_155,14,solved,True,14,,25076,0.0672,,L D' R U' R F' D F L' B R R D' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_156,14,solved,True,14,,4465,0.0120,,U' R' B' U L U D B U' B' U F' D B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_157,14,solved,True,12,,222,0.0006,,L U R' D B D F R R U' R' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_158,14,solved,True,14,,12815,0.0337,,R D' R L B U U R B' L U F B B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_159,14,solved,True,14,,2793,0.0072,,U R R U D' R' B U' B R' U B R L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_160,14,solved,True,12,,306,0.0008,,U L U U F' B U D R R U U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_161,14,solved,True,14,,44448,0.1622,,U' D D R L U' D F' U D' F' R' L' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_162,14,solved,True,14,,9085,0.0241,,U D' R' L U L' F' L' F' L F' U' F B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_163,14,solved,True,14,,35685,0.0939,,F D L F' R' D R' F' U D' R L B B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_164,14,solved,True,12,,1421,0.0038,,B' R L' D D B' D' F U' F' R L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_165,14,solved,True,12,,207,0.0006,,R R F' U B' R F' R' L' F F B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_166,14,solved,True,14,,19775,0.0521,,U' B' R R D L' F B' U' L F' B U' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_167,14,solved,True,12,,435,0.0013,,B' R' L' D R L F R L U F F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_168,14,solved,True,14,,897,0.0024,,U U R F D' R' L' D' L' D' B R U' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_169,14,solved,True,12,,1518,0.0044,,F' B R R L L F R' L' B D' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_170,14,solved,True,14,,19219,0.0511,,F' B U' D B' U' D' L L B U' L' D' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_171,14,solved,True,12,,523,0.0014,,D D L B' R' L F U F' B' D D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_172,14,solved,True,14,,6435,0.0170,,U R U R U B U' F B' D F D D B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_173,14,solved,True,14,,17913,0.0453,,U' L D L F' B' R' U D D R U' D F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_174,14,solved,True,14,,21892,0.0577,,F B U D D L' F U U F' U' D F' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_175,14,solved,True,8,,9,0.0000,,F R R L' U R' D' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_176,14,solved,True,14,,36853,0.0984,,B' D B R F' U U B D B U' D F U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_177,14,solved,True,14,,14652,0.0382,,U' B U D B R L F F B' L F R F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_178,14,solved,True,14,,33213,0.0957,,R L' F' B R L U' L D' F R D' R' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_179,14,solved,True,14,,10480,0.0281,,R' U' L' F' U L F B L' F B B U' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_180,14,solved,True,14,,17414,0.0450,,F B D' L F' B B R R D F' D' R D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_181,14,solved,True,14,,13982,0.0374,,F B' D R F' U R F' B' U' F U' F U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_182,14,solved,True,14,,5097,0.0135,,U' L' D D R U L D B' U F' R' D' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_183,14,solved,True,14,,19968,0.0512,,R' L U' D F U F R U B' R' U U F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_184,14,solved,True,14,,6195,0.0162,,R R F U F' L' F R L' F B D' R' L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_185,14,solved,True,14,,9108,0.0237,,R B L' D L' D F' D F B' L F B D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_186,14,solved,True,14,,98880,0.2531,,R' L F' B B U' L' D' R' U' D F' B D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_187,14,solved,True,14,,17994,0.0470,,R R L' F' R B D R' U' B' U R F' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_188,14,solved,True,14,,13232,0.0343,,U' L' D B' U' R R L D D L L F D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_189,14,solved,True,14,,142935,0.3727,,B' R' B B R' B' R' D' R B U' B' D F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_190,14,solved,True,12,,1276,0.0034,,D B' U B D L' U F' U' R' L' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_191,14,solved,True,12,,590,0.0016,,F' R' D L' B D R U' R L L F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_192,14,solved,True,10,,22,0.0001,,F' R R L' U' B' U' R D L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_193,14,solved,True,14,,16073,0.0425,,U' F B L U' D F' R' U B L' F R' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_194,14,solved,True,14,,11433,0.0295,,R' D R D F' D' F' U D R' U B U' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_195,14,solved,True,14,,14837,0.0397,,L' U B' U' L' B D' R' U L U R' D' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_196,14,solved,True,14,,15783,0.0408,,R' U B' D' L' U' D' L' D' B U' R L' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_197,14,solved,True,14,,76699,0.1984,,L D R R F U U D' F B' R F B' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_198,14,solved,True,14,,105244,0.2728,,B' D D B R' L L U F L U' D D F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_199,14,solved,True,14,,22382,0.0592,,L D D B' R' L L B' D R U' B' U' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_200,14,solved,True,14,,34967,0.0920,,D D L D B' D D L B L U U D' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_201,14,solved,True,14,,94820,0.2436,,L F' U' D R F' D' F' D' R U D D L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_202,14,solved,True,14,,5068,0.0135,,U' D R L' F L B' L B D' F' B' U R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_203,14,solved,True,14,,47157,0.1208,,F' L' D' L F F B' R L' F F B' R' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_204,14,solved,True,14,,16761,0.0435,,L D' L L U' R B' U F U' B B D D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_205,14,solved,True,14,,9178,0.0239,,U' D' B' U F U F B' R' B U' L' U R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_206,14,solved,True,14,,12976,0.0339,,R' F' L' D F' U' R R L L B U F' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_207,14,solved,True,12,,540,0.0015,,U' L U R' U' D' L F' B U' R' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_208,14,solved,True,12,,1040,0.0028,,B U' D F R L F B R R U D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_209,14,solved,True,14,,20673,0.0543,,L' B L' B' L F' R R B R L' F' B' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_210,14,solved,True,12,,1032,0.0028,,D F U' B L F B B L F' B D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_211,14,solved,True,12,,716,0.0020,,R' L F R U B' U L F U' L' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_212,14,solved,True,14,,26527,0.0693,,F F B R' F U D' F F R' U' D D F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_213,14,solved,True,12,,167,0.0005,,R' F L' F D' L B B U D R D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_214,14,solved,True,14,,26643,0.0706,,D' R' F' R' B' D R' F B D' R' D L U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_215,14,solved,True,12,,138,0.0004,,U' R B R' B' D' R B U' R F U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_216,14,solved,True,14,,4784,0.0131,,U B D R' L' F' B' D' B B U L' B D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_217,14,solved,True,8,,8,0.0000,,L L U' D F U' D L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_218,14,solved,True,14,,7357,0.0200,,R B' U D D F U U R' D F' U' L F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_219,14,solved,True,14,,8690,0.0245,,R' D R' D F F B' L' D' B' U L U R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_220,14,solved,True,14,,140160,0.3686,,B R U D D R' U' F' R' U R L' B' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_221,14,solved,True,14,,53134,0.1403,,B B L U' F' U' B' L F D' R R B D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_222,14,solved,True,12,,682,0.0019,,L U' B R' L U' L B B U L' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_223,14,solved,True,12,,441,0.0012,,U B D' F D' B' D' B' D R L' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_224,14,solved,True,14,,99724,0.2550,,F F D' F' B U D' B U F' R F U L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_225,14,solved,True,14,,198088,0.5143,,B R L' F F D L D F D R' F B' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_226,14,solved,True,14,,21432,0.0576,,R' B' U F F B' U' L U R' L B U' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_227,14,solved,True,14,,18719,0.0492,,F L' D' B L' B' U' D' L F D F' U' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_228,14,solved,True,10,,18,0.0001,,B D R' F L B' U' F L U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_229,14,solved,True,14,,51238,0.1350,,L D D R D' L' D L U D F F U' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_230,14,solved,True,14,,53433,0.1399,,L F' R L' U' D' F' U' L' U F' U' L B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_231,14,solved,True,14,,40164,0.1050,,B B U R B B D R' L B B D L D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_232,14,solved,True,12,,582,0.0015,,F' U B B U D R' F L F B' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_233,14,solved,True,14,,70644,0.1852,,D L U' F' B L F' B R L U' F U' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_234,14,solved,True,12,,701,0.0019,,U B' D' R L L F R L' F R L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_235,14,solved,True,14,,2329,0.0064,,U F L U F B U B' R U' L' F B' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_236,14,solved,True,12,,541,0.0015,,U' F R' F' U' F' R' D L' F B R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_237,14,solved,True,14,,10298,0.0274,,R F' L L U B' U U D L U L B L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_238,14,solved,True,14,,16488,0.0428,,R' B R' U' B R' L' F B L U B' U U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_239,14,solved,True,14,,36383,0.0952,,L D' L U B' D D L' D L' F F B B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_240,14,solved,True,14,,15519,0.0414,,F U F' B' R' F' B R' B' D' B' L F D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_241,14,solved,True,14,,29961,0.0787,,L' U' R U' R' B U U L F U F L' U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_242,14,solved,True,14,,92355,0.2333,,U' D' L U' R L' U' D R D' B' R' B B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_243,14,solved,True,14,,33225,0.0874,,B R L D' R L B L' U D B' L' F D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_244,14,solved,True,14,,22640,0.0594,,U' L' D R L' B D' R F D L' F B' U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_245,14,solved,True,14,,11250,0.0304,,F' U B' U D F D' B' R L' B' D R' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_246,14,solved,True,14,,16211,0.0426,,F B' D' R L B L' F' D L U D L' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_247,14,solved,True,14,,20211,0.0542,,L U' R' L' U' F F R D B' L' B R' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_248,14,solved,True,14,,17367,0.0458,,F D' B' L' B U D D L F F R F' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_249,14,solved,True,12,,384,0.0011,,R U U B' R' U' D L U' F' U B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_250,14,solved,True,10,,14,0.0000,,B L' F U R' F U' B U' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_251,14,solved,True,12,,201,0.0006,,U F F B U U L' F' L' B D D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_252,14,solved,True,12,,1255,0.0033,,D D F' B L D B' L' F D L' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_253,14,solved,True,12,,163,0.0005,,U F D L U' D' B R' L' F D B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_254,14,solved,True,14,,91372,0.2341,,B R' L D F D' L U D' L U F' B' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_255,14,solved,True,12,,314,0.0009,,F F R R F' L' B' U U R U' L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_256,14,solved,True,14,,18737,0.0488,,L U L' B L' F U R L L F' R U F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_257,14,solved,True,14,,7908,0.0211,,U' L D F F U L U D B D R' L' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_258,14,solved,True,14,,35164,0.0967,,B R' F' U' D F' B' D' F' B U' B U L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_259,14,solved,True,12,,2504,0.0113,,D' F' B L F B B U D B B U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_260,14,solved,True,14,,55379,0.1494,,L U' D B L' D L U U F' D' F B D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_261,14,solved,True,14,,45535,0.1228,,L F U' B' R B L F U B' R' L B R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_262,14,solved,True,12,,194,0.0006,,F B L' D R' L' F' D L U' R L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_263,14,solved,True,12,,169,0.0005,,F' D B R' B D D B' D L B B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_264,14,solved,True,14,,16120,0.0434,,R' L D R B L U F L' U' R' L F' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_265,14,solved,True,12,,1203,0.0033,,R L' U L U R F D R' F' D F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_266,14,solved,True,14,,54143,0.1427,,B B D' R' D F B' L F D R B L' U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_267,14,solved,True,14,,62603,0.1598,,D' B' D D B' R L L D' L' D' R R D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_268,14,solved,True,14,,33760,0.0874,,B L' F' B B D R U L L U D L U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_269,14,solved,True,12,,2141,0.0057,,F' B' R' F B' U R F' R U L F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_270,14,solved,True,14,,21684,0.0552,,U' D' B U B U' D' F L' B' D L B D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_271,14,solved,True,14,,46375,0.1202,,D' R L U' D F U U D L U' F F D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_272,14,solved,True,14,,28477,0.0736,,L' U B' R L F' R' D L' D' F D' B D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_273,14,solved,True,14,,26276,0.0689,,F' D R L F' D' L U' B' U U R' D' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_274,14,solved,True,14,,33648,0.0873,,R' L U B' U' B' U' B' U' D L B' U B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_275,14,solved,True,12,,183,0.0006,,D L F' U D F B L D F D' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_276,14,solved,True,14,,53152,0.1405,,B R F' R' D B B U D L' U' D' L B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_277,14,solved,True,14,,94578,0.2474,,B L' U U D D R' F' B D R L U' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_278,14,solved,True,12,,704,0.0022,,L' D' R' U D F L' U U R F B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_279,14,solved,True,12,,454,0.0013,,F L B' R L L F' U R' B R U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_280,14,solved,True,14,,19370,0.0517,,F D B R' L' D B D' F B' L' U U L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_281,14,solved,True,14,,34912,0.0930,,L D' L U' D' B R B L F B' U' F U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_282,14,solved,True,14,,29045,0.0760,,L D L' U F' R' F' B R R U' F L' U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_283,14,solved,True,14,,25194,0.0671,,L B B U' L' F U' L' U U D L L D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_284,14,solved,True,14,,29195,0.0767,,D B R' L' D' F B B R' D' R F L B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_285,14,solved,True,14,,31123,0.1012,,L U' L B D R B B U F D F B' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_286,14,solved,True,14,,20182,0.0633,,R' B' D F U D B B U' R' U' D' R' U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_287,14,solved,True,12,,694,0.0019,,L' F B U R' L F U F U D R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_288,14,solved,True,14,,28685,0.0810,,B' D B' D L U' B' U' L U' L L D' L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_289,14,solved,True,14,,14302,0.0386,,U F' B' U R' F' D' L' D' B' U' F R L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_290,14,solved,True,14,,13163,0.0371,,F U U R F U F F R' U D R R B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_291,14,solved,True,14,,15720,0.0420,,U U F' R F F R' B B U' D R L U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_292,14,solved,True,14,,13974,0.0403,,R L' U U B R' F' B' R' B L U' D B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_293,14,solved,True,12,,935,0.0025,,F B B R U L' F' R' L L F F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_294,14,solved,True,14,,16203,0.0480,,F D D L F U' B U D D B B R D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_295,14,solved,True,14,,33563,0.0912,,F B' D' F' R F R D' F' B B L' F' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_296,14,solved,True,12,,288,0.0008,,R R U' D F' L' B' U' D' F D L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_297,14,solved,True,14,,37528,0.1033,,F B R' B L F R L F D F R U' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_298,14,solved,True,14,,80321,0.2364,,B' L U D D R B R L U F' R' B' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_299,14,solved,True,14,,29552,0.0833,,L' D' R' U' F' B B D F' R U U L' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_300,14,solved,True,14,,134190,0.3765,,F' U' B R U D' F' L' F' R' D' L F R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_301,14,solved,True,14,,57901,0.1595,,B L' B' D' F' U' D R' U B' L F' U D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_302,14,solved,True,14,,47701,0.1284,,L B' D D F L' B U F U U R' U' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_303,14,solved,True,10,,45,0.0002,,D' F R F' R L' F' B' U D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_304,14,solved,True,14,,6479,0.0190,,R U L' F R R B U D B R L' F D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_305,14,solved,True,14,,5020,0.0137,,U' R U B' U F' L D R D R B' D F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_306,14,solved,True,14,,16196,0.0462,,F R' U' R L B' D' L L F U' R' B L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_307,14,solved,True,14,,7031,0.0198,,U' F L D F' B U' B D' L' F' L F B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_308,14,solved,True,14,,43532,0.1225,,F F B' L' U' D' L' B' U U D D R' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_309,14,solved,True,12,,293,0.0008,,D R U' F D D R B U U L B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_310,14,solved,True,14,,48786,0.1927,,R' F' U B' R' D' F B' R R U' D F' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_311,14,solved,True,14,,19040,0.0603,,D' F F L U U B' L' B R L U' R L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_312,14,solved,True,14,,2358,0.0078,,U F U' F L' B R' L L U B D' R' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_313,14,solved,True,14,,3826,0.0111,,U' L U' R' D R' L' F' D B' U F' D' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_314,14,solved,True,14,,4289,0.0130,,U D' F' R L B R R L F U' D' F' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_315,14,solved,True,14,,101146,0.3042,,B D' F' D L U F B' L' U R' U' R L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_316,14,solved,True,10,,59,0.0002,,B B D' B R F B' R R L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_317,14,solved,True,14,,23769,0.0641,,L' B R' B U D' F' B' L F' R B B L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_318,14,solved,True,14,,37515,0.0977,,B' U U B' R D R L' B' L' F' L B' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_319,14,solved,True,14,,15035,0.0395,,F L U D F' B' U D B' R' D' F' B R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_320,14,solved,True,12,,1541,0.0041,,D L F' D F B R' L D' L' D' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_321,14,solved,True,14,,17610,0.0447,,R' U' B' R' D' B' L U' D' F' U' F R' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_322,14,solved,True,14,,4938,0.0127,,U U F R U L' U' L F' U' R L L B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_323,14,solved,True,14,,4152,0.0111,,U' F' B' R F L' D R' B' L' F L' B R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_324,14,solved,True,14,,22410,0.0593,,L' D' F F U' R B B D' F U' R' L B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_325,14,solved,True,12,,516,0.0014,,R' F R D' R B' R' D' F' L B' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_326,14,solved,True,14,,34611,0.0895,,R' D' R L L U B' U' F' U' F' R' D' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_327,14,solved,True,12,,892,0.0024,,F' R B U U B' L U' F' U R' L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_328,14,solved,True,12,,571,0.0016,,F B D' R' L' F R' L' F B R L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_329,14,solved,True,14,,37510,0.0972,,D R L' U L F F R U' F' B R U' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_330,14,solved,True,12,,306,0.0009,,B U R' L' U U R' B D' B U U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_331,14,solved,True,14,,23112,0.0623,,F' D F' L D' F' B U D' R' B' U U L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_332,14,solved,True,14,,10232,0.0714,,R' F B L L F L B D' R' U' F F B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_333,14,solved,True,12,,88,0.0003,,U' L U' F R R B' L F B' D F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_334,14,solved,True,12,,304,0.0009,,F U' D' F L U' L' U' F R' B' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_335,14,solved,True,14,,54231,0.1490,,L' D' F B' U R L L U B R R D D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_336,14,solved,True,10,,53,0.0002,,R D' R R B' U F' R' F' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_337,14,solved,True,14,,36795,0.1031,,B' R B U U L' D' B U D F' L' U R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_338,14,solved,True,14,,3694,0.0104,,U F B' R' D R D B' U F F R' F B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_339,14,solved,True,14,,3313,0.0091,,U' D R' L' D B R' F D' B' D L' B U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_340,14,solved,True,14,,11080,0.0298,,U' L' U F' B' L' F F D D B' L U' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_341,14,solved,True,14,,42674,0.1100,,L B' D' L B B U' D' R D D L F D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_342,14,solved,True,10,,14,0.0000,,R' F' U' L' D R' U' F U' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_343,14,solved,True,14,,6943,0.0181,,U' F R D L D F' R L' F R' D F R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_344,14,solved,True,12,,1152,0.0031,,F' R L' F U U D F' R' F' R' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_345,14,solved,True,14,,26239,0.0687,,F' L' F B' R' L' U' R B D D F F R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_346,14,solved,True,14,,42956,0.1114,,B' L' F' B' D' R D R' F' L' F' R' U' L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_347,14,solved,True,12,,798,0.0021,,F' D' F L B R' F L U D' B' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_348,14,solved,True,14,,5192,0.0135,,U F D' R' B' U D' L D' B' L' B' R L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_349,14,solved,True,14,,11704,0.0309,,R F F U D D F R' F B' U' F' L F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_350,14,solved,True,12,,269,0.0008,,D L F B R' U U F R R L F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_351,14,solved,True,14,,29869,0.0806,,B R' L' B' U L L B' R F' B D' R' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_352,14,solved,True,14,,32024,0.0875,,B D R' D' F U D R' U R U' F' L' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_353,14,solved,True,14,,55382,0.1470,,L' D F' B U B' L F' B U D L U F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_354,14,solved,True,14,,47873,0.1231,,F L B' L' F F B R F B D' R L B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_355,14,solved,True,12,,746,0.0020,,R' D B D F B' U D L F R U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_356,14,solved,True,14,,124625,0.3649,,L' F' B R' D' L' B U' D F' R U' D L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_357,14,solved,True,14,,100647,0.2586,,F D' R R L L U B U' D R B B U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_358,14,solved,True,14,,10850,0.0296,,R' D D F L L F D F D' R' B R F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_359,14,solved,True,14,,42141,0.1098,,R L' U' D' L' U U L' F F B D' R' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_360,14,solved,True,14,,115202,0.3234,,L' D F' D' R' D' F L' B' L' F' D' L U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_361,14,solved,True,14,,335755,0.8737,,B B U' D D F R R L L F' U D' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_362,14,solved,True,12,,161,0.0005,,D R U' R D L L D' L D' R R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_363,14,solved,True,12,,72,0.0002,,U' D F' D F' R' U R U F R B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_364,14,solved,True,14,,78119,0.2042,,B B U F F B U B L B' U F' R' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_365,14,solved,True,14,,37009,0.0954,,L U' L' F U D F' D D F' L' D L B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_366,14,solved,True,14,,40362,0.1041,,F U D' R U D' R' B' R F B' R L' U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_367,14,solved,True,14,,20700,0.0541,,D' R' D F' R F U' B' U D L D' F' U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_368,14,solved,True,12,,941,0.0024,,B' D' R B B L L F' B U' L' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_369,14,solved,True,14,,6184,0.0160,,U U D' F U R' L F' R U' R' B' U' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_370,14,solved,True,12,,104,0.0003,,U F' B D F U' L' F' R D' L' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_371,14,solved,True,12,,894,0.0024,,B D' F R R U' R L' B D D F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_372,14,solved,True,8,,8,0.0000,,R' U L' B' U L U D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_373,14,solved,True,12,,808,0.0021,,R L' B' D' B' U U D' L U' R' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_374,14,solved,True,14,,5738,0.0152,,U F' B' R B R' U' L L B D F' B R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_375,14,solved,True,12,,261,0.0007,,R B L' U U R R L' B R R B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_376,14,solved,True,12,,61,0.0002,,U F F R' F' B B U D F' U B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_377,14,solved,True,14,,34300,0.0878,,F' L' F L' F R U U D' B' U B' R' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_378,14,solved,True,14,,9646,0.0252,,F U D B' L L D F' B' R B' R F' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_379,14,solved,True,14,,45137,0.1186,,B' R L B B L D F D' L' F' B U U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_380,14,solved,True,14,,5768,0.0149,,U U D' R' U D R L F' R R L L D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_381,14,solved,True,10,,50,0.0002,,B' U' B U U L U' D' F' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_382,14,solved,True,14,,24667,0.0650,,L' U' D D L F' U' F F R D R' L' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_383,14,solved,True,14,,14850,0.0392,,F' R U L' D L F' D' R F U B' L' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_384,14,solved,True,14,,33145,0.0880,,L F B' U' D' B' U D L U' L' B' R B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_385,14,solved,True,12,,258,0.0007,,R F L' D' R' U' R' U F B' D' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_386,14,solved,True,12,,4648,0.0120,,L' F' B R' F' B D F B B L F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_387,14,solved,True,14,,9073,0.0242,,R L B D R R F' B' U' L U' D' F' U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_388,14,solved,True,14,,1958,0.0051,,U R' F B L L D' F R L' F' D R F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_389,14,solved,True,14,,21800,0.0561,,U' R L L D' L' F' U' F' B' D' L D' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_390,14,solved,True,10,,12,0.0000,,B B D R' D D B U' B D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_391,14,solved,True,14,,67387,0.1732,,F' R' F F B R L' B' R F' R F D' L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_392,14,solved,True,14,,83416,0.2182,,D D F F B' R' L B R D L U U R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_393,14,solved,True,14,,105368,0.2678,,F U F F B B L B D D F B' L D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_394,14,solved,True,14,,27713,0.0727,,D' B L' D R' F' L' D F' B' R B D F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_395,14,solved,True,12,,1727,0.0045,,F' R R L' B R' L L U B U' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_396,14,solved,True,14,,24255,0.0634,,B' R F R L' D' F D B' D F D L' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_397,14,solved,True,14,,37418,0.0976,,L' U' D F' B U L L B' R' B L F' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_398,14,solved,True,10,,50,0.0002,,D' L' U R U' D' F D R' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_399,14,solved,True,14,,27829,0.0732,,L' D' L' U F' L' U B R L' U' F' L D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_400,14,solved,True,14,,41189,0.1060,,L L F F B' U' D' F' R L' F' D B' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_401,14,solved,True,14,,32537,0.0838,,L U' D L D' B' U' D D B' R' L' D F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_402,14,solved,True,14,,2434,0.0065,,U R F' U' F F D R' L' F' D' L' F R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_403,14,solved,True,12,,2319,0.0062,,L B U F B B U U F F B R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_404,14,solved,True,14,,72909,0.1850,,U' B D D B' U D' L U U D D B R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_405,14,solved,True,14,,2933,0.0077,,U D R' L U' L F' D D F' R L L U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_406,14,solved,True,14,,9879,0.0255,,U F F B L F F D F B B U' F F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_407,14,solved,True,14,,31498,0.0795,,R R U' D' B B D' B U D D R R D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_408,14,solved,True,14,,30080,0.0784,,R F U' D' F' L' B' L B R' B' L' F B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_409,14,solved,True,14,,15866,0.0417,,F B' U B B U' R' U F' L U R' B' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_410,14,solved,True,10,,54,0.0002,,R' L F B' R' D B D' B R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_411,14,solved,True,12,,3396,0.0090,,B' R' B' U' F' R U U B L F B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_412,14,solved,True,12,,854,0.0024,,D F' R' U' R B' L' U D' F L U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_413,14,solved,True,14,,27942,0.0724,,R' B' U D' B' R L' F B U' D' F U U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_414,14,solved,True,12,,301,0.0009,,R D' L' B R' D' L' D' B' U L' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_415,14,solved,True,14,,29473,0.0742,,U D' F' L' U' F' B L B B D L' D' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_416,14,solved,True,14,,11134,0.0294,,U L D' R L L U U D' R' U F B B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_417,14,solved,True,14,,14468,0.0409,,F L U' L' U' F R' B U D F' B' U D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_418,14,solved,True,14,,21874,0.0562,,F L' F L' F' U' F' D' F R R B U R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_419,14,solved,True,10,,28,0.0001,,R L' U D R B' D L U D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_420,14,solved,True,14,,23036,0.0603,,L' D' F' B' R B' D B' L U D L F D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_421,14,solved,True,14,,48323,0.1249,,R L D F' B U' D D F R L U B' U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_422,14,solved,True,14,,21999,0.0587,,L F B D B D' L F B' L B' U' D' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_423,14,solved,True,14,,9951,0.0261,,R' D' F U' F R' B B R' D' L F' U F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_424,14,solved,True,12,,339,0.0009,,R F' U U L L U' F F B U' L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_425,14,solved,True,14,,41392,0.1061,,U' L' B' D R U' D D R D F' B R' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_426,14,solved,True,14,,14504,0.0386,,F R' F R U B' L L D' F' B' U' R R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_427,14,solved,True,14,,27093,0.0700,,D' L' F' B R L' U F F D B' D' R' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_428,14,solved,True,12,,1512,0.0041,,F' B U' B L' F R R U F' U B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_429,14,solved,True,14,,17179,0.0455,,F B D F R R D F' U' L' D' L' F R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_430,14,solved,True,14,,69534,0.1791,,F' B D F' B U' F B B U L' U B B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_431,14,solved,True,14,,13903,0.0374,,F U U L' B B R U L' F' R' U R' U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_432,14,solved,True,14,,26388,0.0701,,D' R U R B R' L F' B' D' R' L F' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_433,14,solved,True,14,,43359,0.1156,,L F' R F B U' B' L' D' F D B B R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_434,14,solved,True,12,,84,0.0003,,R F L F' U' D' R' D' F' D L' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_435,14,solved,True,14,,133484,0.3386,,F' U' D R F' R L' U U F B' D B' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_436,14,solved,True,12,,1865,0.0050,,B' U D' R' F L U L' F' D' B L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_437,14,solved,True,14,,9288,0.0253,,F L B B U' D' F' U' D' R' B U F L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_438,14,solved,True,14,,12393,0.0330,,F R R L' F' U U F' R' F' B' U' F B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_439,14,solved,True,14,,246,0.0007,,U U F L' B B R B' L' B L L B D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_440,14,solved,True,14,,17152,0.0442,,F U R U' B' D' L' U' R F R U B U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_441,14,solved,True,14,,61340,0.1605,,B' R D' L U B U' D' F' B R R D L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_442,14,solved,True,14,,24856,0.0658,,L' F U D D B' D R' L' D' F' B U B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_443,14,solved,True,12,,268,0.0007,,R L' D F L' B R' L F B L' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_444,14,solved,True,14,,14661,0.0380,,R B D R B L' B' U' D' R' L' F U B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_445,14,solved,True,12,,119,0.0003,,R' L' D D F' U' R U' R B' D B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_446,14,solved,True,12,,212,0.0006,,F B U F U L' D R' L' U' L' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_447,14,solved,True,14,,25571,0.0659,,F' L' D' F F D' B' D F R' B' D F U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_448,14,solved,True,14,,31458,0.0903,,F' L D F L' F D F L B U F D L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_449,14,solved,True,14,,28113,0.0752,,D' R' U R R L' B R D L' B U F F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_450,14,solved,True,12,,919,0.0024,,R' L' F' B R B U' R F U B D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_451,14,solved,True,14,,3803,0.0104,,U' D' L D D R' L' F L' D' L' U L F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_452,14,solved,True,14,,40824,0.1147,,D F U' D F' U' D R' D R' L' D' F B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_453,14,solved,True,14,,12023,0.0368,,F' R' F' D D B' D R B' U B' R U L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_454,14,solved,True,14,,5214,0.0156,,U D L D' F L' F' B R' D' R' U R F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_455,14,solved,True,10,,10,0.0000,,U' F F U' L F L U R D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_456,14,solved,True,12,,334,0.0010,,L U' L D F U' F' D' F B D L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_457,14,solved,True,12,,795,0.0023,,L' U U F' B' L U' D R U L' F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_458,14,solved,True,14,,129255,0.3552,,B L' U B D L U F R D B R' L F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_459,14,solved,True,12,,1437,0.0038,,L' U B R' U' L' D' F' R F B U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_460,14,solved,True,12,,151,0.0004,,U' B' U' R L D F' R' U' B U' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_461,14,solved,True,12,,2180,0.0058,,B U F L' U D' R R U U D D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_462,14,solved,True,14,,37481,0.0978,,D L' U L' U R' L B L F B R F' R'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_463,14,solved,True,14,,46995,0.1225,,B' U L' B B L' F F L' F' L F' B' R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_464,14,solved,True,14,,43135,0.1234,,F' B' R L L D B' U' R R F F B U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_465,14,solved,True,14,,15870,0.0468,,F' U' D F' B U' B' U F L F' U U L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_466,14,solved,True,14,,55176,0.1469,,F' U D D F B U' B' R' F' D R R D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_467,14,solved,True,14,,5594,0.0153,,U' D' B' R' L' F D R U' B D' L' F U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_468,14,solved,True,12,,470,0.0013,,F' D' F' U F U R D L' U' F' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_469,14,solved,True,14,,6155,0.0167,,U' B L' F' L' F' U D' B R F' L D F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_470,14,solved,True,14,,11085,0.0279,,U R R D L' F B R F B' R' L F' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_471,14,solved,True,14,,36312,0.0943,,D' B' D' R' L U' F' D D B U' F' R' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_472,14,solved,True,12,,944,0.0026,,L D' F R L L D' F F U' D D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_473,14,solved,True,12,,2119,0.0055,,R' L' U' D B B U' D' R' F R' B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_474,14,solved,True,14,,28974,0.0741,,U R' U' R' D' F' R U R' D' R' L F U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_475,14,solved,True,12,,733,0.0020,,R' U' R' B' R' F' D B D' F' B L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_476,14,solved,True,12,,1084,0.0029,,F R D R' L' U' D F' L L U F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_477,14,solved,True,10,,46,0.0001,,L' U' D D F B D F F L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_478,14,solved,True,14,,70125,0.1810,,B B R B' L' U' R' L F U F U' R R
+20261202-010511,ida_star_numba,pdb,,tier1_k14_479,14,solved,True,12,,2180,0.0060,,D' R' L F' U D' L' F' B B L U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_480,14,solved,True,14,,7433,0.0196,,U' L' U R' U U F' B' D L D' F' B' L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_481,14,solved,True,12,,366,0.0011,,L F R U B L' F' B' R R L' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_482,14,solved,True,12,,185,0.0005,,D B R R D' R U' D R' L' U U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_483,14,solved,True,14,,7824,0.0209,,R R U R' B R' U' D' F B B U' L B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_484,14,solved,True,14,,138659,0.3606,,B' R' B U' L L D B L' D' F' B' D B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_485,14,solved,True,14,,16366,0.0435,,F L' U R U' F' U U D D F' U' B U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_486,14,solved,True,14,,11173,0.0289,,U R' U' D F' R' U U F' U' L L U' D
+20261202-010511,ida_star_numba,pdb,,tier1_k14_487,14,solved,True,8,,8,0.0000,,R' L L B U' B B L'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_488,14,solved,True,14,,23703,0.0639,,D' R' F' U D' B U F' B R B D R' U
+20261202-010511,ida_star_numba,pdb,,tier1_k14_489,14,solved,True,14,,46990,0.1231,,F' L' U' D B D' B' D' R' B D' F B B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_490,14,solved,True,14,,27113,0.0715,,F' U F L L D B R' L U' D' R U' L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_491,14,solved,True,14,,35749,0.0957,,B R' U U F U' R' B B L D' B' R' U'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_492,14,solved,True,14,,45100,0.1185,,F' U' D F' L' U F R F F B' L L F
+20261202-010511,ida_star_numba,pdb,,tier1_k14_493,14,solved,True,14,,27747,0.0728,,L D D F' R L U U B' R' U U D B'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_494,14,solved,True,14,,12375,0.0326,,U' R' L' U' F' B B D' F F B R' U' D'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_495,14,solved,True,10,,11,0.0000,,U D' F D' R B D L U' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_496,14,solved,True,14,,15537,0.0414,,R' B' U F F B U B' L' F R U R' B
+20261202-010511,ida_star_numba,pdb,,tier1_k14_497,14,solved,True,14,,18746,0.0491,,F' R L' F D' B' R U R R U F F L
+20261202-010511,ida_star_numba,pdb,,tier1_k14_498,14,solved,True,12,,1279,0.0035,,L D R U D B D F L' B R' F'
+20261202-010511,ida_star_numba,pdb,,tier1_k14_499,14,solved,True,14,,41391,0.1070,,D' R' B R' L D' R B' L' F L' F B' L

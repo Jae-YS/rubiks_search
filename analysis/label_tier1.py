@@ -4,15 +4,12 @@
     python3 -m analysis.label_tier1 --tier tier1b            # from results/tier1b_pilot + tier1b_full
     python3 -m analysis.label_tier1 --tier tier1b --folders results/tier1b_full
 
-Unsolved states keep optimal_length = null. The first run makes a *.json.bak copy
-of each file; later runs leave that backup alone, so it stays the original.
+Unsolved states keep optimal_length = null. No backup is written: git keeps the originals.
 If a state already has a label that disagrees with the results, the script stops.
 """
 import argparse
 import glob
 import json
-import os
-import shutil
 
 from analysis.results_lib import DEFAULT_FOLDERS, load, optimal
 
@@ -40,8 +37,6 @@ def main():
             raise SystemExit(f"{path}: existing labels disagree with results "
                              f"(id, old, new): {conflicts[:5]}")
 
-        if not os.path.exists(path + ".bak"):
-            shutil.copy(path, path + ".bak")
         for it in items:
             if it["id"] in opt.index:
                 it["optimal_length"] = int(opt[it["id"]])

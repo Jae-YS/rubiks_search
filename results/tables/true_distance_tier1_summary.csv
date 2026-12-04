@@ -1,0 +1,6 @@
+scramble_depth,mean_true_distance,fraction_shorter_than_k,unlabeled
+6,5.776,0.1,0
+8,7.6,0.174,0
+10,9.576,0.172,0
+12,11.412,0.244,0
+14,13.316,0.274,0

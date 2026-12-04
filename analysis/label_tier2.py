@@ -2,6 +2,7 @@
 
     python3 -m analysis.label_tier2                 # one solve per state (fast)
     python3 -m analysis.label_tier2 --tighten 20    # also search for shorter solutions, down to 20 HTM
+    python3 -m analysis.label_tier2 --tighten 20 --path data/dev_random.json   # another state file
 
 Kociemba solves in the half-turn metric (HTM). Every solution is replayed on our
 simulator, then converted to QTM by counting each X2 as 2 moves. The lengths are
@@ -13,12 +14,9 @@ Kociemba finds nothing shorter. Shorter HTM usually also means shorter QTM, but 
 always, so the shortest-QTM solution found is the one that gets kept.
 
 Fields written per state: kociemba_solution, kociemba_htm, kociemba_qtm, kociemba_s.
-The first run saves data/tier2.json.bak; later runs leave that backup alone.
 """
 import argparse
 import json
-import os
-import shutil
 import statistics
 import time
 
@@ -26,7 +24,6 @@ import kociemba
 
 from cube.cube import apply_moves, from_facelets, is_solved, parse_moves
 
-PATH = "data/tier2.json"
 
 
 def solve_checked(facelets, max_depth):
@@ -43,11 +40,11 @@ def main():
     ap.add_argument("--tighten", type=int, default=None, metavar="HTM",
                     help="keep searching for shorter solutions down to this many HTM moves")
     ap.add_argument("--max-depth", type=int, default=24, help="first solve's HTM limit")
+    ap.add_argument("--path", default="data/tier2.json", help="state file to label (git keeps the original)")
     args = ap.parse_args()
+    PATH = args.path
 
     items = json.load(open(PATH))
-    if not os.path.exists(PATH + ".bak"):
-        shutil.copy(PATH, PATH + ".bak")
 
     for i, it in enumerate(items):
         t0 = time.perf_counter()

@@ -1,0 +1,21 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_000,14,solved,True,12,12,506,0.0570,,D L' D R D R F B' R' L D' L'
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_001,14,solved,True,12,12,4831,0.5180,,F' U R B R' U U R' D' R U' F'
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_002,14,memory_limit,False,,14,501242,55.4354,,
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_003,14,solved,True,12,12,475,0.0478,,L F R D' F' U D F' R' U L F'
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_004,14,solved,True,12,12,139,0.0136,,R' F' R F L B D F R L L U'
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_005,14,solved,True,14,14,169772,18.5247,,U' R' L F L' F' U' F' D D F' B R' B
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_006,14,solved,True,14,14,20,0.0023,,U U R B D L' B' U R U D' B D R'
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_007,14,solved,True,14,14,5263,0.5508,,D' R B' B' D' R' U' F U R L' D D F
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_008,14,solved,True,14,14,4402,0.4555,,U' R' D' L L U U D R' L' U R' L' D'
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_009,14,solved,True,14,14,177,0.0181,,B' R' D' R' F' F' B U D R U' B U U
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_010,14,solved,True,14,14,558,0.0578,,F B R F' L' F' R U' R D' F' B B U
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_011,14,solved,True,12,12,486,0.0499,,B U D U F' D F U U D R B
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_012,14,solved,True,14,14,38707,4.1196,,U B' R R D' F' R' L' U' F L' F U L
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_013,14,solved,True,14,14,28891,2.9581,,R U' L' U R' U' R' B D B U' F L' F
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_014,14,solved,True,14,14,18665,1.8858,,U' F' R' U' R' U F B' R R U' D' F R
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_015,14,solved,True,14,14,440435,47.7431,,D L F B R' F D' F' U' B' L U' L F
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_016,14,solved,True,14,14,3743,0.3859,,U' B' R L U' L' F B' R R U R L' D'
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_017,14,solved,True,12,12,2266,0.2304,,B U L U U L L B U D D F'
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_018,14,solved,True,12,12,2981,0.3064,,L' B R' U D F' R' L' B R' B' R
+20261203-132156,weighted_astar,pdb,2.0,tier1_k14_019,14,solved,True,14,14,2483,0.2535,,F' D R' B' U' D' F F U U L F D' R'
