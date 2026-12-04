@@ -29,3 +29,4 @@ data/*.json.bak
 .DS_Store
 .vscode/
 .idea/
+!results/training/
