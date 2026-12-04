@@ -21,6 +21,7 @@ results/*
 !results/memory/
 !results/tables/
 !results/training/
+!results/tier1b_neural/
 checkpoints/
 
 # Backups written by analysis/label_tier1.py (unlabeled originals)
@@ -31,3 +32,4 @@ data/*.json.bak
 .vscode/
 .idea/
 !results/training/
+!results/tier1b_neural/
