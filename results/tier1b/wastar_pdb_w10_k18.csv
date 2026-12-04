@@ -86,3 +86,16 @@ run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,op
 20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_084,18,solved,True,40,,504977,54.5121,,U R R D R' L U' B L F B' L R R D L R' B' U R F' D' R' R' D U' R' U D' B U' R U L F R' F' L' F B'
 20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_085,18,memory_limit,False,,,530602,57.3154,,
 20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_086,18,memory_limit,False,,,536835,61.6632,,
+20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_087,18,memory_limit,False,,,532433,59.0227,,
+20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_088,18,memory_limit,False,,16,523007,59.0309,,
+20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_089,18,memory_limit,False,,14,558561,60.9327,,
+20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_090,18,solved,True,44,16,160411,18.4947,,U U F U' B' U L U R' B D' B' U' D L D L' D' F' B L B' F D F' U F' R' F R U D' F' U D' B' U' D F U D' B U' D
+20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_091,18,memory_limit,False,,18,520583,57.4074,,
+20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_092,18,solved,True,14,12,59,0.0064,,F' B R' F F L' B R' U D' F F U' D
+20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_093,18,memory_limit,False,,,532320,59.6598,,
+20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_094,18,memory_limit,False,,,525413,58.3307,,
+20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_095,18,memory_limit,False,,16,529877,57.8505,,
+20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_096,18,memory_limit,False,,14,560713,60.9009,,
+20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_097,18,memory_limit,False,,18,527597,57.0405,,
+20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_098,18,memory_limit,False,,,537199,57.5573,,
+20261203-230339,weighted_astar,pdb,10.0,tier1b_k18_099,18,solved,True,38,14,146471,15.2616,,L' U' F R' L D F' F' L' D' L' R U' R' U' F' D' U F U' D F B' F D' U F D U' R' F' D' B' L' F' L B D
