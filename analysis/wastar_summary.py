@@ -1,3 +1,9 @@
+"""Weighted A* summary on Tier 1 (results/full) -> results/tables/wastar_summary.csv.
+
+    python3 -m analysis.wastar_summary
+"""
+import os
+
 from analysis.results_lib import load, optimal
 
 df = load()
@@ -20,5 +26,6 @@ summary = r.groupby(group).agg(
     mean_gap=("gap", "mean"),
 ).join(rates).round(3)
 
-summary.to_csv("results/wastar_summary.csv")
+os.makedirs("results/tables", exist_ok=True)
+summary.to_csv("results/tables/wastar_summary.csv")
 print(summary.to_string())

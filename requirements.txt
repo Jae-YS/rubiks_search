@@ -1,7 +1,9 @@
-numpy>=1.24
-numba>=0.58 
-# later:
-# torch            # learned heuristic
-# kociemba         # Tier-2 reference solver (takes cube.to_facelets() strings)
-pandas 
-matplotlib  # analysis + plots
+# Exact versions used for every reported run (Python 3.14.7, macOS / Apple M5).
+# results/requirements-frozen.txt has the full `pip freeze`.
+numpy==2.5.5
+numba==0.68.1
+torch==2.15.0        # learned heuristic (learned/, --solver neural_*)
+kociemba==1.2.1      # Tier 2 reference lengths (analysis/label_tier2.py)
+pandas==3.1.2
+matplotlib==3.11.2
+tqdm==4.70.1         # training progress bar

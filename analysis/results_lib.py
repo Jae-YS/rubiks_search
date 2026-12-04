@@ -49,3 +49,46 @@ def optimal(df):
     ida = df[df.solver.str.contains("ida") & (df.heuristic == "pdb")
              & (df.status == "solved") & df.verified.astype(bool)]
     return ida.set_index("instance")["length"].rename("opt")
+
+
+def method_label(df):
+    """One readable name per configuration, used by every summary table and figure, e.g.
+    'ida_star_numba pdb', 'weighted_astar pdb w=2', 'batch_wastar neural w=2 batch=1000',
+    'beam neural width=1000'."""
+    def part(col, fmt):
+        if col not in df.columns:
+            return pd.Series("", index=df.index)
+        return df[col].map(lambda v: "" if pd.isna(v) or v == "" else fmt.format(float(v)))
+    return (df.solver + " " + df.heuristic + part("weight", " w={:g}")
+            + part("batch_size", " batch={:g}") + part("beam_width", " width={:g}"))
+
+
+_AXIS = {"U": 0, "D": 0, "L": 1, "R": 1, "F": 2, "B": 2}
+_TURNS = {"": 1, "'": 3, "2": 2}
+
+
+def metric_lengths(solution):
+    """(quarter-turn length, half-turn length) of a move string such as "R U2 L' R".
+
+    Consecutive moves on the same axis commute (R L R = R2 L), so each such run is
+    reduced to its net turn per face before counting: a net quarter turn is 1 move in
+    both metrics, a net half turn is 2 quarter turns or 1 half turn.
+    """
+    if not isinstance(solution, str) or not solution.strip():
+        return 0, 0
+    qtm = htm = 0
+    run, axis = {}, None
+    def flush():
+        nonlocal qtm, htm
+        for net in run.values():
+            net %= 4
+            if net:
+                qtm += 2 if net == 2 else 1
+                htm += 1
+    for tok in solution.split():
+        face, turns = tok[0], _TURNS[tok[1:]]
+        if _AXIS[face] != axis:
+            flush(); run, axis = {}, _AXIS[face]
+        run[face] = run.get(face, 0) + turns
+    flush()
+    return qtm, htm

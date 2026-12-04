@@ -1,0 +1,3 @@
+method,failed,memory_limit
+batch_wastar neural w=1.5 batch=1000,0,50
+beam neural width=1000,3,0

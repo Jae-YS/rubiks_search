@@ -7,32 +7,43 @@ __pycache__/
 venv/
 .venv/
 
-# Pattern databases (large, regenerable: ~170 MB)
+# Pattern databases (large, regenerable: ~170 MB) and network checkpoints
 pdb/*.npy
+checkpoints/
 
-# Benchmark outputs (pilot/, full/, selftest/ from scripts/run_all.sh):
-# CSVs, logs/*.log, logs/*.done, jobs.txt, PASSED markers
+# Results: everything is ignored except the folders and files listed here.
+# Ad-hoc outputs (results/results.csv, pilot/, selftest/, figures/) stay local.
 results/*
 !results/.gitkeep
+!results/*.txt
+!results/*.log
 !results/full/
 !results/tier1b/
 !results/tier2/
+!results/tier1_neural/
+!results/tier1b_neural/
 !results/timing/
 !results/memory/
 !results/tables/
 !results/training/
-!results/tier1b_neural/
-checkpoints/
+!results/archive/
+!results/neural_dev/
+!results/diagnostics/
 
-# Backups written by analysis/label_tier1.py (unlabeled originals)
-data/*.json.bak
+# Run-control files from scripts/run_all.sh and per-job logs: the CSVs hold the same rows.
+# (Top-level results/*.log such as pdb_build.log are kept.)
+results/**/logs/
+results/**/*.done
+results/**/jobs*.txt
+results/**/PASSED
+results/*/**/*.log
+!results/tables/make_tables.log
+
+# Archives made for sharing
+*.zip
+__MACOSX/
 
 # OS / editor
 .DS_Store
 .vscode/
 .idea/
-!results/training/
-!results/tier1b_neural/
-!results/tier1_neural/
-!results/tier1_neural/
-!results/tier1_neural/

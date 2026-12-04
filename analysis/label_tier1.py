@@ -1,8 +1,8 @@
 """Write optimal_length into data/<tier>_k*.json from verified IDA*+PDB solutions.
 
     python3 -m analysis.label_tier1                          # Tier 1, from results/full
-    python3 -m analysis.label_tier1 --tier tier1b            # from results/tier1b_pilot + tier1b_full
-    python3 -m analysis.label_tier1 --tier tier1b --folders results/tier1b_full
+    python3 -m analysis.label_tier1 --tier tier1b            # from results/tier1b
+    python3 -m analysis.label_tier1 --tier tier1b --folders results/archive/tier1b_full
 
 Unsolved states keep optimal_length = null. No backup is written: git keeps the originals.
 If a state already has a label that disagrees with the results, the script stops.

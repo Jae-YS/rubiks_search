@@ -1,6 +1,6 @@
 """Learned heuristic wrapper with the batched interface the search code uses.
 
-    h = NeuralHeuristic("checkpoints/cube3/latest.pt")
+    h = NeuralHeuristic("checkpoints/cube3/iter_70000.pt")
     h.batch(states)       # (N, D) int8 array -> (N,) float array, the fast path
     h(state_tuple)        # one state at a time, for the existing solvers (slow)
 

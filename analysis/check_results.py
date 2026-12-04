@@ -1,7 +1,8 @@
 """Sanity checks on benchmark results. Every count should be 0.
 
     python3 -m analysis.check_results                    # Tier 1 (results/full)
-    python3 -m analysis.check_results --tier tier1b      # results/tier1b_pilot + tier1b_full
+    python3 -m analysis.check_results --tier tier1b      # results/tier1b
+    python3 -m analysis.check_results --tier tier2 --folders results/tier2
 """
 import argparse
 import glob
@@ -10,7 +11,7 @@ import json
 from cube.cube import from_facelets
 from solvers.heuristics import manhattan
 from solvers.pdb import PatternDatabaseHeuristic
-from analysis.results_lib import DEFAULT_FOLDERS, KEY, load, optimal
+from analysis.results_lib import DEFAULT_FOLDERS, key_cols, load, optimal
 
 
 def main():
@@ -24,8 +25,11 @@ def main():
     print(f"tier {args.tier}, folders {folders}\n")
 
     # Duplicates are checked per folder: pilot and full runs share their first states on purpose.
-    dups = sum(load(f, dedupe=False).duplicated(KEY).sum() for f in folders
-               if glob.glob(f"{f}/*.csv"))
+    dups = 0
+    for f in folders:
+        if glob.glob(f"{f}/*.csv"):
+            d = load(f, dedupe=False)
+            dups += d.duplicated(key_cols(d)).sum()
     print("duplicate rows within a folder:", dups)
     df = load(folders)
 

@@ -1,7 +1,7 @@
 """Weighted A* vs IDA*: which states does each solve, and how long are the solutions?
 
-    python3 -m analysis.wastar_vs_ida results/tier1b_pilot
-    python3 -m analysis.wastar_vs_ida results/tier1b_full --weights 1 5 10
+    python3 -m analysis.wastar_vs_ida results/tier1b
+    python3 -m analysis.wastar_vs_ida results/tier1b --weights 1 2 5 10
 """
 import argparse
 

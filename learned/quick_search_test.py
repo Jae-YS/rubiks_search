@@ -2,7 +2,7 @@
 to optimal? Runs Batch Weighted A* (and optionally beam search) with a
 checkpoint on a few labeled Tier 1 states. Standalone: no run_benchmark changes.
 
-    python3 -m learned.quick_search_test --checkpoint checkpoints/iter_60000.pt
+    python3 -m learned.quick_search_test --checkpoint checkpoints/cube3/iter_70000.pt
     python3 -m learned.quick_search_test --checkpoint ... --depths 10 14 --n 20 --weights 1 2 --beam-width 1000
     python3 -m learned.quick_search_test --checkpoint ... --testset data/dev_random.json --n 30
 

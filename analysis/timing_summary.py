@@ -65,6 +65,35 @@ def main():
         print(unsolved.to_string())
     out.to_csv("results/timing/summary.csv", index=False)
     print("\nsaved results/timing/summary.csv")
+    same_states(df)
+
+
+def same_states(df):
+    """Weighted A* weights compared on exactly the same states: per depth, the states
+    every weight solved in every repeat, and the median of each state's median time."""
+    wa = df[df.solver == "weighted_astar"]
+    rows = []
+    for (h, k), g in wa.groupby(["heuristic", "scramble_depth"]):
+        solved = g[g.status == "solved"]
+        n_rep = solved.groupby(["weight", "instance"]).rep.nunique()
+        ok = n_rep[n_rep == g.rep.nunique()].reset_index()
+        common = ok.groupby("instance").weight.nunique()
+        common = common[common == g.weight.nunique()].index
+        t = solved[solved.instance.isin(common)].groupby(["weight", "instance"]).time_s.median()
+        for w, tw in t.groupby(level=0):
+            fails = g[(g.weight == w) & (g.status != "solved")]
+            rows.append({"heuristic": h, "scramble_depth": k, "weight": w, "common_states": len(common),
+                         "median_s": round(tw.median(), 4),
+                         "failed_runs": len(fails),
+                         "failure_causes": ", ".join(f"{c} {n}" for c, n in fails.status.value_counts().items())})
+    t = pd.DataFrame(rows)
+    if len(t):
+        t["vs_w1"] = (t.median_s / t.groupby(["heuristic", "scramble_depth"]).median_s.transform(
+            lambda x: x[t.loc[x.index, "weight"] == 1].iloc[0] if (t.loc[x.index, "weight"] == 1).any() else float("nan"))).round(1)
+    print("\n== Weighted A* weights on the same states (solved by every weight in every repeat)")
+    print(t.to_string(index=False) if len(t) else "no Weighted A* repeats")
+    t.to_csv("results/timing/same_states.csv", index=False)
+    print("saved results/timing/same_states.csv")
 
 
 if __name__ == "__main__":

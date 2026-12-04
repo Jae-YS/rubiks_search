@@ -1,0 +1,21 @@
+method,scramble_depth,states,optimal_share,mean_gap,max_gap
+batch_wastar neural w=1 batch=1,6,100,1.0,0.0,0.0
+batch_wastar neural w=1 batch=1,8,100,1.0,0.0,0.0
+batch_wastar neural w=1 batch=1,10,100,1.0,0.0,0.0
+batch_wastar neural w=1 batch=1,12,100,1.0,0.0,0.0
+batch_wastar neural w=1 batch=1,14,100,0.98,0.04,2.0
+batch_wastar neural w=1.5 batch=1000,6,100,1.0,0.0,0.0
+batch_wastar neural w=1.5 batch=1000,8,100,1.0,0.0,0.0
+batch_wastar neural w=1.5 batch=1000,10,100,1.0,0.0,0.0
+batch_wastar neural w=1.5 batch=1000,12,100,1.0,0.0,0.0
+batch_wastar neural w=1.5 batch=1000,14,100,0.98,0.12,8.0
+batch_wastar neural w=2 batch=1000,6,100,1.0,0.0,0.0
+batch_wastar neural w=2 batch=1000,8,100,1.0,0.0,0.0
+batch_wastar neural w=2 batch=1000,10,100,1.0,0.0,0.0
+batch_wastar neural w=2 batch=1000,12,100,1.0,0.0,0.0
+batch_wastar neural w=2 batch=1000,14,100,0.98,0.12,8.0
+beam neural width=1000,6,100,1.0,0.0,0.0
+beam neural width=1000,8,100,1.0,0.0,0.0
+beam neural width=1000,10,100,1.0,0.0,0.0
+beam neural width=1000,12,100,1.0,0.0,0.0
+beam neural width=1000,14,100,0.98,0.12,8.0

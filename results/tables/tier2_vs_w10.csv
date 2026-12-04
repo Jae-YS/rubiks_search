@@ -1,0 +1,4 @@
+method,states,median_qtm,w10_median_qtm
+batch_wastar neural w=1.5 batch=1000,8,21.0,42.0
+batch_wastar neural w=2 batch=1000,9,23.0,41.0
+beam neural width=1000,9,23.0,41.0

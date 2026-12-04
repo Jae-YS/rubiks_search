@@ -10,12 +10,13 @@ Contents:
 4. [Move pruning (`solvers/pruning.py`)](#4-move-pruning-solverspruningpy)
 5. [Heuristics](#5-heuristics)
 6. [The search algorithms](#6-the-search-algorithms)
-7. [Test sets (`scripts/make_testsets.py`)](#7-test-sets-scriptsmake_testsetspy)
-8. [Running benchmarks](#8-running-benchmarks)
-9. [Analysis (`analysis/`)](#9-analysis-analysis)
-10. [Tests](#10-tests)
-11. [Extending the code](#11-extending-the-code)
-12. [Gotchas](#12-gotchas)
+7. [The learned heuristic (`learned/`)](#7-the-learned-heuristic-learned)
+8. [Test sets and labels](#8-test-sets-and-labels)
+9. [Running benchmarks](#9-running-benchmarks)
+10. [Analysis (`analysis/`)](#10-analysis-analysis)
+11. [Tests](#11-tests)
+12. [Extending the code](#12-extending-the-code)
+13. [Gotchas](#13-gotchas)
 
 ---
 
@@ -25,10 +26,12 @@ We compare three kinds of solver on the 3×3 cube:
 
 - **Optimal** solvers return the shortest possible solution. These are IDA\* with an admissible heuristic, and BFS for shallow states.
 - **Bounded-suboptimal** solvers return a solution that is at most *w* × optimal and usually find it much faster. This is Weighted A\*.
-- **Learned** solvers use a neural-net heuristic. They are not built yet, but the input encoding is ready.
+- **Learned** solvers use a neural-net cost-to-go estimate, trained DeepCubeA-style by approximate value
+  iteration. It is not admissible, so it is paired with batch Weighted A\* and beam search, and its solutions are
+  compared against the optimal lengths (Tier 1 / 1b) or Kociemba's reference lengths (Tier 2).
 
-Every solver gets the same states, the same time limit, and the same metric (quarter turns). They all return the
-same `SolveResult` record, so the results are directly comparable.
+Every solver gets the same states, the same time limit (300 s in every reported run), and the same metric
+(quarter turns). They all return the same `SolveResult` record, so the results are directly comparable.
 
 The data flow:
 
@@ -38,11 +41,13 @@ make_testsets.py ──> data/*.json (facelet strings)
 run_benchmark.py ── from_facelets() ──> State ──> Solver.solve() ──> SolveResult ──> results/<run>/*.csv
                                                      │                                      │
                                          uses a heuristic h(State)               analysis/*.py (pandas)
-                                         (misplaced / manhattan / pdb)          ──> tables, sanity checks,
-                                                                                    optimal labels back into data/
+                                   (misplaced / manhattan / pdb / network)      ──> tables, figures, sanity checks,
+                                                                                    labels back into data/
+learned/train.py ──> checkpoints/cube3/iter_70000.pt ──> NeuralHeuristic (batched) ──┘
 ```
 
-`run_all.sh` calls `run_benchmark.py` many times in parallel, once per (solver, heuristic, weight, depth) combination.
+`run_all.sh` calls `run_benchmark.py` many times in parallel, once per (solver, heuristic, weight, depth)
+combination. `make_tables.sh` and `analysis.make_figures` rebuild every table and figure from the saved CSVs.
 
 ### Life of one solve
 
@@ -134,7 +139,7 @@ move flips the corner-permutation parity (`_parity(state[0:8])`). As a result, a
 always has the same parity (even or odd) as its corner permutation, and so as any scramble length that produces
 it. A k-move scramble can therefore have true distance k, k−2, k−4, … but never k−1. The analysis uses this twice:
 `true_distance_table.py` counts parity violations as a sanity check, and `diagnose_true_distance.py` uses it to
-round up a proven lower bound (section 9).
+round up a proven lower bound (section 10.12).
 
 ### 2.5 Facelets (stickers)
 
@@ -178,7 +183,9 @@ Both coordinates map `SOLVED` to 0.
 ### 2.8 Neural encoding (`cube/encoding.py`)
 
 `one_hot(state)` returns a 324-dim float32 vector: 54 stickers × 6 colours, one-hot. `one_hot_batch(states)`
-returns an `(N, 324)` array. Nothing uses these yet. They are ready for the learned heuristic.
+returns an `(N, 324)` array. These are the reference definition of the network input. The training and search
+code uses its own vectorised version (`learned/puzzle.py` and `learned/torch_puzzle.py`, section 7), and
+`tests/test_learned.py` checks that it produces exactly the same vectors.
 
 ---
 
@@ -383,7 +390,121 @@ Implementation details:
 
 ---
 
-## 7. Test sets (`scripts/make_testsets.py`)
+## 7. The learned heuristic (`learned/`)
+
+This package trains a network `h_θ(s)` that estimates the distance to solved, then uses it in batched search.
+It follows DeepCubeA (Agostinelli et al. 2019), scaled down. [learned/README.md](../learned/README.md) has the
+command order and training settings. This section explains how the pieces work.
+
+Only `model.py`, `train.py`, `heuristic.py` and `torch_puzzle.py` import torch. Everything else (the puzzle,
+the search, the tests in `tests/test_learned.py`) runs without it.
+
+### 7.1 Vectorised puzzle (`puzzle.py`, `tables.py`, `torch_puzzle.py`)
+
+Training needs millions of states per minute, so the tuple simulator is too slow. `puzzle.py` holds states as
+`int8` arrays of shape `(N, D)` and applies a move to all of them at once:
+
+```
+child = (state[:, P[m]] + A[m]) mod (3 for corner twists, 2 for edge flips)
+```
+
+`P` and `A` are built from `cube.cube.MOVE_CUBES`, so the result is exactly `multiply(state, MOVE_CUBES[m])`.
+`children(states)` returns all 12 children as `(N, 12, D)`. `random_walks(n, max_len, rng)` makes scrambles with
+lengths uniform in `[1, max_len]`, and `encode(states)` gives the 324-dim one-hot input.
+
+Two puzzles share this interface:
+- `Cube3`: the 3×3, D = 40, the same layout as `cube/cube.py`.
+- `Cube2`: the 2×2 (corners only), D = 16, with only U, R, F moves so the DBL corner stays fixed. It has
+  3,674,160 states, and `cube2_bfs.py` computes the exact distance of every one (~10 s, an 88 MB table in
+  `learned/data/cube2_dist.npy`). It is the check that training works before spending GPU time on the 3×3.
+
+`tables.py` turns the moves and the sticker encoding into plain index arrays, and `torch_puzzle.py` runs the same
+gathers and modulos on the GPU. Walks, children and encodings are all generated on the device, so nothing moves
+from CPU to GPU during training. `tests/test_learned_torch.py` checks every GPU operation against the NumPy one.
+
+### 7.2 Network (`model.py`)
+
+`CostToGo` is a residual MLP: 324 → `hidden` → `width`, then `blocks` residual blocks (two linear layers with batch
+norm each), then one linear output. The final 3×3 network uses hidden 2000, width 1000 and 4 blocks.
+`pick_device("auto")` picks CUDA, then Apple MPS, then CPU. `load_checkpoint` rebuilds the network from the
+`cfg` stored in the checkpoint, so the architecture never has to be given again.
+
+### 7.3 Training (`train.py`)
+
+Approximate value iteration with a frozen target network `h'`. Each iteration:
+
+1. Sample a fresh batch of 10,000 states by random walks of length 1..30 from solved.
+2. Compute the target `y(s) = min over moves a of [1 + h'(T(s, a))]`, with `h'(solved) = 0` and `y = 0` when `s`
+   is itself solved. This is the Bellman equation for unit-cost moves.
+3. Take one Adam step on `MSE(h_θ(s), y)`. The learning rate decays by 0.9999993 each iteration.
+4. Copy `θ` into the target network (a "sync") when the mean loss of the last 100 iterations is below
+   `--sync-loss` (0.06), but no sooner than 500 and no later than `--update-every` iterations after the last sync.
+
+Targets can only grow by about one move per sync, because `h'` starts at 0 everywhere. Syncing as soon as the
+loss is low (instead of on a fixed schedule) makes early training several times faster.
+
+Every `--eval-every` iterations it logs, to `log.csv`, the error against the IDA\*-labelled validation states
+(`--val`, made by `make_val.py`): MAE, bias, the share overestimated at all, and the share overestimated by at
+least one move (`eval_over1_frac`, the error that matters most for search). It also logs the mean prediction on
+fixed walks of length 10..30. If the deep lengths stop rising, the network has stopped telling deep states apart,
+whatever the MAE says.
+
+Checkpoints go to `--out` (default `checkpoints/<puzzle>/`): `latest.pt` every 1,000 iterations and
+`iter_<n>.pt` every 10,000. `--resume` continues from `latest.pt`, including the RNG, the optimiser and the
+architecture. The final network was trained on a Colab GPU and frozen at **iteration 70,000**
+(`checkpoints/cube3/iter_70000.pt`). Its config and full log are in `results/training/`.
+
+### 7.4 Checkpoint checks (`make_val.py`, `walk_check.py`, `check_deep.py`)
+
+These are for choosing and sanity-checking a checkpoint, and they never touch the evaluation test sets:
+- `make_val.py` writes `learned/data/val_cube3.json`: 300 walks of length 1..14 from seed 3,000,017, labelled with
+  Numba IDA\*+PDB.
+- `walk_check.py` compares checkpoints by their mean prediction per walk length (seed 5,000,011).
+- `check_deep.py` compares the network with the PDB on deep walks (seed 4,000,037). The PDB never overestimates,
+  so wherever the network is *below* the PDB it is certainly underestimating.
+
+### 7.5 Using the network (`heuristic.py`)
+
+`NeuralHeuristic(checkpoint)` loads the network and exposes:
+- `batch(states)`: an `(N, D)` int8 array in, an `(N,)` float array out. This is the fast path. Outputs are
+  clamped at 0, and solved states always get 0.
+- `h(state_tuple)`: one state at a time, so the classical solvers could use it too. This is slow.
+
+It counts `calls` (states scored) and `seconds` (time inside `batch`). `run_benchmark` records both per state as
+`nn_states` and `nn_seconds`, which is how the report separates network time from search overhead.
+
+### 7.6 Batched search (`search.py`)
+
+Calling the network once per node would be far too slow, so both searches score many states per call. They are
+`Solver` subclasses, so they get the same time and node limits, `SolveResult` and solution replay as every other
+method (section 3). The heuristic can be any object with a `batch` method, so the tests use lookup tables.
+
+**`BatchWeightedAStar`** (DeepCubeA's batch-weighted A\*), `f = g + w·h`:
+- Each step pops up to `batch_size` (1000) best open nodes, generates all their children, and scores every new
+  child in **one** `batch` call.
+- With the default `goal_test="generate"` it stops as soon as a solved child appears. That is cheaper, but it gives
+  up the "check on pop" rule that Weighted A\*'s bound depends on. The bound does not hold anyway, since `h` is not
+  admissible.
+- With `batch_size=1` and `goal_test="pop"` it is ordinary Weighted A\*, the same rule as
+  `solvers/weighted_astar.py`. A test checks that this matches it. The Tier 1 "neural w = 1 batch 1" run uses
+  batch 1 to compare node counts with PDB A\* and IDA\*.
+- It has the same lazy deletion, larger-g tie-break and `max_stored` memory cap (5M states, `memory_limit`) as the
+  classical Weighted A\*.
+
+**`BeamSearch`** keeps the `width` (1000) children with the lowest `h` at each depth and drops states it has seen
+before. It is fast and uses bounded memory, but it is incomplete: `failed` means the beam ran out of new states or
+reached `max_depth = 60`. There is no bound on solution length.
+
+### 7.7 Final evaluation (`evaluate.py`)
+
+`learned.evaluate --checkpoint CK --tier T --also pdb manhattan` compares each heuristic with the true distance
+on every labelled state of a tier: mean h, MAE, the share overestimated, and the share overestimated by at least
+one move, per true distance. It writes `results/tables/heuristic_error_<tier>.csv`. Because it reads the test
+sets, it is final evaluation only, not for picking checkpoints.
+
+---
+
+## 8. Test sets and labels
 
 These are committed in `data/` and fully deterministic. The evaluation seed is `EVAL_SEED = 20261129`, and each file
 gets its own RNG seeded with a string like `"20261129-tier1-10"`. Adding a depth therefore never changes the other files.
@@ -391,30 +512,41 @@ gets its own RNG seeded with a string like `"20261129-tier1-10"`. Adding a depth
 - **Tier 1:** `data/tier1_k{6,8,10,12,14}.json`, 500 random-walk states per depth.
   ```json
   {"id": "tier1_k6_000", "scramble_depth": 6, "scramble": "F B B B L U",
-   "facelets": "BBBLULLUL...", "optimal_length": null}
+   "facelets": "BBBLULLUL...", "optimal_length": 4}
   ```
-  `optimal_length` starts as `null` and is filled in afterwards by `analysis/label_tier1.py` from the IDA\*+PDB
-  results (section 9.6). All 2,500 Tier-1 states are labeled now. The scramble depth is only an upper bound: the
-  example above has optimal length 4, because `B B B` is really just `B'`.
+  `optimal_length` is filled in by `analysis/label_tier1.py` from the IDA\*+PDB results (section 10.6). All 2,500
+  Tier-1 states are labelled. The scramble depth is only an upper bound: the example above has optimal length 4,
+  because `B B B` is really just `B'`.
 - **Tier 1b:** `data/tier1b_k{18,20,22,24}.json`, 200 random-walk states per depth, created with
   `python3 -m scripts.make_testsets --depths 18 20 22 24 --n 200 --tag tier1b`. These sit between Tier 1 and
-  fully random states, to see where each method stops coping. They are **not labeled yet**: `optimal_length` is
-  `null`. Run them with `TIER=tier1b` (section 8.2). A tag other than `tier1` skips writing Tier 2, so this
-  command never overwrites `tier2.json`.
-- **Tier 2:** `data/tier2.json`, 100 uniformly random states, with `kociemba_qtm: null` as a placeholder for reference lengths.
+  fully random states, to see where each method stops coping. Only the states IDA\*+PDB solved within 300 s are
+  labelled: 53, 20, 15 and 4 of 200. The rest stay `null`. A tag other than `tier1` skips writing Tier 2, so this
+  command never overwrites `tier2.json`. The reported Tier 1b runs use the first 100 states per depth.
+- **Tier 2:** `data/tier2.json`, 100 uniformly random states. `analysis/label_tier2.py` adds Kociemba two-phase
+  references: `kociemba_solution`, `kociemba_htm`, `kociemba_qtm` and `kociemba_s` (solve time). Each Kociemba
+  solution is replayed on our simulator before it is stored. These are **reference lengths, not optimal**. Kociemba
+  minimises half turns (HTM), so it is compared with our solutions in both metrics (section 10.9). `--tighten N`
+  keeps re-solving with a lower `max_depth` to find shorter solutions, down to N HTM.
+- **Dev set:** `data/dev_random.json`, 30 random states with Kociemba references, used to choose the neural search
+  settings (weight, batch size, beam width) with `learned/quick_search_test.py`. Doing that on Tier 2 would tune
+  on the test set.
 
-**Any training data for the neural net must use a different seed, and should be checked for overlap with these files.**
+The learned code uses its own seeds: training 1,000,003, training evaluation 2,000,003, validation 3,000,017, and
+the checkpoint checks 4,000,037 and 5,000,011. None of them overlap the evaluation seed.
 
 ---
 
-## 8. Running benchmarks
+## 9. Running benchmarks
 
-### 8.1 `scripts/run_benchmark.py` (one configuration)
+### 9.1 `scripts/run_benchmark.py` (one configuration)
 
 1. It loads the test-set JSON and keeps the first `--limit` items.
 2. `build(args)` constructs the solver and heuristic from `--solver`/`--heuristic`/`--weight`. It rejects
-   combinations that don't exist, such as `pdb+manhattan` outside Numba.
-3. `warm_up()` solves one easy 4-move state, so Numba compilation and PDB loading don't count toward instance #1.
+   combinations that don't exist, such as `pdb+manhattan` outside Numba. For `neural_wastar` and `neural_beam` it
+   loads `NeuralHeuristic(--checkpoint)` and builds `BatchWeightedAStar` or `BeamSearch`. `--heuristic` is ignored
+   for those, and torch is only imported then.
+3. `warm_up()` solves one easy 4-move state, so Numba compilation, PDB loading and moving the network to the GPU
+   don't count toward instance #1.
 4. For each instance, it calls `from_facelets` and then `solver.solve()`, and **appends** a row to the `--out` CSV,
    flushing after every row so a killed run keeps the rows it finished.
 
@@ -425,10 +557,15 @@ run_id, solver, heuristic, weight, instance, scramble_depth, status, verified, l
 optimal_length, nodes_expanded, time_s, peak_mem_bytes, solution
 ```
 
+Neural runs add `checkpoint, batch_size, beam_width, nn_states, nn_seconds`. Their `solver` is `batch_wastar` or
+`beam` and their `heuristic` is `neural`. Because the columns differ, classical and neural runs need separate
+files. `run_benchmark` reads the header of an existing `--out` file and stops if it doesn't match, rather than
+appending shifted values.
+
 `run_id` is a timestamp, which lets you tell runs apart in an appended file. `length` and `solution` are blank
 unless the instance was solved and verified.
 
-### 8.2 `scripts/run_all.sh` (the whole experiment)
+### 9.2 `scripts/run_all.sh` (the classical grid)
 
 ```bash
 bash scripts/run_all.sh test     # -> results/selftest/   (must pass before "full")
@@ -436,10 +573,12 @@ bash scripts/run_all.sh pilot    # -> results/pilot/      (20 states/job, to est
 bash scripts/run_all.sh full     # -> results/full/       (500 / 100 states/job)
 ```
 
-- **Checks:** it refuses to run unless all three `pdb/*.npy` files exist.
+- **Checks:** it refuses to run unless all three `pdb/*.npy` files exist, and unless each requested
+  `data/${TIER}_k$k.json` exists.
 - **test mode** runs (1) the unit tests, (2) the Numba-vs-Python IDA\* equality check, and (3) a 3-state run of
   IDA\*+PDB at k = 6/10/14 and WA\*+PDB w=2 at k = 8. It then writes `results/selftest/PASSED`.
-- **pilot/full mode** writes a job list (`$OUT/jobs.txt`) with one line per CSV:
+- **pilot/full mode** writes one line per CSV into two job lists, `$OUT/jobs.txt` (IDA\*) and
+  `$OUT/jobs_wastar.txt` (Weighted A\*):
 
   | jobs | depths | states (full) |
   |------|--------|---------------|
@@ -448,82 +587,142 @@ bash scripts/run_all.sh full     # -> results/full/       (500 / 100 states/job)
   | IDA\* (Numba) + Manhattan | 6, 8, 10, 12 | 100 |
   | WA\* + Manhattan, w ∈ {1, 2, 5} | 6, 8, 10, 12 | 100 |
 
-  That is 46 jobs, all with a **300 s limit per state**. The deepest jobs are queued first so the longest ones start early.
-- It warms up the Numba cache once, then runs the jobs with `xargs -P $JOBS`. `$JOBS` defaults to the Mac's
-  performance-core count. BLAS/Numba threads are pinned to 1 so processes don't fight over cores.
+  That is 46 jobs, all with a **300 s limit per state**.
+- **Two pools.** A Weighted A\* job can hold 5M states (~4 GB), and an IDA\* job needs almost nothing. The two
+  lists run at the same time with `xargs -P`, and the Weighted A\* pool is capped at `WJOBS` (default: as many
+  4 GB jobs as fit in 70% of RAM). The remaining `JOBS` (default: the Mac's performance-core count) go to IDA\*.
+  BLAS/Numba threads are pinned to 1 so processes don't fight over cores. Numba is warmed up once before the pools
+  start.
 - Each finished job leaves `$OUT/logs/<name>.done`. **Re-running skips finished jobs**, so after a crash you can
-  just run it again. Per-job output is in `$OUT/logs/<name>.log`.
+  just run it again. An unfinished job restarts with a fresh CSV. Per-job output is in `$OUT/logs/<name>.log`.
 
 Output is one CSV per job: `results/full/ida_pdb_k14.csv`, `results/full/wastar_pdb_w2_k8.csv`, and so on.
 
-**Overriding the grid.** Three environment variables change what pilot/full mode runs:
+**Overriding the grid.** Environment variables change what pilot/full mode runs:
 
 | variable  | default          | effect |
 |-----------|------------------|--------|
 | `TIER`    | `tier1`          | which test-set prefix to read (`data/${TIER}_k$k.json`). Any value other than `tier1` writes to `results/${TIER}_$MODE/` so it never mixes with the Tier-1 results |
 | `DEPTHS`  | `14 12 10 8 6`   | which depths to run, in this order (deepest first) |
 | `WEIGHTS` | `1 1.5 2 3 5`    | WA\*+PDB weights. The Manhattan weights stay fixed at 1, 2, 5 |
+| `N`       | mode default     | states per job, always capped at the test-set size |
+| `WJOBS`   | from RAM         | Weighted A\* jobs at once |
 
-For example, `TIER=tier1b DEPTHS="24" WEIGHTS="1 1.25 1.5" bash scripts/run_all.sh pilot` produced
-`results/tier1b_pilot/`. The Manhattan jobs only run when k ≤ 12, so a tier1b run contains only PDB jobs. Full
-mode asks for 500 states, and `--limit` just takes every state when the file has fewer (tier1b has 200).
+The Manhattan jobs only run when k ≤ 12, so a tier1b run contains only PDB jobs. The Tier 1b runs were made in
+several passes (pilot, full, and a stopped k = 22/24 run, all now in `results/archive/`). `results/tier1b/` holds
+the first 100 states per depth from those passes, and `results/tier1b/SOURCES.txt` says which pass each file came
+from. That consolidated folder is what every Tier 1b analysis reads.
 
-`scripts/timing_reps.sh` is a companion script. In the parallel run, jobs compete for memory bandwidth and
-caches, so the wall times are a bit noisy. This script re-runs a subset **one job at a time**, 5 times:
-IDA\*+PDB, and WA\*+PDB with w = 1, 2, 5, at k = 6, 10, 14, on the first 20 states. Output goes to
-`results/timing/rep{1..5}/`. Each rep deletes its CSVs before writing, so re-running a rep replaces it instead of
-appending. Use these runs for timing claims and the full run for node counts and solve rates.
+### 9.3 Neural and Tier 2 runs
 
-### 8.3 `scripts/record_env.sh` (for the report)
+These were run one at a time with `run_benchmark` directly, not with `run_all.sh`: the network uses the GPU, and
+they were kept serial so their times aren't affected by other jobs (an earlier Tier 2 run made while other jobs
+were running is in `results/archive/tier2_neural_contended/`; its median times were 4–7% higher).
+All used `checkpoints/cube3/iter_70000.pt`, the first 100 states per depth, and `--time-limit 300`:
 
-This script writes `results/ENVIRONMENT.txt`, which records the date, Mac model, CPU, performance/total cores,
-RAM, macOS and Python versions, numpy/pandas/numba versions, the git commit, and how many files were uncommitted.
-It also records the experiment constants (`time_limit_s: 300`, `max_stored: 5000000`). It also runs
+| folder | runs |
+|--------|------|
+| `results/tier1_neural/` | BWA\* w = 1.5 and 2 (batch 1000), beam 1000, and BWA\* w = 1 batch 1 (for node counts) |
+| `results/tier1b_neural/` | BWA\* w = 1.5 and 2, beam 1000 |
+| `results/tier2/` | IDA\*+PDB, WA\*+PDB w = 5 and 10, BWA\* w = 1.5 and 2, beam 1000 |
+
+`results/neural_dev/` holds the exploratory `quick_search_test.py` runs used to choose these settings. They are
+not final results.
+
+### 9.4 Timing, memory and environment
+
+`scripts/timing_reps.sh`: in the parallel run, jobs compete for memory bandwidth and caches, so the wall times are
+a bit noisy. This script re-runs a subset **one job at a time**, 5 times: IDA\*+PDB, and WA\*+PDB with w = 1, 2, 5,
+at k = 6, 10, 14, on the first 20 states. Output goes to `results/timing/rep{1..5}/`. Each rep deletes its CSVs
+before writing, so re-running a rep replaces it instead of appending. Use these runs for timing claims and the
+full run for node counts and solve rates.
+
+`scripts/memory_subset.sh` runs the same subset once with `--track-memory` and writes `results/memory/` plus a
+`summary.csv` of peak MB per configuration. Use it only for memory: tracemalloc slows search 2× or more. For
+Weighted A\*, tracemalloc sees the open and closed lists, so it measures the real growth. The Numba IDA\* allocates
+outside Python, so its number is close to 0. That is fine, since IDA\* only needs O(depth) memory; the PDBs are a
+one-time cost, logged in `results/pdb_build.log`.
+
+`scripts/record_env.sh` writes `results/ENVIRONMENT.txt`, which records the date, Mac model, CPU, performance/total
+cores, RAM, macOS and Python versions, numpy/pandas/numba versions, the git commit, and how many files were
+uncommitted. It also records the experiment constants (`time_limit_s: 300`, `max_stored: 5000000`). It also runs
 `pip freeze > results/requirements-frozen.txt`. It uses `sysctl` and `sw_vers`, so it only works on macOS. The
-`parallel_jobs` line is a placeholder, so fill in the `JOBS` value you actually used.
+`parallel_jobs` line is a placeholder, so fill in the `JOBS`/`WJOBS` values you actually used.
+
+### 9.5 `scripts/make_tables.sh` (rebuild every table)
+
+This runs no searches. It reads the saved CSVs and writes every table the report uses, in five steps:
+
+1. `check_results` on Tier 1, Tier 1b, Tier 2 and both neural folders (every count should be 0).
+2. Classical: true distances, `wastar_summary`, `coverage_vs_astar` on Tier 1 and Tier 1b, `wastar_vs_ida`.
+3. `timing_summary`.
+4. `neural_summary` for Tier 1 and Tier 1b, and `tier2_summary`.
+5. `learned.evaluate` on Tier 1 and Tier 1b and `path_diagnostic` on `tier1_k14_013`. This step needs torch and the
+   checkpoint (`CK=...` overrides the path) and is skipped without them.
+
+Save its output with `| tee results/tables/make_tables.log`. Then `python3 -m analysis.make_figures` makes the figures.
 
 ---
 
-## 9. Analysis (`analysis/`)
+## 10. Analysis (`analysis/`)
 
 All of these use pandas. Run them as modules from the repo root (`python3 -m analysis.<name>`) so that
-`from analysis.results_lib import ...` resolves. The folder argument defaults to `results/full`.
+`from analysis.results_lib import ...` resolves. Where a script takes `--tier`, the default result folders come
+from `results_lib.DEFAULT_FOLDERS` (`tier1` → `results/full`, `tier1b` → `results/tier1b`), and `--folders`
+overrides them.
 
 | script | input | output |
 |--------|-------|--------|
-| `check_results` | `results/full` + `data/tier1_k*.json` + `pdb/` | printed counts (all should be 0) |
-| `wastar_summary` | `results/full` | `results/wastar_summary.csv` |
-| `coverage_vs_astar [FOLDER] [--detail]` | any results folder | `results/tables/coverage_<folder>.csv` |
+| `check_results [--tier T] [--folders ...]` | result folders + `data/<T>_k*.json` + `pdb/` | printed counts (all should be 0) |
 | `true_distance_table [--tier T]` | `data/<T>_k*.json` labels | `results/tables/true_distance_<T>.csv` + `_summary.csv` |
-| `label_tier1` | `results/full` | rewrites `data/tier1_k*.json` (backups in `*.json.bak`) |
+| `wastar_summary` | `results/full` | `results/tables/wastar_summary.csv` |
+| `coverage_vs_astar [FOLDER] [--detail]` | any results folder | `results/tables/coverage_<folder>.csv` |
+| `wastar_vs_ida FOLDER [--weights ...]` | any results folder | printed crosstabs |
+| `timing_summary` | `results/timing/rep*` + `results/full` | `results/timing/summary.csv`, `same_states.csv` |
+| `neural_summary --tier T` | classical folder + `results/<T>_neural` | `results/tables/<T>_neural_{solved,optimal,failures,time,nodes}.csv` |
+| `tier2_summary` | `results/tier2` + `data/tier2.json` | `results/tables/tier2_{summary,vs_optimal,vs_w10}.csv` |
+| `path_diagnostic --instance ID` | IDA\* solution + network + `pdb/` | `results/tables/path_<id>.csv` |
+| `make_figures [--only ...]` | results + `results/tables/` | `results/figures/*.png`, `*.pdf` |
+| `label_tier1 [--tier T] [--folders ...]` | result folders | rewrites `data/<T>_k*.json` |
+| `label_tier2 [--tighten N] [--path FILE]` | `kociemba` | rewrites `data/tier2.json` (or `FILE`) |
 | `diagnosis.diagnose_wastar [FOLDER]` | results folder + `pdb/` | printed curves + `results/diagnose_<id>.png` |
 | `diagnosis.diagnose_true_distance` | one instance + `pdb/` | `results/diagnostics/diag_<id>_w<w>.csv` |
 
-### 9.1 `results_lib.py` (shared helpers)
+### 10.1 `results_lib.py` (shared helpers)
 
 - `KEY = ["solver", "heuristic", "weight", "instance"]` identifies one (configuration, state) pair.
-- `load(folder="results/full", dedupe=True)` concatenates every CSV in the folder and blanks `weight` for non-WA\*
-  rows (older IDA\* rows stored a weight). With `dedupe=True` it sorts by `run_id` and drops duplicates on `KEY`,
-  keeping the last, so a re-run instance replaces the old row. An empty folder raises a pandas error
-  (`No objects to concatenate`).
+  `key_cols(df)` adds `checkpoint`, `batch_size` and `beam_width` when the frame has them, so neural runs with
+  different settings stay apart.
+- `load(folders="results/full", dedupe=True)` takes one folder or a list, concatenates every CSV, and skips empty
+  CSVs with a warning. It blanks `weight` for everything except classical and neural Weighted A\*. With
+  `dedupe=True` it sorts by `run_id` and drops duplicates on `key_cols`, keeping the last, so a re-run instance
+  replaces the old row. It exits with a message if no CSV has data.
 - `optimal(df)` returns a Series named `opt`, mapping `instance -> true optimal length`, from verified,
   solved IDA\*+PDB rows (Python or Numba). This is the ground truth that every other script compares against.
+- `method_label(df)` gives one readable name per configuration, such as `weighted_astar pdb w=2` or
+  `batch_wastar neural w=2 batch=1000`. Every summary table and figure uses these names.
+- `metric_lengths(solution)` returns the (QTM, HTM) length of a move string. It first merges consecutive moves on
+  the same axis (they commute, so `R L R` = `R2 L`), so a solution isn't charged for moves that cancel.
 
-### 9.2 `check_results.py` (sanity report)
+### 10.2 `check_results.py` (sanity report)
 
-It prints six counts:
-1. **duplicate rows**, measured *before* deduping. This only shows how many instances were re-run, not a bug.
+It prints these counts for the chosen tier and folders:
+1. **duplicate rows within a folder**, measured *before* deduping. This only shows how many instances were
+   re-run, not a bug.
 2. **solved but not verified**: a solver claimed success, but the replay didn't reach `SOLVED`.
 3. **w=1 not optimal**: plain A\* must match the IDA\* length exactly.
 4. **bound violations**: a WA\* solution longer than `w × optimal`.
 5. **IDA\* Manhattan vs PDB length mismatches**: two optimal solvers that disagree.
-6. **heuristic above optimal**: it recomputes `manhattan(s)` and the PDB value for every labeled Tier-1 state
-   and counts the cases where either is greater than the optimal length (an admissibility violation).
+6. **heuristic above optimal**: it recomputes `manhattan(s)` and the PDB value for every state with a known
+   optimum and counts the cases where either is greater (an admissibility violation).
+7. **parity violations**: optimal length and scramble depth differ in parity (section 2.4).
+8. **JSON labels that disagree with results**: `optimal_length` in `data/` doesn't match `optimal()`.
 
-**Counts 2–6 must be 0.** A non-zero value means there's a bug. On the current `results/full` all six are 0,
-over 2,500 labeled states.
+**Counts 2–8 must be 0.** A non-zero value means there's a bug. All are 0 on Tier 1 (2,500 states with known
+optimum), Tier 1b (81), Tier 2 and both neural folders; see `results/tables/make_tables.log`. Checks 3–6 only
+apply where the folder has IDA\*+PDB and classical WA\* rows, so on the neural folders they check nothing.
 
-### 9.3 `wastar_summary.py`
+### 10.3 `wastar_summary.py`
 
 This script joins every WA\* row to `optimal()` and groups by (heuristic, scramble depth, weight). For each group it reports:
 - `n_solved`
@@ -532,13 +731,13 @@ This script joins every WA\* row to `optimal()` and groups by (heuristic, scramb
 - `mean_gap`: mean of `length / optimal`. 1.0 means every solution was optimal.
 - one column per status (`solved`, `timeout`, `memory_limit`, …): the fraction of all runs in the group.
 
-It writes the table to `results/wastar_summary.csv`.
+It writes the table to `results/tables/wastar_summary.csv`. It runs on import and always reads `results/full`.
 
-### 9.4 `coverage_vs_astar.py`
+### 10.4 `coverage_vs_astar.py` and `wastar_vs_ida.py`
 
-This script asks: *does a higher weight ever solve a state that A\* (w = 1) couldn't?* For each (heuristic,
-depth), it pivots the statuses into an instance × weight table, then compares each w > 1 against w = 1 on the
-states run at both weights:
+`coverage_vs_astar` asks: *does a higher weight ever solve a state that A\* (w = 1) couldn't?* For each
+(heuristic, depth), it pivots the statuses into an instance × weight table, then compares each w > 1 against
+w = 1 on the states run at both weights:
 
 | cell | meaning |
 |------|---------|
@@ -550,7 +749,11 @@ It prints the table and the total `gained`. With `--detail` it also prints the f
 (for example how many `memory_limit` at w = 1 became `solved` at w = 5). The table is saved to
 `results/tables/coverage_<folder name>.csv`.
 
-### 9.5 `true_distance_table.py`
+`wastar_vs_ida FOLDER` crosses each weight's statuses with IDA\*'s per state, lists the states Weighted A\*
+solved but IDA\* didn't (with `length / k`), and summarises solution length by depth and weight. This is the
+Tier 1b question: past where IDA\* times out, does a high weight still find *some* solution, and how long is it?
+
+### 10.5 `true_distance_table.py`
 
 This script reads the `optimal_length` labels straight from `data/<tier>_k*.json`, with no results CSVs needed,
 and prints:
@@ -558,19 +761,84 @@ and prints:
 - per depth: the mean true distance, the fraction of states that are shorter than k, and how many are unlabeled
 - **parity violations**: states whose distance and k differ in parity. By section 2.4 this must be 0.
 
-Run `label_tier1` first. For `--tier tier1b` the states are unlabeled for now, so the script will report them as unlabeled.
+For Tier 1b, only the states IDA\* solved are labelled, so its distribution is biased toward the easier states.
 
-### 9.6 `label_tier1.py`
+### 10.6 `label_tier1.py` and `label_tier2.py`
 
-This script writes `optimal()` back into `optimal_length` in each `data/tier1_k*.json`, after copying each
-original to `*.json.bak`. It has already been run: all 2,500 Tier-1 states are labeled, and that is the current
-uncommitted change to `data/`. Re-run it only if the IDA\* results change. It runs as soon as it is imported
-(no `main()`) and always reads `results/full`. It only touches `tier1_k*` files, not `tier1b`.
+`label_tier1 [--tier T] [--folders ...]` writes `optimal()` into `optimal_length` in each `data/<T>_k*.json`.
+Unsolved states stay `null`. It writes no backup (git has the originals), and it stops if an existing label
+disagrees with the results. Both Tier 1 and Tier 1b are labelled already, so re-run it only if the IDA\* results
+change.
 
-### 9.7 Diagnosis: why does Weighted A\* hit the memory limit? (`analysis/diagnosis/`)
+`label_tier2` runs Kociemba on each state, replays the solution on our simulator, and stores its HTM and QTM
+lengths (section 8). `--path data/dev_random.json` labels the dev set the same way.
+
+### 10.7 `timing_summary.py`
+
+This reads the five serial repeats. For each configuration it uses only the states solved in every repeat and
+reports `median_s` (median over states of each state's median time), `rep_spread` (how far the per-repeat medians
+moved), `state_cv` (how reproducible a single solve is) and `vs_full` (how much slower the same states were in
+the parallel `results/full` run). It saves `results/timing/summary.csv`.
+
+`same_states()` then compares the Weighted A\* weights **on exactly the same states**: per depth, the states every
+weight solved in every repeat. That matters because a higher weight solves different states, so comparing each
+weight's median over its own solved states would mix easy and hard states. It also lists how many runs failed and
+why, and `vs_w1`, the time relative to w = 1. It saves `results/timing/same_states.csv`.
+
+### 10.8 `neural_summary.py`
+
+`--tier tier1|tier1b` puts the neural runs next to the classical ones, restricted to the states the neural runs
+used (the first 100 per depth). The optimal length comes from `optimal()`, falling back to the JSON label. It
+saves `results/tables/<tier>_neural_*.csv`:
+- `solved`: states solved per method and depth
+- `optimal`: neural only, the share of solved states with an optimal length, and the mean and max gap. For
+  Tier 1b this covers only the states with a known optimum, i.e. the easier ones.
+- `failures`: neural failures by cause (`memory_limit`, `timeout`, or `failed` = the beam found nothing)
+- `time`: neural median seconds per solved state
+- `nodes` (Tier 1 only): median nodes expanded by neural A\* (w = 1, batch 1), PDB A\* and IDA\* on the states all
+  three solved, which shows how much the network's guidance saves over the PDB
+
+### 10.9 `tier2_summary.py`
+
+Tier 2 has no optimal lengths, so every method is compared with Kociemba. Lengths are recomputed with
+`metric_lengths` in both QTM and HTM, since Kociemba keeps its solutions short in half turns. Each method's
+comparison only uses the states *it* solved, against Kociemba on those same states, so medians of different
+methods cover different states and aren't compared with each other. It saves:
+- `tier2_summary.csv`: per method, solved, failures by cause, median lengths and ratio to Kociemba in both
+  metrics, how many solutions were shorter / equal / longer than Kociemba's, median time, and `nn_share` (the
+  share of time spent in the network)
+- `tier2_vs_optimal.csv`: neural lengths on the few states IDA\* solved optimally
+- `tier2_vs_w10.csv`: neural vs WA\* w = 10 on the states both solved
+
+### 10.10 `path_diagnostic.py`
+
+`--instance ID` takes the verified IDA\*+PDB solution for that state (from `results/full`, `results/tier1b` or
+`results/tier2`), walks it move by move, and at each state prints the true remaining distance, the network's
+prediction and the PDB's. A network value more than half a move above the truth is marked `OVER`. An overestimate
+on the optimal path makes A\* prefer other paths, which is how an inadmissible heuristic loses optimality.
+It saves `results/tables/path_<id>.csv`. The report uses `tier1_k14_013`.
+
+### 10.11 `make_figures.py`
+
+Every figure in the report, from saved results and the tables above, as PNG and PDF in `results/figures/`.
+`--only NAME ...` makes a subset. A figure whose inputs are missing is skipped with a message. Each method has one
+fixed colour, marker and label (`STYLE`), keyed by `method_label`, so it looks the same in every figure.
+
+| name | shows |
+|------|-------|
+| `solve_rate` | share solved vs depth across Tier 1 → Tier 1b → Tier 2, every method (the main figure) |
+| `nodes` | median nodes expanded vs depth on Tier 1: neural A\*, PDB A\*, IDA\* |
+| `heuristic` | predicted vs true distance for the network, PDB and Manhattan; network overestimates |
+| `tier2_tradeoff` | Tier 2 solution length vs time per method, QTM and HTM, with Kociemba's line |
+| `weights` | Weighted A\* on Tier 1: solve rate, length / optimal, and same-state time vs w |
+| `optimality` | neural: share of solved states with an optimal solution, by depth |
+| `learning_curve` | training loss, evaluation error and target values vs iteration (70,000 marked) |
+| `path` | heuristic values along the optimal solution of `tier1_k14_013` |
+
+### 10.12 Diagnosis: why does Weighted A\* hit the memory limit? (`analysis/diagnosis/`)
 
 At higher weights, WA\* sometimes reports `memory_limit` on states that plain A\* solves. These two scripts
-look at what goes wrong.
+look at what goes wrong. Unlike everything above, they run new searches.
 
 **`diagnose_wastar.py [FOLDER]`** picks the first PDB instance that was `solved` at w = 1 but hit
 `memory_limit` at w = 5. It reruns WA\* at both weights with `max_stored = 2,000,000`. It wraps the PDB heuristic
@@ -599,18 +867,18 @@ the states WA\* considers promising are actually close to solved:
    - `killed` means the hard timeout fired, and `crashed` means the child process returned nothing.
 
 The CSV columns are `h, generated, true_distance, proven_at_least, status, nodes_expanded, seconds`. The
-existing run on `tier1_k12_000` at w = 5 (`results/diag_tier1_k12_000_w5.csv`, from an older version of the
-script that wrote to `results/` and had no `proven_at_least` column) shows the pattern this tool was built to
-catch. The states WA\* found at h = 9, 8, 7 have true distances 12, 14, 16, and the ones at h ≤ 6 didn't finish
-within 300 s. The PDB value keeps falling while the true distance *rises*. A low PDB value is not the same as
-being close to solved, so a high weight pulls WA\* toward states that are further from the goal.
+run on `tier1_k12_000` at w = 5 (`results/diagnostics/diag_tier1_k12_000_w5.csv`, from an older version of the
+script without the `proven_at_least` column) shows the pattern this tool was
+built to catch. The states WA\* found at h = 9, 8, 7 have true distances 12, 14, 16, and the ones at h ≤ 6 didn't
+finish within 300 s. The PDB value keeps falling while the true distance *rises*. A low PDB value is not the same
+as being close to solved, so a high weight pulls WA\* toward states that are further from the goal.
 
 ---
 
-## 10. Tests
+## 11. Tests
 
 ```bash
-python3 -m unittest discover -s tests -t .     # 22 tests, ~15 s
+python3 -m unittest discover -s tests -t .     # 35 tests, ~15 s
 ```
 
 **`tests/test_cube.py`** checks the simulator:
@@ -629,11 +897,22 @@ python3 -m unittest discover -s tests -t .     # 22 tests, ~15 s
 - the heuristic never exceeds the BFS distance (admissibility)
 - a node limit produces `status == "node_limit"`
 
+**`tests/test_learned.py`** checks the learned code without torch:
+- the vectorised `Cube3` children match the tuple simulator, and `apply` matches `children`
+- the encoding matches `cube/encoding.py`, random walks are valid, and `Cube2` is the corner part of `Cube3`
+- batch WA\* with batch size 1 and pop-time goal test is optimal, like classical WA\*; batched solves replay
+  correctly; beam search solves shallow states; the memory cap raises `memory_limit`
+- with the exact 2×2 table as a perfect heuristic, the search finds optimal solutions. This and the 2×2 table
+  check are the 2 tests that skip until you run `python3 -m learned.cube2_bfs`.
+
+**`tests/test_learned_torch.py`** (skipped without torch) checks that the GPU children, apply, encoding and random
+walks match the NumPy puzzle.
+
 `run_all.sh test` adds the Numba-vs-Python IDA\* equivalence check, which needs the PDB files.
 
 ---
 
-## 11. Extending the code
+## 12. Extending the code
 
 **A new solver:** subclass `Solver`, set `name`, implement `_search(start)`, and call `self._tick()` once per
 expansion. Return a move list or `None`. Don't verify the solution yourself, since `solve()` does that. Then add a
@@ -643,45 +922,51 @@ expansion. Return a move list or `None`. Don't verify the solution yourself, sin
 automatically becomes a `--heuristic` option for `ida` and `wastar`. To make it available to `ida_numba` too, it
 needs an `@njit` version and a flag in `_heuristic`.
 
-**The learned heuristic (planned):**
-- Inputs: `cube.encoding.one_hot` / `one_hot_batch` (324-dim).
-- Training data: random walks generated with a **seed other than 20261129**, labelled by scramble depth or, better,
-  by IDA\*+PDB distances.
-- It won't be admissible, so pair it with Weighted A\* or a batched best-first search and report solution length
-  against optimal. Calling a network once per node is slow, so batching the children's evaluations matters.
+**A new batched heuristic:** any object with `batch(states: (N, 40) int8) -> (N,)` works with
+`BatchWeightedAStar` and `BeamSearch` (section 7.6). To run it from `run_benchmark`, load it in the
+`NEURAL_SOLVERS` branch of `build()`, and keep `nn_states`/`nn_seconds` meaningful by giving it `calls` and
+`seconds` counters like `NeuralHeuristic`.
 
-**Tier-2 reference lengths:** `kociemba.solve(to_facelets(state))` returns half-turn notation. Convert to QTM by
-counting each `X2` as 2, and store the result in `kociemba_qtm`.
+**A different network:** change `--hidden`/`--width`/`--blocks` in `learned.train`. The size is stored in the
+checkpoint, so `NeuralHeuristic` and `--resume` pick it up automatically. Train into a new `--out` folder. Choose
+checkpoints with `val_cube3.json`, `walk_check` and `check_deep`, never with the evaluation test sets.
 
-**New analysis:** put it in `analysis/`, start from `analysis.results_lib.load()` and `optimal()`, and join on
-`instance`, the way `wastar_summary.py` does. Rows from runs that happened before `label_tier1.py` was run have
-an empty `optimal_length` column in their CSV, so use `optimal()` rather than that column. Write tables to
-`results/tables/`, and run the script with `python3 -m analysis.<name>`.
-
-**Labeling tier1b:** `label_tier1.py` hard-codes both `results/full` and the `data/tier1_k*.json` glob. To label
-tier1b, first run IDA\*+PDB on it (`TIER=tier1b bash scripts/run_all.sh full` writes to `results/tier1b_full/`).
-Then change those two strings in `label_tier1.py`, or give it arguments for them. Expect some deep states to time
-out at 300 s and stay unlabeled.
+**New analysis:** put it in `analysis/`, start from `analysis.results_lib.load()`, `optimal()` and
+`method_label()`, and join on `instance`, the way `wastar_summary.py` does. Rows from runs that happened before
+labelling have an empty `optimal_length` column in their CSV, so use `optimal()` (or the JSON labels) rather than
+that column. Write tables to `results/tables/`, add the script to `scripts/make_tables.sh`, and run it with
+`python3 -m analysis.<name>`.
 
 ---
 
-## 12. Gotchas
+## 13. Gotchas
 
-- **QTM, not HTM.** `R2` is 2 moves everywhere: in parsing, in solution lengths, and in Kociemba conversion.
+- **QTM, not HTM.** `R2` is 2 moves everywhere: in parsing, in solution lengths, and in Kociemba conversion. Only
+  the Tier 2 tables also report HTM, via `metric_lengths`.
 - **Scramble depth ≠ optimal depth.** Use `optimal_length` in the test sets, or `results_lib.optimal()`.
+- **Tier 1b labels are partial.** Only states IDA\* finished in 300 s have `optimal_length`, so anything
+  restricted to labelled Tier 1b states is about the easier states at that depth.
+- **Tier 2 Kociemba lengths are references, not optimal.** Shorter than Kociemba in QTM is possible and common.
+- **Classical and neural runs need separate CSVs.** Neural rows have five extra columns, and `run_benchmark`
+  refuses to mix them.
+- **Run neural jobs on an otherwise idle machine.** The reported neural times come from serial runs; the earlier
+  contended Tier 2 run (`results/archive/tier2_neural_contended/`) had 4–7% higher median times.
 - **Parallel-run wall times are noisy.** Use `results/timing/` for timing and `results/full/` for node counts.
 - **Only `verified` solutions count.** `SolveResult.solved` already checks this.
+- **Neural BWA\* has no w-bound.** The network is not admissible, and the default goal test is at generation time.
+  Report its lengths against the optimum, not against `w ×` optimal.
 - **`--heuristic pdb` with `--solver ida`** works but is much slower than `ida_numba`. Use `ida` only for checking.
 - **WA\* uses the Python PDB lookup** (memory-mapped), so its time per node is higher than IDA\*-Numba's. Compare
   node counts as well as wall time.
-- **`--track-memory`** slows search by 2× or more. Use it on a subset only.
+- **`--track-memory`** slows search by 2× or more. Use it on a subset only (`scripts/memory_subset.sh`).
 - **The time limit is checked every 1024 nodes** in Python solvers and every 1M nodes in Numba IDA\*, so runs can
-  overshoot the limit slightly.
-- **`pdb/` and `results/` aren't in git.** Rebuild the PDBs with `python3 -m solvers.pdb`. The CSVs live only on
-  the machine that ran them, so share them separately.
-- **Analysis lives in `analysis/`, not `scripts/`.** Old commands like `python3 -m scripts.check_results` no
-  longer work. Use `python3 -m analysis.check_results`.
-- **`check_results`, `wastar_summary` and `label_tier1` run on import** and always read `results/full`. Only
-  `coverage_vs_astar` and `diagnose_wastar` take a folder argument.
-- **`data/*.json.bak`** are backups made by `label_tier1.py`, holding the unlabeled originals. They are git-ignored
-  and aren't needed once the labeled files are committed.
+  overshoot the limit slightly. A neural batch step counts as `batch_size` nodes.
+- **`pdb/` and `checkpoints/` aren't in git.** Rebuild the PDBs with `python3 -m solvers.pdb`. The checkpoint has
+  to be copied from whoever trained it. The result folders, `archive/`, `neural_dev/`, `diagnostics/` and the top-level
+  `results/*.txt` / `*.log` *are* committed (see the README). Per-job logs, `.done` markers, `jobs.txt`,
+  `figures/`, `selftest/`, `pilot/` and ad-hoc `results/results.csv` files are not.
+- **Analysis lives in `analysis/`, not `scripts/`.** Use `python3 -m analysis.check_results`, not `scripts.check_results`.
+- **`wastar_summary` runs on import** and always reads `results/full`. The other analysis scripts have a `main()`
+  and take `--tier`/`--folders` or a folder argument.
+- **`results/tier1b/` is a consolidated copy.** `SOURCES.txt` mentions `scripts/consolidate_tier1b.py`, which is
+  not in the repo; the source runs are in `results/archive/` (committed). Don't write new runs into `results/tier1b/`.

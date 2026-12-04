@@ -4,7 +4,7 @@ On every labeled state of a tier (optimal_length filled in by analysis.label_tie
 reports, per true distance: mean h, mean absolute error, and how often h
 overestimates (> 0 means not admissible on that state).
 
-    python3 -m learned.evaluate --checkpoint checkpoints/cube3/latest.pt
+    python3 -m learned.evaluate --checkpoint checkpoints/cube3/iter_70000.pt
     python3 -m learned.evaluate --checkpoint ... --tier tier1 --also pdb manhattan
 
 Saves results/tables/heuristic_error_<tier>.csv. This is final evaluation:

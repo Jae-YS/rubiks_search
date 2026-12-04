@@ -1,0 +1,9 @@
+method,18,20,22,24
+batch_wastar neural w=1.5 batch=1000,97,91,84,78
+batch_wastar neural w=2 batch=1000,100,100,100,100
+beam neural width=1000,99,100,99,99
+ida_star_numba pdb,53,20,7,1
+weighted_astar pdb w=1,23,8,1,1
+weighted_astar pdb w=10,17,10,11,11
+weighted_astar pdb w=2,23,12,1,1
+weighted_astar pdb w=5,13,9,7,8

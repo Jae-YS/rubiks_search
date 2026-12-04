@@ -4,7 +4,7 @@ For random walks of exactly L moves (L = 10, 14, ..., 30), compares the
 network's prediction with the PDB value. The PDB never overestimates, so
 wherever the network is BELOW the PDB it is certainly underestimating.
 
-    python3 -m learned.check_deep --checkpoint checkpoints/iter_60000.pt
+    python3 -m learned.check_deep --checkpoint checkpoints/cube3/iter_70000.pt
 
 Uses its own seed (4,000,037), separate from training and evaluation states.
 """

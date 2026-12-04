@@ -1,5 +1,5 @@
 scramble_depth,mean_true_distance,fraction_shorter_than_k,unlabeled
 18,16.038,0.736,147
 20,16.0,1.0,180
-22,18.0,1.0,198
-24,16.0,1.0,199
+22,16.933,1.0,185
+24,16.5,1.0,196

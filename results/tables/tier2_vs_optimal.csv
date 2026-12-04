@@ -1,0 +1,7 @@
+method,instance,qtm,optimal_qtm,koc_qtm
+batch_wastar neural w=1.5 batch=1000,tier2_037,19,17,29
+batch_wastar neural w=2 batch=1000,tier2_037,19,17,29
+beam neural width=1000,tier2_037,19,17,29
+batch_wastar neural w=1.5 batch=1000,tier2_070,19,19,27
+batch_wastar neural w=2 batch=1000,tier2_070,23,19,27
+beam neural width=1000,tier2_070,25,19,27

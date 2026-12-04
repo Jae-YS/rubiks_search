@@ -1,0 +1,66 @@
+building corners ...
+  corners depth  1:          12 states (0.0s)
+  corners depth  2:         114 states (0.0s)
+  corners depth  3:         924 states (0.0s)
+  corners depth  4:       6,539 states (0.0s)
+  corners depth  5:      39,528 states (0.0s)
+  corners depth  6:     199,926 states (0.0s)
+  corners depth  7:     806,136 states (0.0s)
+  corners depth  8:   2,761,740 states (0.1s)
+  corners depth  9:   8,656,152 states (0.3s)
+  corners depth 10:  22,334,112 states (0.6s)
+  corners depth 11:  32,420,448 states (1.3s)
+  corners depth 12:  18,780,864 states (1.5s)
+  corners depth 13:   2,166,720 states (0.9s)
+  corners depth 14:       6,624 states (0.1s)
+  corners depth 15:           0 states (0.0s)
+saved corners.npy  max=14  mean=10.668  (7s)
+
+building edges_a ...
+  edges (0, 1, 2, 3, 4, 5) depth  1:          12 states (0.0s)
+  edges (0, 1, 2, 3, 4, 5) depth  2:         109 states (0.0s)
+  edges (0, 1, 2, 3, 4, 5) depth  3:         941 states (0.0s)
+  edges (0, 1, 2, 3, 4, 5) depth  4:       7,767 states (0.0s)
+  edges (0, 1, 2, 3, 4, 5) depth  5:      60,751 states (0.0s)
+  edges (0, 1, 2, 3, 4, 5) depth  6:     439,746 states (0.1s)
+  edges (0, 1, 2, 3, 4, 5) depth  7:   2,768,420 states (0.6s)
+  edges (0, 1, 2, 3, 4, 5) depth  8:  12,518,862 states (3.4s)
+  edges (0, 1, 2, 3, 4, 5) depth  9:  22,465,564 states (15.3s)
+  edges (0, 1, 2, 3, 4, 5) depth 10:   4,312,983 states (28.0s)
+  edges (0, 1, 2, 3, 4, 5) depth 11:       2,764 states (5.1s)
+  edges (0, 1, 2, 3, 4, 5) depth 12:           0 states (0.0s)
+saved edges_a.npy  max=11  mean=8.640  (53s)
+
+building edges_b ...
+  edges (6, 7, 8, 9, 10, 11) depth  1:          10 states (0.0s)
+  edges (6, 7, 8, 9, 10, 11) depth  2:          93 states (0.0s)
+  edges (6, 7, 8, 9, 10, 11) depth  3:         832 states (0.0s)
+  edges (6, 7, 8, 9, 10, 11) depth  4:       6,904 states (0.0s)
+  edges (6, 7, 8, 9, 10, 11) depth  5:      54,904 states (0.0s)
+  edges (6, 7, 8, 9, 10, 11) depth  6:     406,895 states (0.1s)
+  edges (6, 7, 8, 9, 10, 11) depth  7:   2,646,406 states (0.5s)
+  edges (6, 7, 8, 9, 10, 11) depth  8:  12,435,645 states (3.3s)
+  edges (6, 7, 8, 9, 10, 11) depth  9:  22,838,844 states (15.0s)
+  edges (6, 7, 8, 9, 10, 11) depth 10:   4,185,743 states (27.7s)
+  edges (6, 7, 8, 9, 10, 11) depth 11:       1,643 states (5.5s)
+  edges (6, 7, 8, 9, 10, 11) depth 12:           0 states (0.0s)
+saved edges_b.npy  max=11  mean=8.647  (52s)
+
+      112.57 real       109.26 user         2.22 sys
+          2540994560  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              702782  page reclaims
+                  15  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  25  voluntary context switches
+               60118  involuntary context switches
+       2139347164408  instructions retired
+        414717739904  cycles elapsed
+          3765849208  peak memory footprint

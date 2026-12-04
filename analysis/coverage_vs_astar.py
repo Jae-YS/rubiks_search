@@ -9,7 +9,7 @@ weight against its status at w = 1:
     neither  both failed
 
     python3 -m analysis.coverage_vs_astar                          # results/full
-    python3 -m analysis.coverage_vs_astar results/tier1b_pilot
+    python3 -m analysis.coverage_vs_astar results/tier1b      
     python3 -m analysis.coverage_vs_astar results/full --detail    # also print each crosstab
 
 Saves results/tables/coverage_<folder>.csv.

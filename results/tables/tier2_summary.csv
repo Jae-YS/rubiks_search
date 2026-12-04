@@ -1,0 +1,7 @@
+method,states,solved,fail_memory_limit,median_qtm,koc_median_qtm,ratio_qtm,shorter_qtm,equal_qtm,longer_qtm,median_htm,koc_median_htm,ratio_htm,shorter_htm,equal_htm,longer_htm,median_s,nn_share,fail_failed,fail_timeout
+batch_wastar neural w=1.5 batch=1000,100,80,20,22.0,28.0,0.766,79,1,0,21.0,20.0,1.036,19,23,38,22.089,0.9,0,0
+batch_wastar neural w=2 batch=1000,100,100,0,23.0,28.0,0.813,96,4,0,22.0,20.0,1.088,10,14,76,4.161,0.92,0,0
+beam neural width=1000,100,99,0,24.0,28.0,0.848,88,11,0,23.0,20.0,1.143,8,11,80,1.946,0.97,1,0
+ida_star_numba pdb,100,2,0,18.0,28.0,0.645,2,0,0,16.5,19.0,0.868,2,0,0,178.585,,0,98
+weighted_astar pdb w=10,100,9,91,41.0,28.0,1.458,0,0,9,39.0,20.0,1.918,0,0,9,28.889,,0,0
+weighted_astar pdb w=5,100,2,98,27.0,29.0,0.94,1,0,1,26.5,20.5,1.295,0,0,2,35.72,,0,0

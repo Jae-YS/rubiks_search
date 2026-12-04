@@ -1,0 +1,5 @@
+method,6,8,10,12,14
+batch_wastar neural w=1 batch=1,0.011,0.014,0.018,0.025,0.156
+batch_wastar neural w=1.5 batch=1000,0.21,0.406,0.613,0.824,1.018
+batch_wastar neural w=2 batch=1000,0.208,0.41,0.623,0.83,1.015
+beam neural width=1000,0.201,0.404,0.599,0.796,0.981

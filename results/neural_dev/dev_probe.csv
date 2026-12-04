@@ -1,0 +1,21 @@
+config,k,instance,status,length,optimal,nodes_expanded,time_s,nn_states,nn_seconds
+bwas w=2,tier2,tier2_000,solved,23,,38127,4.31,382218,3.95
+bwas w=2,tier2,tier2_001,solved,24,,30127,3.17,299525,2.9
+bwas w=2,tier2,tier2_002,solved,22,,42127,4.44,424015,4.07
+bwas w=2,tier2,tier2_003,solved,25,,103127,11.03,1052463,10.0
+bwas w=2,tier2,tier2_004,solved,24,,68127,7.19,691291,6.51
+bwas w=3,tier2,tier2_000,solved,25,,22127,2.23,215740,2.06
+bwas w=3,tier2,tier2_001,solved,24,,21127,2.15,205382,1.99
+bwas w=3,tier2,tier2_002,solved,24,,21127,2.15,205942,1.98
+bwas w=3,tier2,tier2_003,solved,27,,24127,2.47,237003,2.27
+bwas w=3,tier2,tier2_004,solved,26,,23127,2.34,226558,2.15
+bwas w=5,tier2,tier2_000,solved,25,,22127,2.24,215227,2.06
+bwas w=5,tier2,tier2_001,solved,24,,21127,2.1,205266,1.94
+bwas w=5,tier2,tier2_002,solved,24,,21127,2.13,205436,1.96
+bwas w=5,tier2,tier2_003,solved,27,,24127,2.44,236176,2.25
+bwas w=5,tier2,tier2_004,solved,26,,23127,2.33,226210,2.15
+beam 1000,tier2,tier2_000,solved,25,,22127,2.12,215414,2.04
+beam 1000,tier2,tier2_001,solved,24,,21127,2.0,205337,1.93
+beam 1000,tier2,tier2_002,solved,24,,21127,2.04,205455,1.96
+beam 1000,tier2,tier2_003,solved,27,,24127,2.33,236205,2.24
+beam 1000,tier2,tier2_004,solved,26,,23127,2.23,226270,2.14

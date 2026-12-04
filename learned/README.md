@@ -24,7 +24,7 @@ python3 -m learned.train --puzzle cube2 --iters 20000
 python3 -m learned.make_val                     # labels 300 states with numba IDA*
 python3 -m learned.train --puzzle cube3 --iters 100000 --val learned/data/val_cube3.json
 python3 -m learned.walk_check checkpoints/cube3   # every 10k iterations
-python3 -m learned.evaluate --checkpoint checkpoints/cube3/latest.pt --also pdb manhattan
+python3 -m learned.evaluate --checkpoint checkpoints/cube3/iter_70000.pt --also pdb manhattan
 ```
 Seeds: training 1,000,003; training eval 2,000,003; validation 3,000,017.
 None overlap the evaluation seed in scripts/make_testsets.py.
