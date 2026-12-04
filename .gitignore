@@ -33,3 +33,6 @@ data/*.json.bak
 .idea/
 !results/training/
 !results/tier1b_neural/
+!results/tier1_neural/
+!results/tier1_neural/
+!results/tier1_neural/
