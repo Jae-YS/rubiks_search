@@ -1,0 +1,30 @@
+[
+ {
+  "id": "tier1b_k20_000",
+  "scramble_depth": 20,
+  "scramble": "L' L' R D' L B' D' B' F F L R U L B F' U L' R R",
+  "facelets": "UBFLUDLUURFLURUFFRDLFFFBRDUDBLBDRURDLDBRLLRLFDRBFBUBDB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1b_k20_002",
+  "scramble_depth": 20,
+  "scramble": "B L' B U R B D F' D L D' L' F B' F U B' U' F D",
+  "facelets": "FFLRUFBBLURBLRUFRDUUFDFDRLRBBUBDBUDRDULLLRRDDDLLFBUFFB",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1b_k20_003",
+  "scramble_depth": 20,
+  "scramble": "R' D' L R' B' D' D' U' D' F' U' D U' F' L R' D R B U'",
+  "facelets": "RFFUUFBLLULLLRDRUDUDFUFBDDURRFFDLRRLDBLRLFBRBDDFBBBBUU",
+  "optimal_length": null
+ },
+ {
+  "id": "tier1b_k20_004",
+  "scramble_depth": 20,
+  "scramble": "R' U B' U F' B U F' L' B B D' B' U B' U' R' F' B' R'",
+  "facelets": "UUBFUDFLFURUBRLFFBRURFFLLDLDLDUDRLRRFUDDLDUBBRRLFBBDBB",
+  "optimal_length": null
+ }
+]

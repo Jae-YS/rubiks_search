@@ -1,0 +1,5 @@
+run_id,solver,heuristic,weight,instance,scramble_depth,status,verified,length,optimal_length,nodes_expanded,time_s,peak_mem_bytes,solution
+20261204-161323,ida_star_numba,pdb,,tier1b_k20_000,20,timeout,False,,,5432014096,10801.0672,,
+20261204-161323,ida_star_numba,pdb,,tier1b_k20_002,20,timeout,False,,,6464678454,10801.5534,,
+20261204-161323,ida_star_numba,pdb,,tier1b_k20_003,20,solved,True,18,,63663733,103.6791,,U B' R' D' R L' F U U D' F U D' B R L' D R
+20261204-161323,ida_star_numba,pdb,,tier1b_k20_004,20,timeout,False,,,6930145827,10800.9501,,

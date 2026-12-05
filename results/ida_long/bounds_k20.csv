@@ -1,0 +1,5 @@
+instance,ida_lower_bound,shortest_found,optimal,source
+tier1b_k20_000,20,22,,IDA* proved >=20 (3 h); network found 22
+tier1b_k20_002,20,20,20,IDA* proved >=20 (3 h); network found 20
+tier1b_k20_003,18,18,18,IDA* solved (104 s); network found 22
+tier1b_k20_004,20,20,20,IDA* proved >=20 (3 h); network found 20
