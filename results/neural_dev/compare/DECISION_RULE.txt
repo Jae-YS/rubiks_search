@@ -1,0 +1,6 @@
+Written before running the comparison.
+Switch from run1 (checkpoints/cube3/iter_70000.pt) to run2 (checkpoints/cube3_walk50/iter_70000.pt)
+only if, on the 30 dev states:
+  - at w=2, run2 solves at least as many states AND its median length is shorter, and
+  - at w=1.5, run2 solves at least as many states.
+Otherwise keep run1, and report run2 as a variant.
