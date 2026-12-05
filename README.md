@@ -8,6 +8,8 @@ with batched search (`learned/`), seeded test sets at three difficulty tiers, a 
 the analysis scripts that turn saved runs into the report's tables and figures. Everything uses the quarter-turn
 metric (QTM).
 
+**Contributions.** Bhavika Jain: learned heuristic (training, network, batched Weighted A* and beam search, heuristic-error analysis) and Weighted A*. Jae Young Seo: pattern databases and IDA* (Python and Numba). Shared: simulator, test sets, benchmark harness, analysis.
+
 **New to the code?** [docs/CODE_GUIDE.md](docs/CODE_GUIDE.md) walks through what each part does, how the parts
 connect, and why they were built that way. [learned/README.md](learned/README.md) has the training details.
 
@@ -168,8 +170,8 @@ solvers/bfs.py               BFS solver + distance counts (ground truth for test
 solvers/ida_star.py          IDA*, Python (reference implementation)                    (Jae)
 solvers/ida_star_numba.py    IDA*, Numba (same nodes/lengths as Python, much faster)    (Jae)
 solvers/weighted_astar.py    Weighted A*                                               (Bhavika)
-learned/                     learned heuristic: vectorised puzzle, network, training, batched search
-                             (see learned/README.md)
+learned/                     learned heuristic: vectorised puzzle, network, training, batched search  (Bhavika)
+                             (see learned/README.md) 
 scripts/make_testsets.py     seeded test sets -> data/
 scripts/run_benchmark.py     one solver config (classical or neural) over one test set -> CSV
 scripts/run_all.sh           parallel classical grid (test / pilot / full; TIER, DEPTHS, WEIGHTS, N, WJOBS)
