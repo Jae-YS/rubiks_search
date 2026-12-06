@@ -1,0 +1,7 @@
+Written before training run 3.
+Run 3 = run 1's settings with one change: target-network sync every 500 iterations
+(--no-sync-loss --update-every 500) instead of the loss rule (sync-loss 0.06, max 2500).
+Switch to run 3 only if, on the 30 dev states:
+  - at w=2, run 3 solves at least as many states AND its median length is shorter, and
+  - at w=1.5, run 3 solves at least as many states.
+Otherwise keep run 1, and report run 3 as a variant.
