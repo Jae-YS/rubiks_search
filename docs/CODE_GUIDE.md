@@ -367,6 +367,11 @@ What's different:
   checking correctness.
 - `@njit(cache=True)` caches the compiled code on disk, and `run_benchmark.py` does a warm-up solve. Together they
   keep compile time out of the measurements.
+- **Progress output.** `progress=SECONDS` (`run_benchmark --progress`) prints a line to stderr about every SECONDS,
+  in the Python loop between `PAUSED` chunks: elapsed time, nodes, speed, the nodes done in the current bound, and
+  how far that is through an estimate (the previous bound's nodes × the last growth factor). At the end of each
+  bound it prints the growth factor and an estimate of the next bound's size and time. It only prints; node counts
+  and results are unchanged. `results/ida_long/ida_pdb_k20_3h.log` is an example.
 
 ### 6.4 Weighted A\* (`solvers/weighted_astar.py`)
 
@@ -384,7 +389,7 @@ Implementation details:
   popped and its `g` is worse than `g[s]`, it is skipped.
 - It checks for the goal **when a node is popped** (not when it's generated). That is required for the w-bound guarantee.
 - It calls `_tick()` per expansion, and generates all 12 children (no move pruning, since duplicates are caught by `g`).
-- **Memory cap.** If more than `max_stored = 5,000,000` states have been seen, it raises `memory_limit`. This
+- **Memory cap.** If more than `max_stored = 5,000,000` states (`run_benchmark --max-stored`) have been seen, it raises `memory_limit`. This
   stands in for "A\* ran out of memory" without actually crashing the machine. You'll see this status for low `w`
   on deep states.
 
@@ -420,7 +425,8 @@ Two puzzles share this interface:
 
 `tables.py` turns the moves and the sticker encoding into plain index arrays, and `torch_puzzle.py` runs the same
 gathers and modulos on the GPU. Walks, children and encodings are all generated on the device, so nothing moves
-from CPU to GPU during training. `tests/test_learned_torch.py` checks every GPU operation against the NumPy one.
+from CPU to GPU during training. (There is no automated test of the GPU version any more; `tests/test_learned.py`
+checks the NumPy puzzle against the tuple simulator.)
 
 ### 7.2 Network (`model.py`)
 
@@ -452,7 +458,8 @@ whatever the MAE says.
 Checkpoints go to `--out` (default `checkpoints/<puzzle>/`): `latest.pt` every 1,000 iterations and
 `iter_<n>.pt` every 10,000. `--resume` continues from `latest.pt`, including the RNG, the optimiser and the
 architecture. The final network was trained on a Colab GPU and frozen at **iteration 70,000**
-(`checkpoints/cube3/iter_70000.pt`). Its config and full log are in `results/training/`.
+(`checkpoints/cube3/iter_70000.pt`). Its config and full log are in `results/training/`. Two variants were
+trained later and compared with it (section 7.8).
 
 ### 7.4 Checkpoint checks (`make_val.py`, `walk_check.py`, `check_deep.py`)
 
@@ -501,6 +508,34 @@ reached `max_depth = 60`. There is no bound on solution length.
 on every labelled state of a tier: mean h, MAE, the share overestimated, and the share overestimated by at least
 one move, per true distance. It writes `results/tables/heuristic_error_<tier>.csv`. Because it reads the test
 sets, it is final evaluation only, not for picking checkpoints.
+
+### 7.8 Variant networks and the comparison (`analysis/compare_models.py`, `analysis/target_bias.py`)
+
+After run 1 was frozen, two variants were trained on Colab, each changing one thing:
+
+| run | checkpoint | change from run 1 |
+|-----|------------|-------------------|
+| 1 | `checkpoints/cube3/` | (walks 1..30, sync when loss < 0.06, at most 2,500 iterations apart) |
+| 2 | `checkpoints/cube3_walk50/` | walks 1..50 and a fixed sync every 1,000 (`--max-walk 50 --no-sync-loss --update-every 1000`) |
+| 3 | `checkpoints/cube3_sync500/` | fixed sync every 500 (`--no-sync-loss --update-every 500`) |
+
+To keep the choice honest, the switching rule was committed **before** each comparison
+(`results/neural_dev/compare/DECISION_RULE.txt`, `DECISION_RULE_run3.txt`): switch only if, on the 30 dev states,
+the new run at w = 2 solves at least as many states with a shorter median length, and at w = 1.5 solves at least
+as many. The runs are in `results/neural_dev/compare/run{1,2,3}/` (BWA\* w = 1.5, 2 and beam 1000, same file names
+in each folder).
+
+`python3 -m analysis.compare_models A B --names a b --testset data/dev_random.json` matches the CSVs by file name
+and, per setting, reports solved counts, failures by cause, median length (QTM and HTM) and time, and on states
+both solved how often B was shorter, equal or longer. It writes `B/compare_vs_<a>.csv`. Both variants tied run 1 on
+median length at w = 2 (23), so by the rule run 1 was kept.
+
+`python3 -m analysis.target_bias [--checkpoint CK] [--out DIR]` looks at why the network underestimates deep
+states. On labelled Tier 1 states it compares the true distance with (a) the network's prediction and (b) the
+training target `1 + min over the 12 neighbours`. A negative `target_minus_pred` means the minimum is turning noise
+in the estimates into downward bias. It writes `DIR/target_bias.csv` (default `results/tables/`; the variants'
+tables are in `results/training/run{2,3}/`). It reads the test sets, so like `evaluate.py` it is analysis, not a
+way to choose checkpoints.
 
 ---
 
@@ -633,7 +668,12 @@ All used `checkpoints/cube3/iter_70000.pt`, the first 100 states per depth, and 
 | `results/tier2/` | IDA\*+PDB, WA\*+PDB w = 5 and 10, BWA\* w = 1.5 and 2, beam 1000 |
 
 `results/neural_dev/` holds the exploratory `quick_search_test.py` runs used to choose these settings. They are
-not final results.
+not final results. `results/neural_dev/compare/` holds the network comparison (section 7.8).
+
+**Extended IDA\* run.** `results/ida_long/` has a one-off `run_benchmark --solver ida_numba --heuristic pdb
+--time-limit 10800 --progress 60` run on four k = 20 states (`ida_long_k20.json`). `bounds_k20.csv` combines the
+proven IDA\* lower bounds with the shortest solution any method found: two states become exactly 20, one is 18
+(IDA\* solved it), and one is between 20 and 22. These labels are not written back into `data/tier1b_k20.json`.
 
 ### 9.4 Timing, memory and environment
 
@@ -688,6 +728,8 @@ overrides them.
 | `neural_summary --tier T` | classical folder + `results/<T>_neural` | `results/tables/<T>_neural_{solved,optimal,failures,time,nodes}.csv` |
 | `tier2_summary` | `results/tier2` + `data/tier2.json` | `results/tables/tier2_{summary,vs_optimal,vs_w10}.csv` |
 | `path_diagnostic --instance ID` | IDA\* solution + network + `pdb/` | `results/tables/path_<id>.csv` |
+| `compare_models A B [--names a b] [--testset F]` | two folders of neural CSVs | `B/compare_vs_<a>.csv` |
+| `target_bias [--checkpoint CK] [--out DIR]` | network + `data/tier1_k*.json` labels | `DIR/target_bias.csv` |
 | `make_figures [--only ...]` | results + `results/tables/` | `results/figures/*.png`, `*.pdf` |
 | `label_tier1 [--tier T] [--folders ...]` | result folders | rewrites `data/<T>_k*.json` |
 | `label_tier2 [--tighten N] [--path FILE]` | `kociemba` | rewrites `data/tier2.json` (or `FILE`) |
@@ -884,7 +926,7 @@ as being close to solved, so a high weight pulls WA\* toward states that are fur
 ## 11. Tests
 
 ```bash
-python3 -m unittest discover -s tests -t .     # 35 tests, ~15 s
+python3 -m unittest discover -s tests -t .     # 33 tests, ~10 s
 ```
 
 **`tests/test_cube.py`** checks the simulator:
@@ -910,9 +952,6 @@ python3 -m unittest discover -s tests -t .     # 35 tests, ~15 s
   correctly; beam search solves shallow states; the memory cap raises `memory_limit`
 - with the exact 2×2 table as a perfect heuristic, the search finds optimal solutions. This and the 2×2 table
   check are the 2 tests that skip until you run `python3 -m learned.cube2_bfs`.
-
-**`tests/test_learned_torch.py`** (skipped without torch) checks that the GPU children, apply, encoding and random
-walks match the NumPy puzzle.
 
 `run_all.sh test` adds the Numba-vs-Python IDA\* equivalence check, which needs the PDB files.
 
@@ -974,5 +1013,8 @@ that column. Write tables to `results/tables/`, add the script to `scripts/make_
 - **Analysis lives in `analysis/`, not `scripts/`.** Use `python3 -m analysis.check_results`, not `scripts.check_results`.
 - **`wastar_summary` runs on import** and always reads `results/full`. The other analysis scripts have a `main()`
   and take `--tier`/`--folders` or a folder argument.
-- **`results/tier1b/` is a consolidated copy.** `SOURCES.txt` mentions `scripts/consolidate_tier1b.py`, which is
-  not in the repo; the source runs are in `results/archive/` (committed). Don't write new runs into `results/tier1b/`.
+- **`results/tier1b/` is a consolidated copy.** `python3 -m scripts.consolidate_tier1b` rebuilds it (and
+  `SOURCES.txt`) from the runs in `results/archive/`; `--check` only verifies it. Don't write new runs into
+  `results/tier1b/`.
+- **`results/training/run3/` config and log are copies of run 2's.** Run 3's real records are in
+  `checkpoints/cube3_sync500/`.

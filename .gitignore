@@ -24,6 +24,7 @@ results/*
 !results/archive/
 !results/neural_dev/
 !results/diagnostics/
+!results/ida_long/
 
 results/**/logs/
 results/**/*.done

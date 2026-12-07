@@ -15,7 +15,7 @@ connect, and why they were built that way. [learned/README.md](learned/README.md
 ```bash
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt                    # pinned: numpy, numba, torch, kociemba, pandas, matplotlib, tqdm
-python3 -m unittest discover -s tests -t .         # 35 tests, ~15 s (2 skip without learned/data/cube2_dist.npy)
+python3 -m unittest discover -s tests -t .         # 33 tests, ~10 s (2 skip without learned/data/cube2_dist.npy)
 python3 -m solvers.pdb                             # build pattern databases into pdb/ (~170 MB, a few minutes)
 ```
 The test sets in `data/` are committed, with their labels (see [Test sets](#test-sets)).
@@ -72,8 +72,10 @@ python3 -m scripts.run_benchmark --solver neural_beam --beam-width 1000 --checkp
 | `neural_beam`   | beam search (`--beam-width`)                  | the network (`--checkpoint`)                |
 
 Other flags: `--time-limit` (seconds per state, default 60; every reported run used 300), `--node-limit`,
-`--track-memory`, `--out`. `--heuristic` defaults to `misplaced`. Neural-only flags: `--max-stored` (memory cap,
-default 5M states) and `--device` (`auto`, `mps`, `cuda`, `cpu`).
+`--track-memory`, `--out`. `--heuristic` defaults to `misplaced`. `--max-stored` is the memory cap for `wastar`
+and `neural_wastar` (default 5M states, ~4 GB). `--progress SECONDS` makes `ida_numba` print progress to stderr
+(nodes, speed, growth per bound, an estimate for the next bound); it only prints and does not change the search.
+Neural-only: `--device` (`auto`, `mps`, `cuda`, `cpu`).
 
 Neural rows have five extra columns (`checkpoint`, `batch_size`, `beam_width`, `nn_states`, `nn_seconds`), so
 classical and neural runs must go to **separate CSV files**. `run_benchmark` refuses to append to a file with
@@ -120,6 +122,44 @@ Supporting scripts:
   `results/ENVIRONMENT.txt`, plus `results/requirements-frozen.txt`. macOS only. Fill in the `parallel_jobs`
   line by hand.
 
+## Extended IDA\* run (Tier 1b, k = 20)
+Four k = 20 states that IDA\*+PDB had not solved in 300 s were re-run with a 3-hour limit and `--progress`, to see
+how far IDA\* gets and to get exact labels by bounds. Outputs are in `results/ida_long/`:
+- `ida_long_k20.json`: the four states (a test-set file in the usual format).
+- `ida_pdb_k20_3h.csv` / `.log`: the `run_benchmark` row per state and the progress log (nodes per bound).
+- `bounds_k20.csv`: what is known per state. IDA\* solved `tier1b_k20_003` (18 moves, 104 s) and proved the other
+  three need at least 20 moves. The network found 20-move solutions for `_002` and `_004`, which makes those two
+  exactly 20. `_000` is between 20 and 22.
+
+These two new labels are recorded in `bounds_k20.csv`; they are **not** written into `data/tier1b_k20.json`.
+
+## Choosing the network (training runs 1–3)
+Three 3×3 networks were trained. Run 1 is the one every reported neural result uses.
+
+| run | checkpoint | what changed | training records |
+|-----|------------|--------------|------------------|
+| 1 | `checkpoints/cube3/iter_70000.pt` | walks 1..30, sync when loss < 0.06 (at most 2,500 iters apart) | `results/training/config.json`, `log.csv` |
+| 2 | `checkpoints/cube3_walk50/iter_70000.pt` | walks 1..50, fixed sync every 1,000 | `results/training/run2/` |
+| 3 | `checkpoints/cube3_sync500/iter_70000.pt` | run 1 with a fixed sync every 500 | `results/training/run3/` (see note) |
+
+Before each comparison, a rule for switching was written down and committed: `results/neural_dev/compare/
+DECISION_RULE.txt` (run 2) and `DECISION_RULE_run3.txt` (run 3). Each candidate ran BWA\* w = 1.5, 2 and beam 1000
+on the 30 dev states (`results/neural_dev/compare/run{1,2,3}/`), and `analysis.compare_models` compared it with
+run 1:
+```bash
+python3 -m analysis.compare_models results/neural_dev/compare/run1 results/neural_dev/compare/run2 \
+    --names run1 run2 --testset data/dev_random.json        # -> run2/compare_vs_run1.csv
+```
+Neither run 2 nor run 3 met its rule: at w = 2 both solved 30/30 like run 1, but their median length was the same
+(23), not shorter. So run 1 stays, and runs 2 and 3 are variants.
+
+`analysis.target_bias` checks how much taking the minimum over the 12 neighbours pulls the training targets below
+the true distance, on labelled Tier 1 states (`results/tables/target_bias.csv` for run 1,
+`results/training/run{2,3}/target_bias.csv` for the others).
+
+> **Note:** `results/training/run3/config.json` and `log.csv` are currently identical to run 2's files. Run 3's
+> real config and log are in `checkpoints/cube3_sync500/`.
+
 ## Results tables and figures
 Everything the report uses is rebuilt from the saved runs, without running any search, by:
 ```bash
@@ -154,12 +194,27 @@ python3 -m analysis.diagnosis.diagnose_wastar [FOLDER]
 python3 -m analysis.diagnosis.diagnose_true_distance --instance tier1_k12_000 --weight 5 --timeout 300
 ```
 
-## Layout
+## Layout: what every file is
+Every package folder also has an empty `__init__.py` so modules run with `python3 -m`.
+
+**Top level**
+```
+README.md                    this file
+requirements.txt             pinned dependencies
+docs/CODE_GUIDE.md           how the code works, part by part
+.gitignore                   keeps pdb/*.npy, checkpoints/, venv/, per-job logs and local-only results out of git
+```
+
+**`cube/`: the simulator**
 ```
 cube/cube.py                 cubie state (40-int tuple), 12 QTM moves, notation, facelets <-> state, validity
 cube/scramble.py             Tier-1 random walks (no immediate reversal), Tier-2 uniform random states
 cube/coords.py               perfect-hash indices for PDBs: all corners (88,179,840), 6-edge subset (42,577,920)
 cube/encoding.py             324-dim one-hot (54 stickers x 6 colors), reference for the network input
+```
+
+**`solvers/`: classical search**
+```
 solvers/base.py              Solver ABC + SolveResult (status, moves, nodes, time, peak mem, verified)
 solvers/pruning.py           optimality-preserving move pruning (used by both IDA*s)
 solvers/heuristics.py        zero, misplaced cubies, 3-D Manhattan (all admissible)
@@ -168,43 +223,98 @@ solvers/bfs.py               BFS solver + distance counts (ground truth for test
 solvers/ida_star.py          IDA*, Python (reference implementation)                    (Jae)
 solvers/ida_star_numba.py    IDA*, Numba (same nodes/lengths as Python, much faster)    (Jae)
 solvers/weighted_astar.py    Weighted A*                                               (Bhavika)
-learned/                     learned heuristic: vectorised puzzle, network, training, batched search
-                             (see learned/README.md)
+```
+
+**`learned/`: the learned heuristic** (details in [learned/README.md](learned/README.md))
+```
+learned/puzzle.py            vectorised NumPy moves, random walks, one-hot encoding (3x3 and 2x2)
+learned/tables.py            moves and encoding as index arrays, for the GPU version
+learned/torch_puzzle.py      the same puzzle operations in torch, used by training
+learned/cube2_bfs.py         exact distance of all 3,674,160 2x2 states (checks that training works)
+learned/model.py             CostToGo residual MLP, device choice, checkpoint loading
+learned/train.py             approximate value iteration with a target network; logs + checkpoints
+learned/make_val.py          writes learned/data/val_cube3.json (300 IDA*-labelled states for training monitoring)
+learned/walk_check.py        compares checkpoints by mean prediction per walk length
+learned/check_deep.py        compares the network with the PDB on deep walks
+learned/heuristic.py         NeuralHeuristic: batched inference (clamped at 0, goal = 0)
+learned/search.py            BatchWeightedAStar and BeamSearch (Solver subclasses)
+learned/quick_search_test.py quick standalone search check; used on the dev set to pick neural settings
+learned/evaluate.py          heuristic error vs true distance on a labelled tier (final evaluation)
+learned/data/val_cube3.json  the validation states (committed); cube2_dist.npy is made here by cube2_bfs (not committed)
+```
+
+**`scripts/`: making test sets and running experiments**
+```
 scripts/make_testsets.py     seeded test sets -> data/
 scripts/run_benchmark.py     one solver config (classical or neural) over one test set -> CSV
 scripts/run_all.sh           parallel classical grid (test / pilot / full; TIER, DEPTHS, WEIGHTS, N, WJOBS)
 scripts/timing_reps.sh       serial timing repeats on a subset
 scripts/memory_subset.sh     peak memory (tracemalloc) on a subset
+scripts/consolidate_tier1b.py rebuilds (or --check's) results/tier1b/ from the archived Tier 1b runs
 scripts/make_tables.sh       every results table from saved runs
 scripts/record_env.sh        record hardware / software environment for the report
+```
+
+**`analysis/`: tables, figures and checks from saved runs**
+```
 analysis/results_lib.py      load + dedupe CSVs, optimal lengths, method labels, QTM/HTM lengths
 analysis/check_results.py    consistency checks on any tier
 analysis/label_tier1.py      fill optimal_length in data/<tier>_k*.json
 analysis/label_tier2.py      Kociemba reference lengths for data/tier2.json
-analysis/*_summary.py, coverage_vs_astar.py, wastar_vs_ida.py, true_distance_table.py   tables
+analysis/true_distance_table.py  true distance vs scramble depth
+analysis/wastar_summary.py   WA* solve rates and node ratios vs w = 1
+analysis/coverage_vs_astar.py    does w > 1 solve states A* couldn't?
+analysis/wastar_vs_ida.py    WA* vs IDA* per state
+analysis/timing_summary.py   serial timing repeats + same-state WA* times
+analysis/neural_summary.py   neural vs classical on the same states
+analysis/tier2_summary.py    every method vs Kociemba, QTM and HTM
 analysis/path_diagnostic.py  heuristic values along one optimal path
+analysis/compare_models.py   two trained networks on the same states, setting by setting
+analysis/target_bias.py      how much the min over neighbours biases the training targets
 analysis/make_figures.py     every report figure
-analysis/diagnosis/          WA* memory-limit diagnostics (progress curves, true distance of best states)
-tests/                       simulator, solver and learned-code correctness
-data/                        test sets (see the table above)
-results/                     saved runs and tables (see below)
+analysis/diagnosis/diagnose_wastar.py         WA* progress curves: why it hits the memory limit
+analysis/diagnosis/diagnose_true_distance.py  true distance of the states WA* was expanding
 ```
 
-What's in `results/` (committed):
+**`tests/`**
+```
+tests/test_cube.py           simulator, facelets, coordinates
+tests/test_solvers.py        IDA* = BFS lengths, WA* w-bound, admissibility, limits
+tests/test_learned.py        vectorised puzzle and batched search (no torch needed)
+```
 
-| folder | contents |
-|--------|----------|
-| `full/` | Tier 1 classical grid |
+**Data and generated files**
+```
+data/                        test sets (see Test sets above)
+pdb/                         corners.npy, edges_a.npy, edges_b.npy from `python3 -m solvers.pdb` (not committed)
+checkpoints/                 trained networks: cube3/, cube3_walk50/, cube3_sync500/ (not committed)
+venv/                        local virtualenv (not committed)
+```
+
+**What's in `results/`**
+
+| path | contents |
+|------|----------|
+| `full/` | Tier 1 classical grid from `run_all.sh full` (one CSV per job) |
 | `tier1b/` | Tier 1b classical, first 100 states per depth (`SOURCES.txt` lists where each file came from) |
 | `tier2/` | Tier 2: IDA\*+PDB, WA\*+PDB w = 5, 10, neural BWA\* w = 1.5, 2, neural beam 1000 |
 | `tier1_neural/`, `tier1b_neural/` | neural runs: BWA\* w = 1.5, 2, beam 1000, and (Tier 1) w = 1 batch 1 |
-| `timing/`, `memory/` | serial timing repeats and peak-memory subset, with summaries |
-| `training/` | training `config.json` and `log.csv` of the final network |
-| `tables/` | output of `make_tables.sh` |
+| `timing/rep{1..5}/`, `timing/*.csv` | serial timing repeats and their summary |
+| `memory/` | peak-memory subset and `summary.csv` |
+| `ida_long/` | 3-hour IDA\* run on four k = 20 states (see [Extended IDA\* run](#extended-ida-run-tier-1b-k--20)) |
+| `training/config.json`, `log.csv` | training record of run 1, the network used everywhere |
+| `training/run2/`, `training/run3/` | training records and target-bias / heuristic-error tables of the variant networks |
+| `tables/` | output of `make_tables.sh`, plus `target_bias.csv`; `make_tables.log` is its saved output |
+| `figures/` | output of `make_figures` (local only, not committed) |
+| `neural_dev/` | exploratory runs used to pick neural settings (`README.txt` explains each file) |
+| `neural_dev/compare/` | the network comparison: decision rules and per-run CSVs (see [Choosing the network](#choosing-the-network-training-runs-13)) |
+| `archive/` | superseded pilot / partial runs that `tier1b/SOURCES.txt` points to, and an earlier Tier 2 neural run made while other jobs ran |
+| `diagnostics/` | output of `diagnose_true_distance` on `tier1_k12_000` |
+| `ENVIRONMENT.txt`, `pdb_build.log` | machine / software record from `record_env.sh`, and the PDB build log |
 
-Also committed: `neural_dev/` (exploratory runs used to pick neural settings), `archive/` (superseded pilot /
-partial runs that `tier1b/SOURCES.txt` points to) and `diagnostics/`. Per-job `.log` files, `.done` markers and
-`jobs.txt` are git-ignored (the CSVs hold the same rows). Local only: `figures/`, `selftest/` and `pilot/`. Top-level `ENVIRONMENT.txt`, `requirements-frozen.txt` and `pdb_build.log` are committed.
+Per-job `.log` files, `.done` markers and `jobs.txt` are git-ignored (the CSVs hold the same rows). Also local only:
+`selftest/`, `pilot/` and ad-hoc `results/results.csv` files. `record_env.sh` also writes
+`results/requirements-frozen.txt`, which is not currently in the repo.
 
 ## Conventions (keep these fixed for every method)
 - Moves: `0 U, 1 U', 2 R, 3 R', 4 F, 5 F', 6 D, 7 D', 8 L, 9 L', 10 B, 11 B'`, with `inverse(m) = m ^ 1` and `face(m) = m // 2`.

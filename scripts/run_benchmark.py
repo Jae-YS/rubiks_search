@@ -67,7 +67,7 @@ def build(args):
             raise SystemExit(f"ida_numba supports {sorted(NUMBA_HEURISTICS)}, "
                              f"not '{args.heuristic}'")
         from solvers.ida_star_numba import NumbaIDAStarSolver
-        return NumbaIDAStarSolver(args.heuristic, **kw), None
+        return NumbaIDAStarSolver(args.heuristic, progress=args.progress, **kw), None
 
     if args.heuristic == "pdb+manhattan":
         raise SystemExit("pdb+manhattan is only available with --solver ida_numba")
@@ -80,7 +80,7 @@ def build(args):
     if args.solver == "ida":
         return IDAStarSolver(h, **kw), None
     if args.solver == "wastar":
-        return WeightedAStarSolver(h, weight=args.weight, **kw), None
+        return WeightedAStarSolver(h, weight=args.weight, max_stored=args.max_stored, **kw), None
     if args.solver == "bfs":
         return BFSSolver(max_depth=args.bfs_depth, **kw), None
     raise ValueError(args.solver)
@@ -106,12 +106,15 @@ def main():
     ap.add_argument("--node-limit", type=int, default=None)
     ap.add_argument("--bfs-depth", type=int, default=6)
     ap.add_argument("--track-memory", action="store_true")
+    ap.add_argument("--max-stored", type=int, default=5_000_000,
+                    help="wastar / neural_wastar: memory cap in stored states (default 5M, ~4 GB)")
+    ap.add_argument("--progress", type=float, default=0, metavar="SECONDS",
+                    help="ida_numba only: print search progress about every SECONDS (printing only)")
     ap.add_argument("--out", default="results/results.csv")
     nn = ap.add_argument_group("learned heuristic (--solver neural_wastar / neural_beam)")
     nn.add_argument("--checkpoint", help="e.g. checkpoints/cube3/iter_70000.pt")
     nn.add_argument("--batch-size", type=int, default=1000, help="neural_wastar: nodes expanded per step")
     nn.add_argument("--beam-width", type=int, default=1000, help="neural_beam: states kept per depth")
-    nn.add_argument("--max-stored", type=int, default=5_000_000, help="neural_wastar memory cap")
     nn.add_argument("--device", default="auto", help="auto, mps, cuda or cpu")
     args = ap.parse_args()
 

@@ -16,6 +16,7 @@ for checking correctness).
 from __future__ import annotations
 
 import os
+import sys
 import time
 from typing import List, Optional
 
@@ -43,7 +44,7 @@ CHUNK = 1_000_000          # expansions between clock checks
 FOUND, EXHAUSTED, PAUSED = 1, 0, 2
 
 
-# -- cube kernels --
+# ------------------------------------------------------------ cube kernels --
 @njit(cache=True)
 def _apply(s, m, MV, out):
     for i in range(8):
@@ -203,15 +204,18 @@ def _dfs_resume(stack, next_m, path, ctx, bound, chunk, node_limit,
     return EXHAUSTED
 
 
-# -- solver --
+# ------- solver --
 class NumbaIDAStarSolver(Solver):
     name = "ida_star_numba"
 
     def __init__(self, heuristic: str = "pdb", pdb_dir: str = "pdb",
-                 max_bound: int = 30, **kw):
+                 max_bound: int = 30, progress: float = 0, **kw):
+        """progress: if > 0, print a progress line to stderr about every `progress` seconds
+        and at the end of each IDA* iteration. Printing only; the search is unchanged."""
         super().__init__(**kw)
         self.heuristic_name = heuristic
         self.max_bound = max_bound
+        self.progress = progress
         self.MV = np.array(MOVE_CUBES, dtype=np.int64)
         empty = np.zeros(1, dtype=np.uint8)
         self.pc = self.pea = self.peb = empty
@@ -248,6 +252,17 @@ class NumbaIDAStarSolver(Solver):
             return []
         self.nodes_expanded = 1                      # root expansion
         self.iterations = []
+        t0 = last_print = time.perf_counter()
+        iter_start, prev_iter_nodes, growth = 1, None, None
+
+        def report(msg):
+            el = time.perf_counter() - t0
+            rate = self.nodes_expanded / el if el > 0 else 0
+            print(f"  [{int(el // 3600)}:{int(el % 3600 // 60):02d}:{int(el % 60):02d}] bound {bound:2d}  "
+                  f"nodes {self.nodes_expanded:,}  {rate / 1000:,.0f}k/s  {msg}", file=sys.stderr, flush=True)
+
+        if self.progress:
+            report(f"start (h = {bound})")
         while bound <= self.max_bound:
             next_m = np.zeros(MAXD + 1, dtype=np.int64)
             path = np.zeros(MAXD, dtype=np.int64)
@@ -257,11 +272,30 @@ class NumbaIDAStarSolver(Solver):
                 self.nodes_expanded = int(ctx[2])
                 if r != PAUSED:
                     break
+                if self.progress and time.perf_counter() - last_print >= self.progress:
+                    last_print = time.perf_counter()
+                    done = self.nodes_expanded - iter_start
+                    est = (f", about {100 * done / (prev_iter_nodes * growth):.0f}% of the estimate"
+                           if prev_iter_nodes and growth else "")
+                    report(f"this bound: {done:,} nodes{est}")
                 if node_limit >= 0 and self.nodes_expanded > node_limit:
                     raise SearchLimit("node_limit")
                 if deadline is not None and time.perf_counter() > deadline:
                     raise SearchLimit("timeout")
             self.iterations.append((bound, self.nodes_expanded))
+            iter_nodes = self.nodes_expanded - iter_start
+            if self.progress:
+                g = f", {iter_nodes / prev_iter_nodes:.0f}x the previous bound" if prev_iter_nodes else ""
+                report(f"bound finished: {iter_nodes:,} nodes{g}" + ("  -> SOLVED" if r == FOUND else ""))
+            if prev_iter_nodes:
+                growth = iter_nodes / prev_iter_nodes
+            prev_iter_nodes, iter_start = iter_nodes, self.nodes_expanded + 1
+            if self.progress and r != FOUND and ctx[1] < INF and growth:
+                el = time.perf_counter() - t0
+                rate = self.nodes_expanded / el if el > 0 else 0
+                nxt = iter_nodes * growth
+                report(f"next bound {int(ctx[1])}: estimate about {nxt:.1e} nodes, "
+                       f"about {nxt / rate / 60 if rate else 0:,.0f} min at the current speed")
             if r == FOUND:
                 return [int(m) for m in path[:ctx[3]]]
             if ctx[1] >= INF:

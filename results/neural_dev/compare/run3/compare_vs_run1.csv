@@ -1,0 +1,4 @@
+setting,states,run1_solved,run1_fail,run1_median_len,run1_median_s,run1_median_htm,run3_solved,run3_fail,run3_median_len,run3_median_s,run3_median_htm,both_solved,run3_shorter,equal,run3_longer,mean_run3_minus_run1,kociemba_median_qtm,kociemba_median_htm
+neural_beam1000,30,30,-,24.0,1.95,23.0,29,failed 1,24.0,1.91,23.0,29,6,19,4,-0.07,29.0,20.0
+neural_w1.5,30,23,memory_limit 7,21.0,14.59,20.0,24,memory_limit 6,21.0,17.65,20.0,21,2,18,1,-0.1,29.0,20.0
+neural_w2,30,30,-,23.0,4.72,22.0,30,-,23.0,3.53,22.0,30,3,25,2,-0.07,29.0,20.0
