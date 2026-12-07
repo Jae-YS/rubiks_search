@@ -22,6 +22,7 @@ results/*
 !results/tables/
 !results/training/
 !results/archive/
+!results/figures/
 !results/neural_dev/
 !results/diagnostics/
 !results/ida_long/
