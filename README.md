@@ -8,6 +8,8 @@ with batched search (`learned/`), seeded test sets at three difficulty tiers, a 
 the analysis scripts that turn saved runs into the report's tables and figures. Everything uses the quarter-turn
 metric (QTM).
 
+**Contributions.** Bhavika Jain: learned heuristic (training, network, batched Weighted A* and beam search, heuristic-error analysis) and Weighted A*. Jae Young Seo: pattern databases and IDA* (Python and Numba). Shared: simulator, test sets, benchmark harness, analysis.
+
 **New to the code?** [docs/CODE_GUIDE.md](docs/CODE_GUIDE.md) walks through what each part does, how the parts
 connect, and why they were built that way. [learned/README.md](learned/README.md) has the training details.
 
@@ -223,28 +225,8 @@ solvers/bfs.py               BFS solver + distance counts (ground truth for test
 solvers/ida_star.py          IDA*, Python (reference implementation)                    (Jae)
 solvers/ida_star_numba.py    IDA*, Numba (same nodes/lengths as Python, much faster)    (Jae)
 solvers/weighted_astar.py    Weighted A*                                               (Bhavika)
-```
-
-**`learned/`: the learned heuristic** (details in [learned/README.md](learned/README.md))
-```
-learned/puzzle.py            vectorised NumPy moves, random walks, one-hot encoding (3x3 and 2x2)
-learned/tables.py            moves and encoding as index arrays, for the GPU version
-learned/torch_puzzle.py      the same puzzle operations in torch, used by training
-learned/cube2_bfs.py         exact distance of all 3,674,160 2x2 states (checks that training works)
-learned/model.py             CostToGo residual MLP, device choice, checkpoint loading
-learned/train.py             approximate value iteration with a target network; logs + checkpoints
-learned/make_val.py          writes learned/data/val_cube3.json (300 IDA*-labelled states for training monitoring)
-learned/walk_check.py        compares checkpoints by mean prediction per walk length
-learned/check_deep.py        compares the network with the PDB on deep walks
-learned/heuristic.py         NeuralHeuristic: batched inference (clamped at 0, goal = 0)
-learned/search.py            BatchWeightedAStar and BeamSearch (Solver subclasses)
-learned/quick_search_test.py quick standalone search check; used on the dev set to pick neural settings
-learned/evaluate.py          heuristic error vs true distance on a labelled tier (final evaluation)
-learned/data/val_cube3.json  the validation states (committed); cube2_dist.npy is made here by cube2_bfs (not committed)
-```
-
-**`scripts/`: making test sets and running experiments**
-```
+learned/                     learned heuristic: vectorised puzzle, network, training, batched search  (Bhavika)
+                             (see learned/README.md) 
 scripts/make_testsets.py     seeded test sets -> data/
 scripts/run_benchmark.py     one solver config (classical or neural) over one test set -> CSV
 scripts/run_all.sh           parallel classical grid (test / pilot / full; TIER, DEPTHS, WEIGHTS, N, WJOBS)
